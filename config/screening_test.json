@@ -1,16 +1,316 @@
 {
   "_comment": [
-    "영어 선별 테스트 — 이 프로그램을 따라갈 수 있는지 가늠한다.",
-    "일반 CEFR 시험이 아니라 '우리 콘텐츠를 소화할 수 있나'를 직접 본다:",
-    "  A 읽기   GED형 정보 지문 (난이도 2단계)",
-    "  B 강의 이해  실제 칸 아카데미 영상 시청 후 문항 — 학습 매체 자체를 검증",
-    "  C 학술 어휘  config/_vocab_candidates.json (실제 코퍼스 상위어)에서 선정",
-    "지시문은 모국어, 문항은 영어. 영어 능력을 재는 시험이므로 문항 번역은 하지 않는다.",
-    "주의: CEFR 공인 시험이 아니라 CEFR 기술지표에 맞춘 배치 도구다.",
-    "  공인 증명이 필요하면 EF SET(무료·수료증) 등 외부 시험을 별도 안내한다."
+    "영어 선별 테스트 v2 — 2단계 구조.",
+    "1단계(starter 12문항): 기초 수준 가늠. 통과 못 하면 여기서 끝나고 기초1~3 중 한 과정에 배치된다.",
+    "2단계(sections 20문항): GED 과정을 따라갈 수 있는지 — 읽기·실제 강의 영상 이해·학술 어휘.",
+    "  B1 미만이면 기초3, B1이면 GED 1년, B2 이상이면 6개월·1년 선택.",
+    "보기 순서는 앱이 응시할 때마다 섞는다 (정답 위치가 한쪽에 몰려 있으면 한 줄로 찍어도 통과한다).",
+    "지시문은 화면 언어, 문항은 영어. 영어 능력을 재는 시험이므로 문항 번역은 하지 않는다.",
+    "CEFR 공인 시험이 아니라 CEFR 기술지표에 맞춘 배치 도구다."
   ],
-  "version": 1,
+  "version": 2,
   "time_limit_min": 20,
+  "starter": {
+    "_comment": "1단계 — 기초 수준 가늠. 영어를 막 시작한 학생에게 GED 지문과 강의 영상을 20문항이나 풀게 하지 않으려고 먼저 본다. 티어별 4문항 중 3개 이상 맞혀야 다음 티어 수준으로 본다(찍어서 통과할 확률 약 5%).",
+    "pass_per_tier": 3,
+    "place": {
+      "1": "f1",
+      "2": "f2",
+      "3": "f3"
+    },
+    "items": [
+      {
+        "id": "s1",
+        "tier": 1,
+        "stem": "I ___ from Myanmar.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "is"
+          },
+          {
+            "id": "b",
+            "text": "am"
+          },
+          {
+            "id": "c",
+            "text": "are"
+          },
+          {
+            "id": "d",
+            "text": "be"
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "s2",
+        "tier": 1,
+        "stem": "This is my brother. ___ name is Ko.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "Her"
+          },
+          {
+            "id": "b",
+            "text": "Its"
+          },
+          {
+            "id": "c",
+            "text": "His"
+          },
+          {
+            "id": "d",
+            "text": "Their"
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "s3",
+        "tier": 1,
+        "stem": "How many days are in a week?",
+        "choices": [
+          {
+            "id": "a",
+            "text": "five"
+          },
+          {
+            "id": "b",
+            "text": "six"
+          },
+          {
+            "id": "c",
+            "text": "ten"
+          },
+          {
+            "id": "d",
+            "text": "seven"
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "s4",
+        "tier": 1,
+        "stem": "She ___ to school every day.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "goes"
+          },
+          {
+            "id": "b",
+            "text": "go"
+          },
+          {
+            "id": "c",
+            "text": "going"
+          },
+          {
+            "id": "d",
+            "text": "gone"
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s5",
+        "tier": 2,
+        "stem": "Yesterday we ___ a movie.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "watch"
+          },
+          {
+            "id": "b",
+            "text": "watches"
+          },
+          {
+            "id": "c",
+            "text": "watching"
+          },
+          {
+            "id": "d",
+            "text": "watched"
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "s6",
+        "tier": 2,
+        "stem": "There isn't ___ milk in the fridge.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "some"
+          },
+          {
+            "id": "b",
+            "text": "any"
+          },
+          {
+            "id": "c",
+            "text": "a"
+          },
+          {
+            "id": "d",
+            "text": "many"
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "s7",
+        "tier": 2,
+        "stem": "My house is ___ than yours.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "small"
+          },
+          {
+            "id": "b",
+            "text": "smallest"
+          },
+          {
+            "id": "c",
+            "text": "smaller"
+          },
+          {
+            "id": "d",
+            "text": "more small"
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "s8",
+        "tier": 2,
+        "passage": "Mai gets up at six. She eats breakfast and walks to school. School starts at eight.",
+        "stem": "What does Mai do before school?",
+        "choices": [
+          {
+            "id": "a",
+            "text": "She eats breakfast."
+          },
+          {
+            "id": "b",
+            "text": "She plays football."
+          },
+          {
+            "id": "c",
+            "text": "She goes to the market."
+          },
+          {
+            "id": "d",
+            "text": "She does her homework."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s9",
+        "tier": 3,
+        "stem": "If I ___ more time, I would learn to swim.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "have"
+          },
+          {
+            "id": "b",
+            "text": "will have"
+          },
+          {
+            "id": "c",
+            "text": "had"
+          },
+          {
+            "id": "d",
+            "text": "having"
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "s10",
+        "tier": 3,
+        "stem": "The match was cancelled ___ the heavy rain.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "because"
+          },
+          {
+            "id": "b",
+            "text": "although"
+          },
+          {
+            "id": "c",
+            "text": "so"
+          },
+          {
+            "id": "d",
+            "text": "because of"
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "s11",
+        "tier": 3,
+        "stem": "I have lived here ___ 2020.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "for"
+          },
+          {
+            "id": "b",
+            "text": "since"
+          },
+          {
+            "id": "c",
+            "text": "from"
+          },
+          {
+            "id": "d",
+            "text": "at"
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "s12",
+        "tier": 3,
+        "passage": "Plastic bags are cheap and light, but they stay in the environment for hundreds of years. Many cities now ask shoppers to bring their own bags.",
+        "stem": "Why do cities ask shoppers to bring their own bags?",
+        "choices": [
+          {
+            "id": "a",
+            "text": "Plastic bags are too heavy."
+          },
+          {
+            "id": "b",
+            "text": "Plastic bags stay in the environment for a very long time."
+          },
+          {
+            "id": "c",
+            "text": "Shops have no bags left."
+          },
+          {
+            "id": "d",
+            "text": "Cloth bags are cheaper to make."
+          }
+        ],
+        "answer": "b"
+      }
+    ]
+  },
   "sections": [
     {
       "id": "reading",
@@ -21,10 +321,22 @@
           "passage_id": "p1",
           "stem": "What is the main idea of the passage?",
           "choices": [
-            { "id": "a", "text": "Sleep affects how well students remember what they study." },
-            { "id": "b", "text": "Students should go to bed before ten o'clock." },
-            { "id": "c", "text": "The brain stops working during deep sleep." },
-            { "id": "d", "text": "Teenagers need more sleep than adults do." }
+            {
+              "id": "a",
+              "text": "Sleep affects how well students remember what they study."
+            },
+            {
+              "id": "b",
+              "text": "Students should go to bed before ten o'clock."
+            },
+            {
+              "id": "c",
+              "text": "The brain stops working during deep sleep."
+            },
+            {
+              "id": "d",
+              "text": "Teenagers need more sleep than adults do."
+            }
           ],
           "answer": "a"
         },
@@ -33,10 +345,22 @@
           "passage_id": "p1",
           "stem": "According to the passage, what happened to the group that slept eight hours?",
           "choices": [
-            { "id": "a", "text": "They finished the test faster." },
-            { "id": "b", "text": "They remembered more of the word list." },
-            { "id": "c", "text": "They reported feeling less stressed." },
-            { "id": "d", "text": "They studied for a longer time." }
+            {
+              "id": "a",
+              "text": "They finished the test faster."
+            },
+            {
+              "id": "b",
+              "text": "They remembered more of the word list."
+            },
+            {
+              "id": "c",
+              "text": "They reported feeling less stressed."
+            },
+            {
+              "id": "d",
+              "text": "They studied for a longer time."
+            }
           ],
           "answer": "b"
         },
@@ -45,8 +369,22 @@
           "passage_id": "p1",
           "stem": "In the passage, the word \"retain\" most nearly means",
           "choices": [
-            { "id": "a", "text": "to keep" }, { "id": "b", "text": "to repeat" },
-            { "id": "c", "text": "to explain" }, { "id": "d", "text": "to forget" }
+            {
+              "id": "a",
+              "text": "to keep"
+            },
+            {
+              "id": "b",
+              "text": "to repeat"
+            },
+            {
+              "id": "c",
+              "text": "to explain"
+            },
+            {
+              "id": "d",
+              "text": "to forget"
+            }
           ],
           "answer": "a"
         },
@@ -55,10 +393,22 @@
           "passage_id": "p2",
           "stem": "Which statement best expresses the author's claim?",
           "choices": [
-            { "id": "a", "text": "Rivers should never be used to generate electricity." },
-            { "id": "b", "text": "Dams bring benefits but also costs that are often overlooked." },
-            { "id": "c", "text": "Farmers oppose the construction of new dams." },
-            { "id": "d", "text": "Hydroelectric power is cheaper than every other source." }
+            {
+              "id": "a",
+              "text": "Rivers should never be used to generate electricity."
+            },
+            {
+              "id": "b",
+              "text": "Dams bring benefits but also costs that are often overlooked."
+            },
+            {
+              "id": "c",
+              "text": "Farmers oppose the construction of new dams."
+            },
+            {
+              "id": "d",
+              "text": "Hydroelectric power is cheaper than every other source."
+            }
           ],
           "answer": "b"
         },
@@ -67,10 +417,22 @@
           "passage_id": "p2",
           "stem": "The author mentions the fish population in order to",
           "choices": [
-            { "id": "a", "text": "prove that dams produce no electricity" },
-            { "id": "b", "text": "give an example of an environmental cost" },
-            { "id": "c", "text": "argue that fishing should be banned" },
-            { "id": "d", "text": "explain how turbines are built" }
+            {
+              "id": "a",
+              "text": "prove that dams produce no electricity"
+            },
+            {
+              "id": "b",
+              "text": "give an example of an environmental cost"
+            },
+            {
+              "id": "c",
+              "text": "argue that fishing should be banned"
+            },
+            {
+              "id": "d",
+              "text": "explain how turbines are built"
+            }
           ],
           "answer": "b"
         },
@@ -79,10 +441,22 @@
           "passage_id": "p2",
           "stem": "Based on the passage, what can be inferred about the villages downstream?",
           "choices": [
-            { "id": "a", "text": "They received more water after the dam was built." },
-            { "id": "b", "text": "They were paid for the loss of their farmland." },
-            { "id": "c", "text": "Their situation was not considered before construction." },
-            { "id": "d", "text": "They had asked for the dam to be built." }
+            {
+              "id": "a",
+              "text": "They received more water after the dam was built."
+            },
+            {
+              "id": "b",
+              "text": "They were paid for the loss of their farmland."
+            },
+            {
+              "id": "c",
+              "text": "Their situation was not considered before construction."
+            },
+            {
+              "id": "d",
+              "text": "They had asked for the dam to be built."
+            }
           ],
           "answer": "c"
         }
@@ -98,10 +472,22 @@
           "video_id": "8pWMifyG5bU",
           "stem": "In the lesson, what is the correct order from smallest to largest?",
           "choices": [
-            { "id": "a", "text": "cells → tissues → organs → organ systems" },
-            { "id": "b", "text": "organs → cells → tissues → organ systems" },
-            { "id": "c", "text": "tissues → cells → organ systems → organs" },
-            { "id": "d", "text": "organ systems → organs → tissues → cells" }
+            {
+              "id": "a",
+              "text": "cells → tissues → organs → organ systems"
+            },
+            {
+              "id": "b",
+              "text": "organs → cells → tissues → organ systems"
+            },
+            {
+              "id": "c",
+              "text": "tissues → cells → organ systems → organs"
+            },
+            {
+              "id": "d",
+              "text": "organ systems → organs → tissues → cells"
+            }
           ],
           "answer": "a"
         },
@@ -110,10 +496,22 @@
           "video_id": "8pWMifyG5bU",
           "stem": "According to the lesson, what do organ systems do?",
           "choices": [
-            { "id": "a", "text": "They replace damaged cells." },
-            { "id": "b", "text": "They work together to carry out the organism's functions." },
-            { "id": "c", "text": "They exist only in single-celled organisms." },
-            { "id": "d", "text": "They turn tissues back into cells." }
+            {
+              "id": "a",
+              "text": "They replace damaged cells."
+            },
+            {
+              "id": "b",
+              "text": "They work together to carry out the organism's functions."
+            },
+            {
+              "id": "c",
+              "text": "They exist only in single-celled organisms."
+            },
+            {
+              "id": "d",
+              "text": "They turn tissues back into cells."
+            }
           ],
           "answer": "b"
         },
@@ -122,8 +520,22 @@
           "video_id": "bIKmw0aTmYc",
           "stem": "In the lesson, the ratio 6:9 is reduced to",
           "choices": [
-            { "id": "a", "text": "2:3" }, { "id": "b", "text": "3:2" },
-            { "id": "c", "text": "6:3" }, { "id": "d", "text": "1:2" }
+            {
+              "id": "a",
+              "text": "2:3"
+            },
+            {
+              "id": "b",
+              "text": "3:2"
+            },
+            {
+              "id": "c",
+              "text": "6:3"
+            },
+            {
+              "id": "d",
+              "text": "1:2"
+            }
           ],
           "answer": "a"
         },
@@ -132,10 +544,22 @@
           "video_id": "bIKmw0aTmYc",
           "stem": "What does a ratio show?",
           "choices": [
-            { "id": "a", "text": "The total of two quantities added together." },
-            { "id": "b", "text": "The relationship between two quantities." },
-            { "id": "c", "text": "The difference between two quantities." },
-            { "id": "d", "text": "The average of two quantities." }
+            {
+              "id": "a",
+              "text": "The total of two quantities added together."
+            },
+            {
+              "id": "b",
+              "text": "The relationship between two quantities."
+            },
+            {
+              "id": "c",
+              "text": "The difference between two quantities."
+            },
+            {
+              "id": "d",
+              "text": "The average of two quantities."
+            }
           ],
           "answer": "b"
         }
@@ -145,56 +569,236 @@
       "id": "vocabulary",
       "weight": 1,
       "items": [
-        { "id": "v1", "stem": "equation", "choices": [
-          { "id": "a", "text": "a statement that two amounts are equal" },
-          { "id": "b", "text": "a list of numbers in order" },
-          { "id": "c", "text": "a question with no answer" },
-          { "id": "d", "text": "a kind of measurement tool" }], "answer": "a" },
-        { "id": "v2", "stem": "variable", "choices": [
-          { "id": "a", "text": "a symbol that stands for a value that can change" },
-          { "id": "b", "text": "a number that is always the same" },
-          { "id": "c", "text": "a mistake in a calculation" },
-          { "id": "d", "text": "the answer to a problem" }], "answer": "a" },
-        { "id": "v3", "stem": "determine", "choices": [
-          { "id": "a", "text": "to find out or decide" },
-          { "id": "b", "text": "to delay something" },
-          { "id": "c", "text": "to destroy" },
-          { "id": "d", "text": "to describe in detail" }], "answer": "a" },
-        { "id": "v4", "stem": "represent", "choices": [
-          { "id": "a", "text": "to stand for something else" },
-          { "id": "b", "text": "to ask again" },
-          { "id": "c", "text": "to make smaller" },
-          { "id": "d", "text": "to present a gift" }], "answer": "a" },
-        { "id": "v5", "stem": "constant", "choices": [
-          { "id": "a", "text": "staying the same" },
-          { "id": "b", "text": "happening once" },
-          { "id": "c", "text": "growing quickly" },
-          { "id": "d", "text": "difficult to see" }], "answer": "a" },
-        { "id": "v6", "stem": "species", "choices": [
-          { "id": "a", "text": "a group of living things that can breed together" },
-          { "id": "b", "text": "a special kind of rock" },
-          { "id": "c", "text": "a unit of distance" },
-          { "id": "d", "text": "a part of a plant cell" }], "answer": "a" },
-        { "id": "v7", "stem": "estimate", "choices": [
-          { "id": "a", "text": "to make a careful guess about an amount" },
-          { "id": "b", "text": "to measure exactly" },
-          { "id": "c", "text": "to write down results" },
-          { "id": "d", "text": "to repeat an experiment" }], "answer": "a" },
-        { "id": "v8", "stem": "process", "choices": [
-          { "id": "a", "text": "a series of steps or changes" },
-          { "id": "b", "text": "a final result" },
-          { "id": "c", "text": "a type of container" },
-          { "id": "d", "text": "an unexpected event" }], "answer": "a" },
-        { "id": "v9", "stem": "evidence", "choices": [
-          { "id": "a", "text": "facts that support a claim" },
-          { "id": "b", "text": "an opinion without proof" },
-          { "id": "c", "text": "a short summary" },
-          { "id": "d", "text": "a mistake in reasoning" }], "answer": "a" },
-        { "id": "v10", "stem": "conclude", "choices": [
-          { "id": "a", "text": "to decide after thinking about the facts" },
-          { "id": "b", "text": "to begin a study" },
-          { "id": "c", "text": "to ask a question" },
-          { "id": "d", "text": "to copy exactly" }], "answer": "a" }
+        {
+          "id": "v1",
+          "stem": "equation",
+          "choices": [
+            {
+              "id": "a",
+              "text": "a statement that two amounts are equal"
+            },
+            {
+              "id": "b",
+              "text": "a list of numbers in order"
+            },
+            {
+              "id": "c",
+              "text": "a question with no answer"
+            },
+            {
+              "id": "d",
+              "text": "a kind of measurement tool"
+            }
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "v2",
+          "stem": "variable",
+          "choices": [
+            {
+              "id": "a",
+              "text": "a symbol that stands for a value that can change"
+            },
+            {
+              "id": "b",
+              "text": "a number that is always the same"
+            },
+            {
+              "id": "c",
+              "text": "a mistake in a calculation"
+            },
+            {
+              "id": "d",
+              "text": "the answer to a problem"
+            }
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "v3",
+          "stem": "determine",
+          "choices": [
+            {
+              "id": "a",
+              "text": "to find out or decide"
+            },
+            {
+              "id": "b",
+              "text": "to delay something"
+            },
+            {
+              "id": "c",
+              "text": "to destroy"
+            },
+            {
+              "id": "d",
+              "text": "to describe in detail"
+            }
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "v4",
+          "stem": "represent",
+          "choices": [
+            {
+              "id": "a",
+              "text": "to stand for something else"
+            },
+            {
+              "id": "b",
+              "text": "to ask again"
+            },
+            {
+              "id": "c",
+              "text": "to make smaller"
+            },
+            {
+              "id": "d",
+              "text": "to present a gift"
+            }
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "v5",
+          "stem": "constant",
+          "choices": [
+            {
+              "id": "a",
+              "text": "staying the same"
+            },
+            {
+              "id": "b",
+              "text": "happening once"
+            },
+            {
+              "id": "c",
+              "text": "growing quickly"
+            },
+            {
+              "id": "d",
+              "text": "difficult to see"
+            }
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "v6",
+          "stem": "species",
+          "choices": [
+            {
+              "id": "a",
+              "text": "a group of living things that can breed together"
+            },
+            {
+              "id": "b",
+              "text": "a special kind of rock"
+            },
+            {
+              "id": "c",
+              "text": "a unit of distance"
+            },
+            {
+              "id": "d",
+              "text": "a part of a plant cell"
+            }
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "v7",
+          "stem": "estimate",
+          "choices": [
+            {
+              "id": "a",
+              "text": "to make a careful guess about an amount"
+            },
+            {
+              "id": "b",
+              "text": "to measure exactly"
+            },
+            {
+              "id": "c",
+              "text": "to write down results"
+            },
+            {
+              "id": "d",
+              "text": "to repeat an experiment"
+            }
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "v8",
+          "stem": "process",
+          "choices": [
+            {
+              "id": "a",
+              "text": "a series of steps or changes"
+            },
+            {
+              "id": "b",
+              "text": "a final result"
+            },
+            {
+              "id": "c",
+              "text": "a type of container"
+            },
+            {
+              "id": "d",
+              "text": "an unexpected event"
+            }
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "v9",
+          "stem": "evidence",
+          "choices": [
+            {
+              "id": "a",
+              "text": "facts that support a claim"
+            },
+            {
+              "id": "b",
+              "text": "an opinion without proof"
+            },
+            {
+              "id": "c",
+              "text": "a short summary"
+            },
+            {
+              "id": "d",
+              "text": "a mistake in reasoning"
+            }
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "v10",
+          "stem": "conclude",
+          "choices": [
+            {
+              "id": "a",
+              "text": "to decide after thinking about the facts"
+            },
+            {
+              "id": "b",
+              "text": "to begin a study"
+            },
+            {
+              "id": "c",
+              "text": "to ask a question"
+            },
+            {
+              "id": "d",
+              "text": "to copy exactly"
+            }
+          ],
+          "answer": "a"
+        }
       ]
     }
   ],
@@ -209,11 +813,34 @@
     }
   },
   "bands": [
-    { "id": "pre_a2", "max_pct": 39, "cefr": "A1~A2", "allow": false },
-    { "id": "pre_b1", "max_pct": 54, "cefr": "A2~B1 경계", "allow": false },
-    { "id": "b1",     "max_pct": 69, "cefr": "B1", "allow": true,
-      "force_duration": "1y", "level_hint": "basic" },
-    { "id": "b2",     "max_pct": 86, "cefr": "B2", "allow": true, "level_hint": "inter" },
-    { "id": "c1",     "max_pct": 100, "cefr": "C1 이상", "allow": true, "level_hint": "adv" }
+    {
+      "id": "a2",
+      "max_pct": 54,
+      "cefr": "A2",
+      "allow": false,
+      "foundation": "f3"
+    },
+    {
+      "id": "b1",
+      "max_pct": 69,
+      "cefr": "B1",
+      "allow": true,
+      "force_duration": "1y",
+      "level_hint": "basic"
+    },
+    {
+      "id": "b2",
+      "max_pct": 86,
+      "cefr": "B2",
+      "allow": true,
+      "level_hint": "inter"
+    },
+    {
+      "id": "c1",
+      "max_pct": 100,
+      "cefr": "C1 이상",
+      "allow": true,
+      "level_hint": "adv"
+    }
   ]
 }

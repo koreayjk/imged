@@ -2,3 +2,6 @@ node_modules/
 dist/
 .env.local
 data/raw/*.tsv
+
+# 로컬 검증용 데모 빌드
+dist-demo

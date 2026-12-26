@@ -8,7 +8,13 @@
     "tracks[].video_ratio: 트랙별 영상 비중 (없으면 session.video_ratio). 영어는 0.2 —",
     "  B1 이상 학생에게 영어는 보는 과목이 아니라 읽고 쓰는 과목이라 문항·에세이 비중을 높였다.",
     "tracks[].days: 배치할 요일(1=월). 없으면 매일. 현재 두 과정 모두 4과목 매일.",
-    "integration.weeks = 실전 통합 구간: 4과목 순환 복습 + 모의고사."
+    "integration.weeks = 실전 통합 구간: 4과목 순환 복습 + 모의고사.",
+    "f1~f3: 기초 과정. 영어 B1 미만·학습 기반이 없는 학생이 GED 과정에 들어가기 전에 거친다.",
+    "  영어는 VOA Learning English(ESL) → 칸 2~6학년 읽기, 수학은 Early math → Arithmetic.",
+    "  각 26주·하루 120분. 영어 누적 약 380시간 (CEFR B1 누적 유도 학습 350~400시간 범위).",
+    "playlist 항목의 '#a-b'는 그 코스의 a~b번째 유닛만 쓴다는 뜻 (한 코스를 단계별로 나눠 배치).",
+    "tracks[].review_on_empty: 새 영상이 없는 날 직전 레슨을 다시 보게 한다 (언어 학습용).",
+    "durations[].session: 전역 session 덮어쓰기. durations[].levels: 생성할 레벨 제한."
   ],
   "session": {
     "warmup_min": 15,
@@ -24,6 +30,200 @@
     }
   },
   "durations": {
+    "f1": {
+      "label": "기초1",
+      "stage": "foundation",
+      "cefr": "A0→A1",
+      "weeks": 26,
+      "study_days_per_week": 5,
+      "tier": "T0",
+      "daily_total_min": 120,
+      "levels": [
+        "basic"
+      ],
+      "session": {
+        "warmup_min": 10,
+        "checkin_min": 5,
+        "essay_weekday": 0
+      },
+      "note": "영어 첫걸음. 어린이용 VOA 코스로 듣고 따라 말하기부터 시작하고, 수학은 수 세기·덧셈·뺄셈.",
+      "styles": {
+        "parallel": {
+          "tracks": [
+            {
+              "name": "english",
+              "label": "영어",
+              "weeks": [
+                1,
+                24
+              ],
+              "daily_min": 3,
+              "review_on_empty": true,
+              "video_ratio": 0.3,
+              "playlist": [
+                "voa-anna",
+                "voa-lle1#1-2"
+              ]
+            },
+            {
+              "name": "math",
+              "label": "수학",
+              "weeks": [
+                1,
+                24
+              ],
+              "daily_min": 2,
+              "playlist": [
+                "early-math",
+                "arithmetic#1-3"
+              ]
+            }
+          ],
+          "integration": {
+            "weeks": [
+              25,
+              26
+            ],
+            "kind": "review"
+          }
+        }
+      }
+    },
+    "f2": {
+      "label": "기초2",
+      "stage": "foundation",
+      "cefr": "A1→A2",
+      "weeks": 26,
+      "study_days_per_week": 5,
+      "tier": "T0",
+      "daily_total_min": 120,
+      "levels": [
+        "basic"
+      ],
+      "session": {
+        "warmup_min": 10,
+        "checkin_min": 5,
+        "essay_weekday": 0
+      },
+      "note": "영어 기초. VOA 초급 후반과 품사·짧은 글 읽기, 수학은 분수·소수까지.",
+      "styles": {
+        "parallel": {
+          "tracks": [
+            {
+              "name": "english",
+              "label": "영어",
+              "weeks": [
+                1,
+                24
+              ],
+              "daily_min": 3,
+              "review_on_empty": true,
+              "video_ratio": 0.3,
+              "playlist": [
+                "voa-lle1#3-4",
+                "grammar#1-5",
+                "reading-2"
+              ]
+            },
+            {
+              "name": "math",
+              "label": "수학",
+              "weeks": [
+                1,
+                24
+              ],
+              "daily_min": 2,
+              "playlist": [
+                "arithmetic#4-12"
+              ]
+            }
+          ],
+          "integration": {
+            "weeks": [
+              25,
+              26
+            ],
+            "kind": "review"
+          }
+        }
+      }
+    },
+    "f3": {
+      "label": "기초3",
+      "stage": "foundation",
+      "cefr": "A2→B1",
+      "weeks": 26,
+      "study_days_per_week": 5,
+      "tier": "T0",
+      "daily_total_min": 120,
+      "levels": [
+        "basic"
+      ],
+      "session": {
+        "warmup_min": 10,
+        "checkin_min": 5,
+        "essay_weekday": 0
+      },
+      "note": "GED 준비. 3~6학년 수준 읽기 전략과 중학 과학을 영어로 배우며 GED 과정 진입 수준까지 올린다.",
+      "styles": {
+        "parallel": {
+          "tracks": [
+            {
+              "name": "english",
+              "label": "영어",
+              "weeks": [
+                1,
+                24
+              ],
+              "daily_min": 3,
+              "review_on_empty": true,
+              "video_ratio": 0.3,
+              "playlist": [
+                "voa-lle2",
+                "reading-3",
+                "reading-4",
+                "reading-5",
+                "reading-6"
+              ]
+            },
+            {
+              "name": "math",
+              "label": "수학",
+              "weeks": [
+                1,
+                24
+              ],
+              "daily_min": 2,
+              "playlist": [
+                "arithmetic#13-19"
+              ]
+            },
+            {
+              "name": "science",
+              "label": "과학",
+              "weeks": [
+                1,
+                24
+              ],
+              "daily_min": 1,
+              "playlist": [
+                "ms-biology",
+                "ms-earth-space",
+                "ms-chemistry",
+                "ms-physics"
+              ]
+            }
+          ],
+          "integration": {
+            "weeks": [
+              25,
+              26
+            ],
+            "kind": "review"
+          }
+        }
+      }
+    },
     "6m": {
       "label": "6개월",
       "weeks": 26,
@@ -45,7 +245,10 @@
               "video_ratio": 0.2,
               "playlist": [
                 "sat-reading-writing",
+                "reading-7",
+                "reading-8",
                 "grammar",
+                "reading-9",
                 "sat-rw-full"
               ]
             },
@@ -100,7 +303,8 @@
             ]
           }
         }
-      }
+      },
+      "stage": "ged"
     },
     "1y": {
       "label": "1년",
@@ -123,7 +327,10 @@
               "video_ratio": 0.2,
               "playlist": [
                 "sat-reading-writing",
+                "reading-7",
+                "reading-8",
                 "grammar",
+                "reading-9",
                 "sat-rw-full"
               ]
             },
@@ -182,7 +389,8 @@
             ]
           }
         }
-      }
+      },
+      "stage": "ged"
     }
   }
 }

@@ -27,9 +27,9 @@ export default function Quiz() {
     const subject = block.type === 'study'
       ? (block.track === 'english' ? 'rla' : block.track === 't0' || block.track === 'math' ? 'math' : block.track!)
       : block.subject ?? 'math'
-    return practiceQuestions(subject === 'science' || subject === 'social' ? 'rla' : subject, n)
+    return practiceQuestions(subject === 'science' || subject === 'social' ? 'rla' : subject, n, p.duration)
     // 데모: 과학·사회 자체 문항이 아직 없어 영어(지문분석) 문항으로 대체. 문제은행 확장 시 제거.
-  }, [block])
+  }, [block, p.duration])
 
   const [idx, setIdx] = useState(0)
   const [chosen, setChosen] = useState<string | null>(null)
@@ -39,7 +39,20 @@ export default function Quiz() {
 
   if (!roadmap) return <div className="page muted">{t.loading}</div>
   if (!block) return <div className="page">{t.blockNotFound} <Link to="/today">{t.toToday}</Link></div>
-  if (questions.length === 0) return <div className="page">{t.noQuestions}</div>
+  if (questions.length === 0) {
+    // 문항이 없다고 블록을 못 끝내면 그날 과제가 영영 막힌다
+    return (
+      <div className="page narrow">
+        <div className="card">
+          <p>{t.quizPending}</p>
+          <button
+            className="primary"
+            onClick={() => { store.completeBlock(di, bi, roadmap.days[di].blocks.length); nav('/today') }}
+          >{t.completeBlock}</button>
+        </div>
+      </div>
+    )
+  }
 
   const lang = p.nativeLang
   const q = questions[idx]

@@ -2,10 +2,10 @@ import { Link } from 'react-router-dom'
 import { useAppState } from '../lib/useStore'
 import { store } from '../lib/store'
 import { useRoadmap, blockTitle, needsQuiz, isEssayBlock } from '../lib/roadmap'
-import { useT, type Dict } from '../lib/i18n'
+import { useT, durationLabel, type Dict } from '../lib/i18n'
 import { computeStats } from '../lib/stats'
 import PlanRail from './PlanRail'
-import type { Block } from '../lib/types'
+import { isFoundation, type Block, type Duration } from '../lib/types'
 
 function BlockRow({ t, b, dayIndex, blockIndex, active, done, totalBlocks }: {
   t: Dict; b: Block; dayIndex: number; blockIndex: number; active: boolean; done: boolean; totalBlocks: number
@@ -22,6 +22,7 @@ function BlockRow({ t, b, dayIndex, blockIndex, active, done, totalBlocks }: {
       <div className="block-head">
         <span className="block-icon">{icon}</span>
         <span className="block-title">{blockTitle(t, b)}</span>
+        {b.review ? <span className="badge review">{t.reviewBadge}</span> : null}
         {b.minutes ? <span className="badge">{t.minutes(b.minutes)}</span> : null}
       </div>
 
@@ -80,6 +81,9 @@ function BlockRow({ t, b, dayIndex, blockIndex, active, done, totalBlocks }: {
   )
 }
 
+/** 기초 과정의 진급 순서. 기초3 다음은 영어 선별을 다시 본다. */
+const NEXT_COURSE: Partial<Record<Duration, Duration>> = { f1: 'f2', f2: 'f3' }
+
 export default function Today() {
   const state = useAppState()
   const { t } = useT()
@@ -116,7 +120,25 @@ export default function Today() {
         </div>
         <div className="progressbar"><div style={{ width: `${(doneCount / day.blocks.length) * 100}%` }} /></div>
 
-        {allDone && <div className="card celebrate">{t.allDone}</div>}
+        {allDone && (
+          <div className="card celebrate">
+            {isFoundation(p.duration) ? (
+              NEXT_COURSE[p.duration!] ? (
+                <>
+                  <p>{t.allDone}</p>
+                  <button className="primary" onClick={() => store.startCourse(NEXT_COURSE[p.duration!]!)}>
+                    {t.fndNext(durationLabel(t, NEXT_COURSE[p.duration!]!))}
+                  </button>
+                </>
+              ) : (
+                <>
+                  <p>{t.fndRescreen}</p>
+                  <button className="primary" onClick={() => store.startCourse(null)}>{t.fndRescreenBtn}</button>
+                </>
+              )
+            ) : t.allDone}
+          </div>
+        )}
         {ds.finished && !allDone && (
           <div className="card celebrate">{t.dayDone}</div>
         )}

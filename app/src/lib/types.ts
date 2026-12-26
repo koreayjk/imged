@@ -1,7 +1,10 @@
-export type Duration = '6m' | '1y'
+/** 과정 키. f1~f3 = 기초 과정(영어 B1 미만), 6m·1y = GED 과정 */
+export type Duration = 'f1' | 'f2' | 'f3' | '6m' | '1y'
+export const FOUNDATION: Duration[] = ['f1', 'f2', 'f3']
+export const isFoundation = (d: Duration | null | undefined): boolean => !!d && FOUNDATION.includes(d)
 export type Level = 'basic' | 'inter' | 'adv'
 export type Subject = 'math' | 'rla' | 'science' | 'social'
-export type Lang = 'en' | 'ko' | 'zh' | 'th'
+export type Lang = 'en' | 'ko' | 'zh' | 'th' | 'my'
 
 export interface Video {
   title: string
@@ -14,6 +17,8 @@ export interface Video {
   unit: string
   lesson: string
   subject: Subject
+  /** 영상 출처 — 저작권 표기가 다르다 (khan: CC BY-NC-SA, voa: 퍼블릭 도메인) */
+  source?: 'khan' | 'voa'
 }
 
 export interface Block {
@@ -25,6 +30,8 @@ export interface Block {
   subject?: Subject
   videos?: Video[]
   practice_minutes?: number
+  /** 새 영상 없이 직전 레슨을 다시 보는 복습 블록 */
+  review?: boolean
 }
 
 export interface SyllabusDay {
@@ -43,6 +50,8 @@ export interface SyllabusTemplate {
 
 export interface Question {
   subject: Subject | 'rla'
+  /** 기초 과정 전용 문항이면 그 단계 */
+  stage?: 'f1' | 'f2' | 'f3'
   skill_tag: string
   difficulty: number
   format: string
@@ -99,7 +108,7 @@ export interface DayState {
 }
 
 export const DURATION_LABEL: Record<Duration, string> = {
-  '6m': '6개월', '1y': '1년',
+  f1: '기초1', f2: '기초2', f3: '기초3', '6m': '6개월', '1y': '1년',
 }
 export const LEVEL_LABEL: Record<Level, string> = {
   basic: '기초', inter: '중급', adv: '상급',

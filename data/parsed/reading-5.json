@@ -1,0 +1,556 @@
+{
+  "key": "reading-5",
+  "tier": "T0",
+  "subject": "rla",
+  "slug": "cc-5th-reading-vocab",
+  "scraped_at": "2026-12-26T13:53:59Z",
+  "source": "tsv-export",
+  "course_title": "5th grade reading & vocabulary ",
+  "course_slug": "cc-5th-reading-vocab",
+  "units": [
+    {
+      "title": "Imaginative Worlds",
+      "slug": "x798e47233e450b09:cc-5th-imaginative-worlds",
+      "relative_url": "/ela/cc-5th-reading-vocab/x798e47233e450b09:cc-5th-imaginative-worlds",
+      "lessons": [
+        {
+          "title": "Building knowledge",
+          "slug": "x798e47233e450b09:building-knowledge",
+          "videos": [],
+          "exercise_count": 0
+        },
+        {
+          "title": "Close reading: fiction",
+          "slug": "x798e47233e450b09:close-reading",
+          "videos": [
+            {
+              "title": "Making objective summaries of literary texts | Reading",
+              "slug": "v/making-objective-summaries-of-literary-texts-reading",
+              "youtube_id": "jeDCQhJqD7o",
+              "youtube_url": "https://www.youtube.com/watch?v=jeDCQhJqD7o",
+              "duration_sec": 314,
+              "relative_url": "/ela/pisa-2025-english-supplement/x0fbe4cb2373ed873:8th-grade-reading-vocabulary/x0fbe4cb2373ed873:crossing-the-line/v/making-objective-summaries-of-literary-texts-reading"
+            },
+            {
+              "title": "Character actions in stories | Reading",
+              "slug": "v/character-actions-in-stories-reading",
+              "youtube_id": "tW9TG22U3Go",
+              "youtube_url": "https://www.youtube.com/watch?v=tW9TG22U3Go",
+              "duration_sec": 241,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading-little-red-riding-hood/v/character-actions-in-stories-reading"
+            },
+            {
+              "title": "How point of view affects readers",
+              "slug": "v/how-pov-affects-readers-reading",
+              "youtube_id": "XIfYK4tpl2Y",
+              "youtube_url": "https://www.youtube.com/watch?v=XIfYK4tpl2Y",
+              "duration_sec": 314,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:determining-point-of-view-8/v/how-pov-affects-readers-reading"
+            },
+            {
+              "title": "What do pictures bring to a story? | Reading",
+              "slug": "v/what-do-pictures-bring-to-a-story-reading",
+              "youtube_id": "0zoZmYbJ3tE",
+              "youtube_url": "https://www.youtube.com/watch?v=0zoZmYbJ3tE",
+              "duration_sec": 161,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading-little-red-riding-hood/v/what-do-pictures-bring-to-a-story-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Close reading: informational text",
+          "slug": "x798e47233e450b09:close-reading-informational-text",
+          "videos": [
+            {
+              "title": "Making inferences in informational texts",
+              "slug": "v/making-inferences-in-informational-texts-reading-khan-academy",
+              "youtube_id": "gUW2jit3uvo",
+              "youtube_url": "https://www.youtube.com/watch?v=gUW2jit3uvo",
+              "duration_sec": 308,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-rural-suburban-urban/xfb4fc0bf01437792:rural-suburban-urban-reading-for-understanding-informational/v/making-inferences-in-informational-texts-reading-khan-academy"
+            },
+            {
+              "title": "What is a main idea? | Reading",
+              "slug": "v/what-is-a-main-idea-reading-khan-academy",
+              "youtube_id": "4swFGRhQoMI",
+              "youtube_url": "https://www.youtube.com/watch?v=4swFGRhQoMI",
+              "duration_sec": 314,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/what-is-a-main-idea-reading-khan-academy"
+            },
+            {
+              "title": "How do writers use examples to get their points across?",
+              "slug": "v/using-examples-reading",
+              "youtube_id": "g9qWsEJakbQ",
+              "youtube_url": "https://www.youtube.com/watch?v=g9qWsEJakbQ",
+              "duration_sec": 221,
+              "relative_url": "/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:integration-of-knowledge-and-ideas-7/x7538838f96af3430:evaluating-claims-and-arguments-7/v/using-examples-reading"
+            },
+            {
+              "title": "Analyzing an author's purpose",
+              "slug": "v/analyzing-an-author-s-purpose-reading",
+              "youtube_id": "R_bgo8j6jxc",
+              "youtube_url": "https://www.youtube.com/watch?v=R_bgo8j6jxc",
+              "duration_sec": 381,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:identifying-authors-purpose-8/v/analyzing-an-author-s-purpose-reading"
+            },
+            {
+              "title": "Reading multiple accounts of the same topic | Reading ",
+              "slug": "v/reading-multiple-accounts-of-the-same-topic",
+              "youtube_id": "tQhLQQcJZyo",
+              "youtube_url": "https://www.youtube.com/watch?v=tQhLQQcJZyo",
+              "duration_sec": 213,
+              "relative_url": "/ela/6th-grade-english-foundations/x8ef91c92d1f1906c:1st-quarter/x8ef91c92d1f1906c:comprehending-informational-texts/v/reading-multiple-accounts-of-the-same-topic"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Applying vocabulary knowledge",
+          "slug": "x798e47233e450b09:applying-knowledge",
+          "videos": [
+            {
+              "title": "Making inferences in literary texts",
+              "slug": "v/making-inferences-in-literary-texts-reading",
+              "youtube_id": "INFWXZ_tl4M",
+              "youtube_url": "https://www.youtube.com/watch?v=INFWXZ_tl4M",
+              "duration_sec": 215,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:reading-for-understanding/v/making-inferences-in-literary-texts-reading"
+            },
+            {
+              "title": "Using context clues to figure out new words",
+              "slug": "v/using-context-clues-to-figure-out-new-words-reading",
+              "youtube_id": "CiNggzdWkIo",
+              "youtube_url": "https://www.youtube.com/watch?v=CiNggzdWkIo",
+              "duration_sec": 288,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:applying-knowledge/v/using-context-clues-to-figure-out-new-words-reading"
+            },
+            {
+              "title": "Figurative language",
+              "slug": "v/figurative-language-reading",
+              "youtube_id": "lzKj-bLvrYQ",
+              "youtube_url": "https://www.youtube.com/watch?v=lzKj-bLvrYQ",
+              "duration_sec": 358,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets/xaf0c1b5d7010608e:applying-knowledge/v/figurative-language-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: fiction; The Boy in the Painting",
+          "slug": "x798e47233e450b09:reading-for-understanding-creative-fiction-the-boy-in-the-painting",
+          "videos": [
+            {
+              "title": "Developing themes",
+              "slug": "v/developing-themes-reading",
+              "youtube_id": "D2FFijvA00I",
+              "youtube_url": "https://www.youtube.com/watch?v=D2FFijvA00I",
+              "duration_sec": 331,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:analyzing-themes-9-indiana/v/developing-themes-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: fiction; The Dawning",
+          "slug": "x798e47233e450b09:reading-for-understanding",
+          "videos": [
+            {
+              "title": "Character change",
+              "slug": "v/character-change-reading",
+              "youtube_id": "KC6WY06twwc",
+              "youtube_url": "https://www.youtube.com/watch?v=KC6WY06twwc",
+              "duration_sec": 333,
+              "relative_url": "/ela/new-6th-grade-reading-and-vocabulary/x8ddea1200317e822:integration-of-knowledge-and-ideas-long-passage-practice-6/x8ddea1200317e822:integration-of-knowledge-and-ideas-reading-literary-texts-6/v/character-change-reading"
+            },
+            {
+              "title": "Reading within and across genres | Reading",
+              "slug": "v/reading-within-and-across-genres-reading",
+              "youtube_id": "YxXfltZZOdI",
+              "youtube_url": "https://www.youtube.com/watch?v=YxXfltZZOdI",
+              "duration_sec": 324,
+              "relative_url": "/ela/6th-grade-english-foundations/x8ef91c92d1f1906c:1st-quarter/x8ef91c92d1f1906c:comprehending-literary-texts/v/reading-within-and-across-genres-reading"
+            }
+          ],
+          "exercise_count": 1
+        }
+      ]
+    },
+    {
+      "title": "Athletes in Action",
+      "slug": "x798e47233e450b09:cc-5th-athletes-in-action",
+      "relative_url": "/ela/cc-5th-reading-vocab/x798e47233e450b09:cc-5th-athletes-in-action",
+      "lessons": [
+        {
+          "title": "Building knowledge",
+          "slug": "x798e47233e450b09:untitled-70",
+          "videos": [],
+          "exercise_count": 0
+        },
+        {
+          "title": "Close reading: informational text; Title IX",
+          "slug": "x798e47233e450b09:close-reading-informational-text-title-ix",
+          "videos": [
+            {
+              "title": "Making inferences in informational texts",
+              "slug": "v/making-inferences-in-informational-texts-reading-khan-academy",
+              "youtube_id": "gUW2jit3uvo",
+              "youtube_url": "https://www.youtube.com/watch?v=gUW2jit3uvo",
+              "duration_sec": 308,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-rural-suburban-urban/xfb4fc0bf01437792:rural-suburban-urban-reading-for-understanding-informational/v/making-inferences-in-informational-texts-reading-khan-academy"
+            },
+            {
+              "title": "How can a text have two or more central ideas?",
+              "slug": "v/two-or-more-main-ideas-reading",
+              "youtube_id": "GvWH9ZXy9gY",
+              "youtube_url": "https://www.youtube.com/watch?v=GvWH9ZXy9gY",
+              "duration_sec": 215,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:determining-central-ideas-9-indiana/v/two-or-more-main-ideas-reading"
+            },
+            {
+              "title": "How do writers use examples to get their points across?",
+              "slug": "v/using-examples-reading",
+              "youtube_id": "g9qWsEJakbQ",
+              "youtube_url": "https://www.youtube.com/watch?v=g9qWsEJakbQ",
+              "duration_sec": 221,
+              "relative_url": "/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:integration-of-knowledge-and-ideas-7/x7538838f96af3430:evaluating-claims-and-arguments-7/v/using-examples-reading"
+            },
+            {
+              "title": "Quantitative information in texts",
+              "slug": "v/quantitative-information-in-texts-reading",
+              "youtube_id": "WzQGeCzOTyk",
+              "youtube_url": "https://www.youtube.com/watch?v=WzQGeCzOTyk",
+              "duration_sec": 291,
+              "relative_url": "/ela/new-6th-grade-reading-and-vocabulary/x8ddea1200317e822:integration-of-knowledge-and-ideas-6/x8ddea1200317e822:understanding-visual-evidence/v/quantitative-information-in-texts-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Close reading: informational text; Fast and Female",
+          "slug": "x798e47233e450b09:close-reading-informational-text-fast-and-female",
+          "videos": [
+            {
+              "title": "Reading multiple accounts of the same topic | Reading ",
+              "slug": "v/reading-multiple-accounts-of-the-same-topic",
+              "youtube_id": "tQhLQQcJZyo",
+              "youtube_url": "https://www.youtube.com/watch?v=tQhLQQcJZyo",
+              "duration_sec": 213,
+              "relative_url": "/ela/6th-grade-english-foundations/x8ef91c92d1f1906c:1st-quarter/x8ef91c92d1f1906c:comprehending-informational-texts/v/reading-multiple-accounts-of-the-same-topic"
+            },
+            {
+              "title": "Reading more than one source on a topic",
+              "slug": "v/reading-more-than-one-source-on-a-topic-reading-khan-academy",
+              "youtube_id": "lcXgSEF4iCM",
+              "youtube_url": "https://www.youtube.com/watch?v=lcXgSEF4iCM",
+              "duration_sec": 196,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:reading-for-understanding-informational-text/v/reading-more-than-one-source-on-a-topic-reading-khan-academy"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Applying vocabulary knowledge",
+          "slug": "x798e47233e450b09:applying-vocabulary-knowledge",
+          "videos": [
+            {
+              "title": "Using context clues to figure out new words",
+              "slug": "v/using-context-clues-to-figure-out-new-words-reading",
+              "youtube_id": "CiNggzdWkIo",
+              "youtube_url": "https://www.youtube.com/watch?v=CiNggzdWkIo",
+              "duration_sec": 288,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:applying-knowledge/v/using-context-clues-to-figure-out-new-words-reading"
+            },
+            {
+              "title": "Latin and Greek roots and affixes",
+              "slug": "v/latin-and-greek-roots-and-affixes-reading",
+              "youtube_id": "fiaPqgwJFo4",
+              "youtube_url": "https://www.youtube.com/watch?v=fiaPqgwJFo4",
+              "duration_sec": 383,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:word-study-in-9/x068d7167a2598a90:roots-prefixes-and-suffixes-in-9/v/latin-and-greek-roots-and-affixes-reading"
+            },
+            {
+              "title": "Connotation",
+              "slug": "v/connotation-reading",
+              "youtube_id": "XRt1N0sJJQo",
+              "youtube_url": "https://www.youtube.com/watch?v=XRt1N0sJJQo",
+              "duration_sec": 322,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:crossing-the-line-9-indiana/x068d7167a2598a90:interpreting-words-in-context-9-indiana/v/connotation-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: informational text",
+          "slug": "x798e47233e450b09:reading-for-understanding-informational-text",
+          "videos": [
+            {
+              "title": "Creating objective summaries",
+              "slug": "v/creating-objective-summaries-reading-khan-academy",
+              "youtube_id": "5Eepm6Px5pc",
+              "youtube_url": "https://www.youtube.com/watch?v=5Eepm6Px5pc",
+              "duration_sec": 218,
+              "relative_url": "/ela/new-6th-grade-reading-and-vocabulary/x8ddea1200317e822:key-ideas-and-details-6/x8ddea1200317e822:main-idea-and-theme/v/creating-objective-summaries-reading-khan-academy"
+            },
+            {
+              "title": "What is an argument?",
+              "slug": "v/what-is-an-argument-reading",
+              "youtube_id": "NXO3KT8bne4",
+              "youtube_url": "https://www.youtube.com/watch?v=NXO3KT8bne4",
+              "duration_sec": 277,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:integration-of-knowledge-and-ideas-8/x435b1de09a877dd7:evaluating-claims-and-arguments-8/v/what-is-an-argument-reading"
+            },
+            {
+              "title": "Evaluating a source’s reasoning and evidence",
+              "slug": "v/evaluating-a-sources-reasoning-and-evidence",
+              "youtube_id": "v4HhzvSgUpU",
+              "youtube_url": "https://www.youtube.com/watch?v=v4HhzvSgUpU",
+              "duration_sec": 442,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets/xaf0c1b5d7010608e:close-reading-opinions/v/evaluating-a-sources-reasoning-and-evidence"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: poetry",
+          "slug": "x798e47233e450b09:reading-for-understanding-poetry",
+          "videos": [
+            {
+              "title": "Developing themes",
+              "slug": "v/developing-themes-reading",
+              "youtube_id": "D2FFijvA00I",
+              "youtube_url": "https://www.youtube.com/watch?v=D2FFijvA00I",
+              "duration_sec": 331,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:analyzing-themes-9-indiana/v/developing-themes-reading"
+            },
+            {
+              "title": "The elements of a poem",
+              "slug": "v/the-elements-of-a-poem-reading",
+              "youtube_id": "LO21tYrTD8Y",
+              "youtube_url": "https://www.youtube.com/watch?v=LO21tYrTD8Y",
+              "duration_sec": 306,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:reading-for-understanding-drama-and-poetry/v/the-elements-of-a-poem-reading"
+            },
+            {
+              "title": "How point of view affects readers",
+              "slug": "v/how-pov-affects-readers-reading",
+              "youtube_id": "XIfYK4tpl2Y",
+              "youtube_url": "https://www.youtube.com/watch?v=XIfYK4tpl2Y",
+              "duration_sec": 314,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:determining-point-of-view-8/v/how-pov-affects-readers-reading"
+            },
+            {
+              "title": "Different mediums and the tone of the text",
+              "slug": "v/different-mediums-and-the-tone-of-the-text",
+              "youtube_id": "ZASEsKwEvqE",
+              "youtube_url": "https://www.youtube.com/watch?v=ZASEsKwEvqE",
+              "duration_sec": 339,
+              "relative_url": "/ela/new-6th-grade-reading-and-vocabulary/x8ddea1200317e822:integration-of-knowledge-and-ideas-long-passage-practice-6/x8ddea1200317e822:integration-of-knowledge-and-ideas-reading-informational-texts-6/v/different-mediums-and-the-tone-of-the-text"
+            }
+          ],
+          "exercise_count": 1
+        }
+      ]
+    },
+    {
+      "title": "Inventing Progress",
+      "slug": "x798e47233e450b09:cc-5th-inventing-progress",
+      "relative_url": "/ela/cc-5th-reading-vocab/x798e47233e450b09:cc-5th-inventing-progress",
+      "lessons": [
+        {
+          "title": "Building knowledge",
+          "slug": "x798e47233e450b09:inventing-progress-building-knowledge",
+          "videos": [],
+          "exercise_count": 0
+        },
+        {
+          "title": "Close reading: informational text",
+          "slug": "x798e47233e450b09:inventing-progress-close-reading-informational",
+          "videos": [
+            {
+              "title": "Creating objective summaries",
+              "slug": "v/creating-objective-summaries-reading-khan-academy",
+              "youtube_id": "5Eepm6Px5pc",
+              "youtube_url": "https://www.youtube.com/watch?v=5Eepm6Px5pc",
+              "duration_sec": 218,
+              "relative_url": "/ela/new-6th-grade-reading-and-vocabulary/x8ddea1200317e822:key-ideas-and-details-6/x8ddea1200317e822:main-idea-and-theme/v/creating-objective-summaries-reading-khan-academy"
+            },
+            {
+              "title": "How can a text have two or more central ideas?",
+              "slug": "v/two-or-more-main-ideas-reading",
+              "youtube_id": "GvWH9ZXy9gY",
+              "youtube_url": "https://www.youtube.com/watch?v=GvWH9ZXy9gY",
+              "duration_sec": 215,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:determining-central-ideas-9-indiana/v/two-or-more-main-ideas-reading"
+            },
+            {
+              "title": "How do writers use examples to get their points across?",
+              "slug": "v/using-examples-reading",
+              "youtube_id": "g9qWsEJakbQ",
+              "youtube_url": "https://www.youtube.com/watch?v=g9qWsEJakbQ",
+              "duration_sec": 221,
+              "relative_url": "/ela/7th-grade-reading-and-vocabulary/x7538838f96af3430:integration-of-knowledge-and-ideas-7/x7538838f96af3430:evaluating-claims-and-arguments-7/v/using-examples-reading"
+            },
+            {
+              "title": "Interpreting text features",
+              "slug": "v/interpreting-text-features-reading",
+              "youtube_id": "Zx2A9WAswCo",
+              "youtube_url": "https://www.youtube.com/watch?v=Zx2A9WAswCo",
+              "duration_sec": 190,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/interpreting-text-features-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Close reading: argumentative text",
+          "slug": "x798e47233e450b09:close-reading-argumentative-text",
+          "videos": [
+            {
+              "title": "The structures of informational texts",
+              "slug": "v/the-structures-of-informational-texts-reading",
+              "youtube_id": "D0YUpfLofgQ",
+              "youtube_url": "https://www.youtube.com/watch?v=D0YUpfLofgQ",
+              "duration_sec": 372,
+              "relative_url": "/ela/4th-grade-reading-and-vocab/xe0e52cf20ce2546d:craft-and-structure-4/xe0e52cf20ce2546d:identifying-text-structure-4/v/the-structures-of-informational-texts-reading"
+            },
+            {
+              "title": "Analyzing an author's purpose",
+              "slug": "v/analyzing-an-author-s-purpose-reading",
+              "youtube_id": "R_bgo8j6jxc",
+              "youtube_url": "https://www.youtube.com/watch?v=R_bgo8j6jxc",
+              "duration_sec": 381,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:identifying-authors-purpose-8/v/analyzing-an-author-s-purpose-reading"
+            },
+            {
+              "title": "What is an argument?",
+              "slug": "v/what-is-an-argument-reading",
+              "youtube_id": "NXO3KT8bne4",
+              "youtube_url": "https://www.youtube.com/watch?v=NXO3KT8bne4",
+              "duration_sec": 277,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:integration-of-knowledge-and-ideas-8/x435b1de09a877dd7:evaluating-claims-and-arguments-8/v/what-is-an-argument-reading"
+            },
+            {
+              "title": "Evaluating a source’s reasoning and evidence",
+              "slug": "v/evaluating-a-sources-reasoning-and-evidence",
+              "youtube_id": "v4HhzvSgUpU",
+              "youtube_url": "https://www.youtube.com/watch?v=v4HhzvSgUpU",
+              "duration_sec": 442,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets/xaf0c1b5d7010608e:close-reading-opinions/v/evaluating-a-sources-reasoning-and-evidence"
+            },
+            {
+              "title": "Reading more than one source on a topic",
+              "slug": "v/reading-more-than-one-source-on-a-topic-reading-khan-academy",
+              "youtube_id": "lcXgSEF4iCM",
+              "youtube_url": "https://www.youtube.com/watch?v=lcXgSEF4iCM",
+              "duration_sec": 196,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:reading-for-understanding-informational-text/v/reading-more-than-one-source-on-a-topic-reading-khan-academy"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Applying vocabulary knowledge",
+          "slug": "x798e47233e450b09:untitled-99",
+          "videos": [
+            {
+              "title": "Using context clues to figure out new words",
+              "slug": "v/using-context-clues-to-figure-out-new-words-reading",
+              "youtube_id": "CiNggzdWkIo",
+              "youtube_url": "https://www.youtube.com/watch?v=CiNggzdWkIo",
+              "duration_sec": 288,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:applying-knowledge/v/using-context-clues-to-figure-out-new-words-reading"
+            },
+            {
+              "title": "Latin and Greek roots and affixes",
+              "slug": "v/latin-and-greek-roots-and-affixes-reading",
+              "youtube_id": "fiaPqgwJFo4",
+              "youtube_url": "https://www.youtube.com/watch?v=fiaPqgwJFo4",
+              "duration_sec": 383,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:word-study-in-9/x068d7167a2598a90:roots-prefixes-and-suffixes-in-9/v/latin-and-greek-roots-and-affixes-reading"
+            },
+            {
+              "title": "Connotation",
+              "slug": "v/connotation-reading",
+              "youtube_id": "XRt1N0sJJQo",
+              "youtube_url": "https://www.youtube.com/watch?v=XRt1N0sJJQo",
+              "duration_sec": 322,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:crossing-the-line-9-indiana/x068d7167a2598a90:interpreting-words-in-context-9-indiana/v/connotation-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: fiction; The Ingenuity Fair",
+          "slug": "x798e47233e450b09:reading-for-understanding-fiction-the-ingenuity-fair",
+          "videos": [
+            {
+              "title": "Making inferences in literary texts",
+              "slug": "v/making-inferences-in-literary-texts-reading",
+              "youtube_id": "INFWXZ_tl4M",
+              "youtube_url": "https://www.youtube.com/watch?v=INFWXZ_tl4M",
+              "duration_sec": 215,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:reading-for-understanding/v/making-inferences-in-literary-texts-reading"
+            },
+            {
+              "title": "Making objective summaries of literary texts | Reading",
+              "slug": "v/making-objective-summaries-of-literary-texts-reading",
+              "youtube_id": "jeDCQhJqD7o",
+              "youtube_url": "https://www.youtube.com/watch?v=jeDCQhJqD7o",
+              "duration_sec": 314,
+              "relative_url": "/ela/pisa-2025-english-supplement/x0fbe4cb2373ed873:8th-grade-reading-vocabulary/x0fbe4cb2373ed873:crossing-the-line/v/making-objective-summaries-of-literary-texts-reading"
+            },
+            {
+              "title": "The elements of a story",
+              "slug": "v/the-elements-of-a-story-reading",
+              "youtube_id": "Zr1xLtSMMLo",
+              "youtube_url": "https://www.youtube.com/watch?v=Zr1xLtSMMLo",
+              "duration_sec": 314,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-fiction/v/the-elements-of-a-story-reading"
+            },
+            {
+              "title": "How point of view affects readers",
+              "slug": "v/how-pov-affects-readers-reading",
+              "youtube_id": "XIfYK4tpl2Y",
+              "youtube_url": "https://www.youtube.com/watch?v=XIfYK4tpl2Y",
+              "duration_sec": 314,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:determining-point-of-view-8/v/how-pov-affects-readers-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: fiction; Robots and Turtles",
+          "slug": "x798e47233e450b09:reading-for-understanding-fiction-robots-rivals",
+          "videos": [
+            {
+              "title": "Developing themes",
+              "slug": "v/developing-themes-reading",
+              "youtube_id": "D2FFijvA00I",
+              "youtube_url": "https://www.youtube.com/watch?v=D2FFijvA00I",
+              "duration_sec": 331,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:analyzing-themes-9-indiana/v/developing-themes-reading"
+            },
+            {
+              "title": "Character actions in stories | Reading",
+              "slug": "v/character-actions-in-stories-reading",
+              "youtube_id": "tW9TG22U3Go",
+              "youtube_url": "https://www.youtube.com/watch?v=tW9TG22U3Go",
+              "duration_sec": 241,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading-little-red-riding-hood/v/character-actions-in-stories-reading"
+            },
+            {
+              "title": "Reading within and across genres | Reading",
+              "slug": "v/reading-within-and-across-genres-reading",
+              "youtube_id": "YxXfltZZOdI",
+              "youtube_url": "https://www.youtube.com/watch?v=YxXfltZZOdI",
+              "duration_sec": 324,
+              "relative_url": "/ela/6th-grade-english-foundations/x8ef91c92d1f1906c:1st-quarter/x8ef91c92d1f1906c:comprehending-literary-texts/v/reading-within-and-across-genres-reading"
+            }
+          ],
+          "exercise_count": 1
+        }
+      ]
+    }
+  ]
+}

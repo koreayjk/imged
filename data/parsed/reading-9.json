@@ -1,0 +1,411 @@
+{
+  "key": "reading-9",
+  "tier": "T1",
+  "subject": "rla",
+  "slug": "cc-9th-reading-vocab",
+  "scraped_at": "2026-12-26T13:53:59Z",
+  "source": "tsv-export",
+  "course_title": "9th grade reading & vocabulary ",
+  "course_slug": "cc-9th-reading-vocab",
+  "units": [
+    {
+      "title": "Borders",
+      "slug": "x73a76fccbaf2a246:cc-9th-borders",
+      "relative_url": "/ela/cc-9th-reading-vocab/x73a76fccbaf2a246:cc-9th-borders",
+      "lessons": [
+        {
+          "title": "Building knowledge",
+          "slug": "x73a76fccbaf2a246:building-knowledge-9",
+          "videos": [],
+          "exercise_count": 0
+        },
+        {
+          "title": "Close reading: poetry",
+          "slug": "x73a76fccbaf2a246:close-reading",
+          "videos": [
+            {
+              "title": "Citing evidence in literary analysis",
+              "slug": "v/citing-evidence-in-literary-analysis-reading",
+              "youtube_id": "Tq_BoPJsv-4",
+              "youtube_url": "https://www.youtube.com/watch?v=Tq_BoPJsv-4",
+              "duration_sec": 320,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:key-ideas-and-details-8/x435b1de09a877dd7:citing-text-evidence-8/v/citing-evidence-in-literary-analysis-reading"
+            },
+            {
+              "title": "Developing themes",
+              "slug": "v/developing-themes-reading",
+              "youtube_id": "D2FFijvA00I",
+              "youtube_url": "https://www.youtube.com/watch?v=D2FFijvA00I",
+              "duration_sec": 331,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:analyzing-themes-9-indiana/v/developing-themes-reading"
+            },
+            {
+              "title": "Analyzing tone through word choice",
+              "slug": "v/analyzing-tone-through-word-choice-reading",
+              "youtube_id": "l3yWmXbC36s",
+              "youtube_url": "https://www.youtube.com/watch?v=l3yWmXbC36s",
+              "duration_sec": 305,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:interpreting-words-in-context-8/v/analyzing-tone-through-word-choice-reading"
+            },
+            {
+              "title": "The elements of a poem",
+              "slug": "v/the-elements-of-a-poem-reading",
+              "youtube_id": "LO21tYrTD8Y",
+              "youtube_url": "https://www.youtube.com/watch?v=LO21tYrTD8Y",
+              "duration_sec": 306,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:reading-for-understanding-drama-and-poetry/v/the-elements-of-a-poem-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Close reading: argumentative text",
+          "slug": "x73a76fccbaf2a246:close-reading-argumentative-text",
+          "videos": [
+            {
+              "title": "Part-to-whole relationships in text structure",
+              "slug": "v/part-to-whole-relationships-in-text-structure-reading",
+              "youtube_id": "-GY2Cj1w_PY",
+              "youtube_url": "https://www.youtube.com/watch?v=-GY2Cj1w_PY",
+              "duration_sec": 283,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:analyzing-text-structure-8/v/part-to-whole-relationships-in-text-structure-reading"
+            },
+            {
+              "title": "Incorporating opposing viewpoints",
+              "slug": "v/incorporating-opposing-viewpoints-reading",
+              "youtube_id": "msHjgIsYOkU",
+              "youtube_url": "https://www.youtube.com/watch?v=msHjgIsYOkU",
+              "duration_sec": 335,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:thriving-9-indiana/x068d7167a2598a90:evaluating-claims-and-arguments-9-indiana/v/incorporating-opposing-viewpoints-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Applying vocabulary knowledge",
+          "slug": "x73a76fccbaf2a246:applying-knowledge",
+          "videos": [
+            {
+              "title": "Connotation",
+              "slug": "v/connotation-reading",
+              "youtube_id": "XRt1N0sJJQo",
+              "youtube_url": "https://www.youtube.com/watch?v=XRt1N0sJJQo",
+              "duration_sec": 322,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:crossing-the-line-9-indiana/x068d7167a2598a90:interpreting-words-in-context-9-indiana/v/connotation-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: informational text",
+          "slug": "x73a76fccbaf2a246:reading-for-understanding",
+          "videos": [
+            {
+              "title": "How can a text have two or more central ideas?",
+              "slug": "v/two-or-more-main-ideas-reading",
+              "youtube_id": "GvWH9ZXy9gY",
+              "youtube_url": "https://www.youtube.com/watch?v=GvWH9ZXy9gY",
+              "duration_sec": 215,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:determining-central-ideas-9-indiana/v/two-or-more-main-ideas-reading"
+            },
+            {
+              "title": "Analyzing an author's purpose",
+              "slug": "v/analyzing-an-author-s-purpose-reading",
+              "youtube_id": "R_bgo8j6jxc",
+              "youtube_url": "https://www.youtube.com/watch?v=R_bgo8j6jxc",
+              "duration_sec": 381,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:identifying-authors-purpose-8/v/analyzing-an-author-s-purpose-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: speech",
+          "slug": "x73a76fccbaf2a246:reading-for-understanding-speech",
+          "videos": [
+            {
+              "title": "Analyzing tone through word choice",
+              "slug": "v/analyzing-tone-through-word-choice-reading",
+              "youtube_id": "l3yWmXbC36s",
+              "youtube_url": "https://www.youtube.com/watch?v=l3yWmXbC36s",
+              "duration_sec": 305,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:interpreting-words-in-context-8/v/analyzing-tone-through-word-choice-reading"
+            },
+            {
+              "title": "How the delivery of a speech affects the impact of the words",
+              "slug": "v/reading-how-the-delivery-of-a-speech-affects-the-impact-of-the-words",
+              "youtube_id": "Q4I9ht7wHsk",
+              "youtube_url": "https://www.youtube.com/watch?v=Q4I9ht7wHsk",
+              "duration_sec": 534,
+              "relative_url": "/ela/pisa-2025-english-supplement/x0fbe4cb2373ed873:7th-grade-reading-vocabulary/x0fbe4cb2373ed873:trailblazing-women/v/reading-how-the-delivery-of-a-speech-affects-the-impact-of-the-words"
+            },
+            {
+              "title": "What is an argument?",
+              "slug": "v/what-is-an-argument-reading",
+              "youtube_id": "NXO3KT8bne4",
+              "youtube_url": "https://www.youtube.com/watch?v=NXO3KT8bne4",
+              "duration_sec": 277,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:integration-of-knowledge-and-ideas-8/x435b1de09a877dd7:evaluating-claims-and-arguments-8/v/what-is-an-argument-reading"
+            },
+            {
+              "title": "\"Berlin Wall\" Speech - President Reagan's Address at the Brandenburg Gate - 6/12/87",
+              "slug": "v/berlin-wall-speech-president-reagans-address-at-the-brandenburg-gate-61287",
+              "youtube_id": "5MDFX-dNtsM",
+              "youtube_url": "https://www.youtube.com/watch?v=5MDFX-dNtsM",
+              "duration_sec": 1603,
+              "relative_url": "/ela/pisa-2025-english-supplement/x0fbe4cb2373ed873:borders/x0fbe4cb2373ed873:untitled-23/v/berlin-wall-speech-president-reagans-address-at-the-brandenburg-gate-61287"
+            }
+          ],
+          "exercise_count": 1
+        }
+      ]
+    },
+    {
+      "title": "Social Psychology",
+      "slug": "x73a76fccbaf2a246:cc-9th-social-psychology",
+      "relative_url": "/ela/cc-9th-reading-vocab/x73a76fccbaf2a246:cc-9th-social-psychology",
+      "lessons": [
+        {
+          "title": "Building knowledge",
+          "slug": "x73a76fccbaf2a246:untitled-15",
+          "videos": [],
+          "exercise_count": 0
+        },
+        {
+          "title": "Close reading: informational text",
+          "slug": "x73a76fccbaf2a246:untitled-16",
+          "videos": [
+            {
+              "title": "How can a text have two or more central ideas?",
+              "slug": "v/two-or-more-main-ideas-reading",
+              "youtube_id": "GvWH9ZXy9gY",
+              "youtube_url": "https://www.youtube.com/watch?v=GvWH9ZXy9gY",
+              "duration_sec": 215,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:determining-central-ideas-9-indiana/v/two-or-more-main-ideas-reading"
+            },
+            {
+              "title": "Part-to-whole relationships in text structure",
+              "slug": "v/part-to-whole-relationships-in-text-structure-reading",
+              "youtube_id": "-GY2Cj1w_PY",
+              "youtube_url": "https://www.youtube.com/watch?v=-GY2Cj1w_PY",
+              "duration_sec": 283,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:analyzing-text-structure-8/v/part-to-whole-relationships-in-text-structure-reading"
+            },
+            {
+              "title": "Analyzing an author's purpose",
+              "slug": "v/analyzing-an-author-s-purpose-reading",
+              "youtube_id": "R_bgo8j6jxc",
+              "youtube_url": "https://www.youtube.com/watch?v=R_bgo8j6jxc",
+              "duration_sec": 381,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:identifying-authors-purpose-8/v/analyzing-an-author-s-purpose-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Close reading: fiction",
+          "slug": "x73a76fccbaf2a246:untitled-42",
+          "videos": [
+            {
+              "title": "Citing evidence in literary analysis",
+              "slug": "v/citing-evidence-in-literary-analysis-reading",
+              "youtube_id": "Tq_BoPJsv-4",
+              "youtube_url": "https://www.youtube.com/watch?v=Tq_BoPJsv-4",
+              "duration_sec": 320,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:key-ideas-and-details-8/x435b1de09a877dd7:citing-text-evidence-8/v/citing-evidence-in-literary-analysis-reading"
+            },
+            {
+              "title": "Developing themes",
+              "slug": "v/developing-themes-reading",
+              "youtube_id": "D2FFijvA00I",
+              "youtube_url": "https://www.youtube.com/watch?v=D2FFijvA00I",
+              "duration_sec": 331,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:analyzing-themes-9-indiana/v/developing-themes-reading"
+            },
+            {
+              "title": "Analyzing tone through word choice",
+              "slug": "v/analyzing-tone-through-word-choice-reading",
+              "youtube_id": "l3yWmXbC36s",
+              "youtube_url": "https://www.youtube.com/watch?v=l3yWmXbC36s",
+              "duration_sec": 305,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:interpreting-words-in-context-8/v/analyzing-tone-through-word-choice-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Applying vocabulary knowledge",
+          "slug": "x73a76fccbaf2a246:untitled-17",
+          "videos": [
+            {
+              "title": "Connotation",
+              "slug": "v/connotation-reading",
+              "youtube_id": "XRt1N0sJJQo",
+              "youtube_url": "https://www.youtube.com/watch?v=XRt1N0sJJQo",
+              "duration_sec": 322,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:crossing-the-line-9-indiana/x068d7167a2598a90:interpreting-words-in-context-9-indiana/v/connotation-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: informational text",
+          "slug": "x73a76fccbaf2a246:reading-for-understanding-informational-text",
+          "videos": [
+            {
+              "title": "Part-to-whole relationships in text structure",
+              "slug": "v/part-to-whole-relationships-in-text-structure-reading",
+              "youtube_id": "-GY2Cj1w_PY",
+              "youtube_url": "https://www.youtube.com/watch?v=-GY2Cj1w_PY",
+              "duration_sec": 283,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:analyzing-text-structure-8/v/part-to-whole-relationships-in-text-structure-reading"
+            },
+            {
+              "title": "What is an argument?",
+              "slug": "v/what-is-an-argument-reading",
+              "youtube_id": "NXO3KT8bne4",
+              "youtube_url": "https://www.youtube.com/watch?v=NXO3KT8bne4",
+              "duration_sec": 277,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:integration-of-knowledge-and-ideas-8/x435b1de09a877dd7:evaluating-claims-and-arguments-8/v/what-is-an-argument-reading"
+            },
+            {
+              "title": "Milgram experiment on obedience",
+              "slug": "v/milgram-experiment-on-obedience",
+              "youtube_id": "PJFzqfLMBIw",
+              "youtube_url": "https://www.youtube.com/watch?v=PJFzqfLMBIw",
+              "duration_sec": 426,
+              "relative_url": "/ela/pisa-2025-english-supplement/x0fbe4cb2373ed873:borders/x0fbe4cb2373ed873:social-psychology/v/milgram-experiment-on-obedience"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: fiction",
+          "slug": "x73a76fccbaf2a246:reading-for-understanding-fiction",
+          "videos": [
+            {
+              "title": "Different mediums and the tone of the text",
+              "slug": "v/different-mediums-and-the-tone-of-the-text",
+              "youtube_id": "ZASEsKwEvqE",
+              "youtube_url": "https://www.youtube.com/watch?v=ZASEsKwEvqE",
+              "duration_sec": 339,
+              "relative_url": "/ela/new-6th-grade-reading-and-vocabulary/x8ddea1200317e822:integration-of-knowledge-and-ideas-long-passage-practice-6/x8ddea1200317e822:integration-of-knowledge-and-ideas-reading-informational-texts-6/v/different-mediums-and-the-tone-of-the-text"
+            }
+          ],
+          "exercise_count": 1
+        }
+      ]
+    },
+    {
+      "title": "The Apocalypse",
+      "slug": "x73a76fccbaf2a246:cc-9th-the-apocalypse",
+      "relative_url": "/ela/cc-9th-reading-vocab/x73a76fccbaf2a246:cc-9th-the-apocalypse",
+      "lessons": [
+        {
+          "title": "Building knowledge",
+          "slug": "x73a76fccbaf2a246:untitled-27",
+          "videos": [],
+          "exercise_count": 0
+        },
+        {
+          "title": "Close reading: informational text",
+          "slug": "x73a76fccbaf2a246:close-reading-informational-text",
+          "videos": [
+            {
+              "title": "How can a text have two or more central ideas?",
+              "slug": "v/two-or-more-main-ideas-reading",
+              "youtube_id": "GvWH9ZXy9gY",
+              "youtube_url": "https://www.youtube.com/watch?v=GvWH9ZXy9gY",
+              "duration_sec": 215,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:determining-central-ideas-9-indiana/v/two-or-more-main-ideas-reading"
+            },
+            {
+              "title": "Part-to-whole relationships in text structure",
+              "slug": "v/part-to-whole-relationships-in-text-structure-reading",
+              "youtube_id": "-GY2Cj1w_PY",
+              "youtube_url": "https://www.youtube.com/watch?v=-GY2Cj1w_PY",
+              "duration_sec": 283,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:analyzing-text-structure-8/v/part-to-whole-relationships-in-text-structure-reading"
+            },
+            {
+              "title": "Analyzing an author's purpose",
+              "slug": "v/analyzing-an-author-s-purpose-reading",
+              "youtube_id": "R_bgo8j6jxc",
+              "youtube_url": "https://www.youtube.com/watch?v=R_bgo8j6jxc",
+              "duration_sec": 381,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:identifying-authors-purpose-8/v/analyzing-an-author-s-purpose-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Close reading: fiction",
+          "slug": "x73a76fccbaf2a246:close-reading-fiction",
+          "videos": [
+            {
+              "title": "Citing evidence in literary analysis",
+              "slug": "v/citing-evidence-in-literary-analysis-reading",
+              "youtube_id": "Tq_BoPJsv-4",
+              "youtube_url": "https://www.youtube.com/watch?v=Tq_BoPJsv-4",
+              "duration_sec": 320,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:key-ideas-and-details-8/x435b1de09a877dd7:citing-text-evidence-8/v/citing-evidence-in-literary-analysis-reading"
+            },
+            {
+              "title": "Developing themes",
+              "slug": "v/developing-themes-reading",
+              "youtube_id": "D2FFijvA00I",
+              "youtube_url": "https://www.youtube.com/watch?v=D2FFijvA00I",
+              "duration_sec": 331,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:bridging-the-gap-9-indiana/x068d7167a2598a90:analyzing-themes-9-indiana/v/developing-themes-reading"
+            },
+            {
+              "title": "Connotation",
+              "slug": "v/connotation-reading",
+              "youtube_id": "XRt1N0sJJQo",
+              "youtube_url": "https://www.youtube.com/watch?v=XRt1N0sJJQo",
+              "duration_sec": 322,
+              "relative_url": "/ela/9th-grade-reading-vocabulary-indiana/x068d7167a2598a90:crossing-the-line-9-indiana/x068d7167a2598a90:interpreting-words-in-context-9-indiana/v/connotation-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Applying vocabulary knowledge",
+          "slug": "x73a76fccbaf2a246:applying-vocabulary-knowledge",
+          "videos": [
+            {
+              "title": "Analyzing tone through word choice",
+              "slug": "v/analyzing-tone-through-word-choice-reading",
+              "youtube_id": "l3yWmXbC36s",
+              "youtube_url": "https://www.youtube.com/watch?v=l3yWmXbC36s",
+              "duration_sec": 305,
+              "relative_url": "/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:craft-and-structure-8/x435b1de09a877dd7:interpreting-words-in-context-8/v/analyzing-tone-through-word-choice-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: fiction; The War of the Worlds",
+          "slug": "x73a76fccbaf2a246:reading-for-understanding-fiction-the-war-of-the-worlds",
+          "videos": [
+            {
+              "title": "Different mediums and the tone of the text",
+              "slug": "v/different-mediums-and-the-tone-of-the-text",
+              "youtube_id": "ZASEsKwEvqE",
+              "youtube_url": "https://www.youtube.com/watch?v=ZASEsKwEvqE",
+              "duration_sec": 339,
+              "relative_url": "/ela/new-6th-grade-reading-and-vocabulary/x8ddea1200317e822:integration-of-knowledge-and-ideas-long-passage-practice-6/x8ddea1200317e822:integration-of-knowledge-and-ideas-reading-informational-texts-6/v/different-mediums-and-the-tone-of-the-text"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: fiction; The Shop Assistant's Tale",
+          "slug": "x73a76fccbaf2a246:reading-for-understanding-fiction-the-shop-assistant-s-tale",
+          "videos": [],
+          "exercise_count": 1
+        }
+      ]
+    }
+  ]
+}

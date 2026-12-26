@@ -116,7 +116,10 @@
       "exclude": [
         {
           "match": "parts of speech: the noun|parts of speech: the verb|parts of speech: the pronoun|parts of speech: the modifier|parts of speech: the preposition and the conjunction",
-          "reason": "CEFR B1 이상 입학 기준 — 품사 기초(명사·동사·대명사·수식어·전치사)는 이미 습득한 것으로 간주. GED RLA가 실제로 출제하는 구두점·구문·어법 유닛만 남긴다"
+          "reason": "CEFR B1 이상 입학 기준 — 품사 기초(명사·동사·대명사·수식어·전치사)는 이미 습득한 것으로 간주. GED RLA가 실제로 출제하는 구두점·구문·어법 유닛만 남긴다",
+          "except_tiers": [
+            "T0"
+          ]
         }
       ],
       "optional": []

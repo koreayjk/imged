@@ -17,7 +17,9 @@ export function currentUserId() {
 export async function signUp(email: string, password: string, name: string, nativeLang: string) {
   const { data, error } = await supabase!.auth.signUp({
     email, password,
-    options: { data: { name, native_lang: nativeLang } },
+    // DB의 native_lang 제약에 아직 'my'가 없을 수 있다(마이그레이션 0008 이전).
+    // 제약에 걸리면 가입 자체가 실패하므로 안전한 값으로 넣고, 실제 값은 가입 직후 프로필에 저장한다.
+    options: { data: { name, native_lang: nativeLang === 'my' ? 'en' : nativeLang } },
   })
   if (error) throw error
   return data
@@ -46,21 +48,27 @@ export async function startSync(userId: string) {
     supabase!.from('student_state').select('state').eq('user_id', userId).maybeSingle(),
   ])
 
+  // 학습 설정은 student_state(JSON)에도 함께 저장한다. profiles 컬럼에는 값 제약이 있어
+  // DB 마이그레이션이 늦으면 새 과정 키(f1~f3)나 미얀마어가 저장되지 않는데,
+  // 그러면 로그인할 때마다 선별 테스트를 다시 보게 된다. JSON 쪽이 있으면 그것을 우선한다.
+  const saved = ((st?.state as { profileExtra?: Partial<Profile> } | null)?.profileExtra) ?? null
   const profile: Profile = {
     name: prof?.name ?? '학생',
-    role: (prof?.role as Profile['role']) ?? 'student',
-    nativeLang: (prof?.native_lang as Profile['nativeLang']) ?? 'ko',
-    duration: (prof?.target_duration as Profile['duration']) ?? null,
-    style: (prof?.curriculum_style as Profile['style']) ?? 'parallel',
-    cefrBand: (prof?.cefr_band as string | null) ?? null,
-    cefrPct: (prof?.cefr_pct as number | null) ?? null,
-    levelMath: (prof?.placement_math as Profile['levelMath']) ?? null,
-    levelEnglish: (prof?.placement_english as Profile['levelEnglish']) ?? null,
-    startedAt: prof?.enrolled_at ?? null,
+    role: (prof?.role as Profile['role']) ?? 'student',   // 권한은 항상 DB 값만 쓴다
+    nativeLang: saved?.nativeLang ?? (prof?.native_lang as Profile['nativeLang']) ?? 'ko',
+    duration: saved ? saved.duration ?? null : (prof?.target_duration as Profile['duration']) ?? null,
+    style: saved?.style ?? (prof?.curriculum_style as Profile['style']) ?? 'parallel',
+    cefrBand: saved ? saved.cefrBand ?? null : (prof?.cefr_band as string | null) ?? null,
+    cefrPct: saved ? saved.cefrPct ?? null : (prof?.cefr_pct as number | null) ?? null,
+    levelMath: saved ? saved.levelMath ?? null : (prof?.placement_math as Profile['levelMath']) ?? null,
+    levelEnglish: saved ? saved.levelEnglish ?? null : (prof?.placement_english as Profile['levelEnglish']) ?? null,
+    startedAt: saved?.startedAt ?? prof?.enrolled_at ?? null,
   }
 
   applyingRemote = true
-  store.hydrate({ ...(st?.state as object ?? {}), profile })
+  const { profileExtra: _drop, ...remote } = (st?.state ?? {}) as Record<string, unknown>
+  void _drop
+  store.hydrate({ ...remote, profile })
   applyingRemote = false
 
   unsubscribe = store.subscribe(() => {
@@ -92,7 +100,15 @@ async function pushNow() {
     await Promise.all([
       supabase!.from('student_state').upsert({
         user_id: uid,
-        state: { videoProgress, dayStates, currentDayIndex, attempts, attendance },
+        state: {
+          videoProgress, dayStates, currentDayIndex, attempts, attendance,
+          profileExtra: {
+            nativeLang: s.profile.nativeLang, duration: s.profile.duration, style: s.profile.style,
+            cefrBand: s.profile.cefrBand, cefrPct: s.profile.cefrPct,
+            levelMath: s.profile.levelMath, levelEnglish: s.profile.levelEnglish,
+            startedAt: s.profile.startedAt,
+          },
+        },
         updated_at: new Date().toISOString(),
       }),
       supabase!.from('profiles').update({

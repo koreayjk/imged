@@ -1,0 +1,598 @@
+{
+  "key": "voa-anna",
+  "tier": "T0",
+  "subject": "rla",
+  "slug": "voa-anna",
+  "scraped_at": "2026-12-26T13:51:07Z",
+  "source": "voa-youtube",
+  "source_org": "voa",
+  "cefr": "A0–A1",
+  "course_title": "Let's Learn English with Anna (VOA)",
+  "course_slug": "voa-anna",
+  "units": [
+    {
+      "title": "Lessons 1–10",
+      "slug": "voa-anna-u1",
+      "lessons": [
+        {
+          "title": "Lesson 1: Who Are You?",
+          "slug": "voa-anna-lesson-1",
+          "videos": [
+            {
+              "title": "Lesson 1: Who Are You?",
+              "slug": "voa/iQ06VFmBGC4",
+              "youtube_id": "iQ06VFmBGC4",
+              "youtube_url": "https://www.youtube.com/watch?v=iQ06VFmBGC4",
+              "duration_sec": 302,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: What Do You Like to Eat?",
+          "slug": "voa-anna-lesson-2",
+          "videos": [
+            {
+              "title": "Lesson 2: What Do You Like to Eat?",
+              "slug": "voa/K9MxWzoIH_M",
+              "youtube_id": "K9MxWzoIH_M",
+              "youtube_url": "https://www.youtube.com/watch?v=K9MxWzoIH_M",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 3: How Do You Feel?",
+          "slug": "voa-anna-lesson-3",
+          "videos": [
+            {
+              "title": "Lesson 3: How Do You Feel?",
+              "slug": "voa/tPIboKLoXg8",
+              "youtube_id": "tPIboKLoXg8",
+              "youtube_url": "https://www.youtube.com/watch?v=tPIboKLoXg8",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 4: How Old Are You?",
+          "slug": "voa-anna-lesson-4",
+          "videos": [
+            {
+              "title": "Lesson 4: How Old Are You?",
+              "slug": "voa/UNLeELm4EUA",
+              "youtube_id": "UNLeELm4EUA",
+              "youtube_url": "https://www.youtube.com/watch?v=UNLeELm4EUA",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 5: What Can You Do?",
+          "slug": "voa-anna-lesson-5",
+          "videos": [
+            {
+              "title": "Lesson 5: What Can You Do?",
+              "slug": "voa/Cfgttj-nueo",
+              "youtube_id": "Cfgttj-nueo",
+              "youtube_url": "https://www.youtube.com/watch?v=Cfgttj-nueo",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 6: Where Do You Live?",
+          "slug": "voa-anna-lesson-6",
+          "videos": [
+            {
+              "title": "Lesson 6: Where Do You Live?",
+              "slug": "voa/OwTXpZ4H6-8",
+              "youtube_id": "OwTXpZ4H6-8",
+              "youtube_url": "https://www.youtube.com/watch?v=OwTXpZ4H6-8",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 7: Where Do You Want to Visit?",
+          "slug": "voa-anna-lesson-7",
+          "videos": [
+            {
+              "title": "Lesson 7: Where Do You Want to Visit?",
+              "slug": "voa/aqmJjwObwzU",
+              "youtube_id": "aqmJjwObwzU",
+              "youtube_url": "https://www.youtube.com/watch?v=aqmJjwObwzU",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 8: What Day Is It?",
+          "slug": "voa-anna-lesson-8",
+          "videos": [
+            {
+              "title": "Lesson 8: What Day Is It?",
+              "slug": "voa/WM-NKPQYNrI",
+              "youtube_id": "WM-NKPQYNrI",
+              "youtube_url": "https://www.youtube.com/watch?v=WM-NKPQYNrI",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 9: What Are You Doing?",
+          "slug": "voa-anna-lesson-9",
+          "videos": [
+            {
+              "title": "Lesson 9: What Are You Doing?",
+              "slug": "voa/BsMagSCJUfA",
+              "youtube_id": "BsMagSCJUfA",
+              "youtube_url": "https://www.youtube.com/watch?v=BsMagSCJUfA",
+              "duration_sec": 299,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 10: What Time Is It?",
+          "slug": "voa-anna-lesson-10",
+          "videos": [
+            {
+              "title": "Lesson 10: What Time Is It?",
+              "slug": "voa/mO2Nwv2xSyQ",
+              "youtube_id": "mO2Nwv2xSyQ",
+              "youtube_url": "https://www.youtube.com/watch?v=mO2Nwv2xSyQ",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lessons 11–20",
+      "slug": "voa-anna-u2",
+      "lessons": [
+        {
+          "title": "Lesson 11: What do you do at the beach?",
+          "slug": "voa-anna-lesson-11",
+          "videos": [
+            {
+              "title": "Lesson 11: What do you do at the beach?",
+              "slug": "voa/MiGihrFS1YM",
+              "youtube_id": "MiGihrFS1YM",
+              "youtube_url": "https://www.youtube.com/watch?v=MiGihrFS1YM",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 12: How Does a Garden Grow?",
+          "slug": "voa-anna-lesson-12",
+          "videos": [
+            {
+              "title": "Lesson 12: How Does a Garden Grow?",
+              "slug": "voa/SuGzpph5Tyc",
+              "youtube_id": "SuGzpph5Tyc",
+              "youtube_url": "https://www.youtube.com/watch?v=SuGzpph5Tyc",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 13: What is at a Farmers' Market?",
+          "slug": "voa-anna-lesson-13",
+          "videos": [
+            {
+              "title": "Lesson 13: What is at a Farmers' Market?",
+              "slug": "voa/_TDcZcEWkgs",
+              "youtube_id": "_TDcZcEWkgs",
+              "youtube_url": "https://www.youtube.com/watch?v=_TDcZcEWkgs",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 14: What is your favorite bug?",
+          "slug": "voa-anna-lesson-14",
+          "videos": [
+            {
+              "title": "Lesson 14: What is your favorite bug?",
+              "slug": "voa/MpXDVO3MCnE",
+              "youtube_id": "MpXDVO3MCnE",
+              "youtube_url": "https://www.youtube.com/watch?v=MpXDVO3MCnE",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 15: What is camping?",
+          "slug": "voa-anna-lesson-15",
+          "videos": [
+            {
+              "title": "Lesson 15: What is camping?",
+              "slug": "voa/FUDSyqcWa3Q",
+              "youtube_id": "FUDSyqcWa3Q",
+              "youtube_url": "https://www.youtube.com/watch?v=FUDSyqcWa3Q",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 16: What Can Pets Do?",
+          "slug": "voa-anna-lesson-16",
+          "videos": [
+            {
+              "title": "Lesson 16: What Can Pets Do?",
+              "slug": "voa/v66CJmGijIg",
+              "youtube_id": "v66CJmGijIg",
+              "youtube_url": "https://www.youtube.com/watch?v=v66CJmGijIg",
+              "duration_sec": 298,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 17: Who Is in Your Family?",
+          "slug": "voa-anna-lesson-17",
+          "videos": [
+            {
+              "title": "Lesson 17: Who Is in Your Family?",
+              "slug": "voa/NVnws0q0mhc",
+              "youtube_id": "NVnws0q0mhc",
+              "youtube_url": "https://www.youtube.com/watch?v=NVnws0q0mhc",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 18: When is Your Birthday?",
+          "slug": "voa-anna-lesson-18",
+          "videos": [
+            {
+              "title": "Lesson 18: When is Your Birthday?",
+              "slug": "voa/b32yBYYRKVs",
+              "youtube_id": "b32yBYYRKVs",
+              "youtube_url": "https://www.youtube.com/watch?v=b32yBYYRKVs",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 19: What Do You Do at a Playground?",
+          "slug": "voa-anna-lesson-19",
+          "videos": [
+            {
+              "title": "Lesson 19: What Do You Do at a Playground?",
+              "slug": "voa/E6onmpLOZL8",
+              "youtube_id": "E6onmpLOZL8",
+              "youtube_url": "https://www.youtube.com/watch?v=E6onmpLOZL8",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 20: What Hurts?",
+          "slug": "voa-anna-lesson-20",
+          "videos": [
+            {
+              "title": "Lesson 20: What Hurts?",
+              "slug": "voa/V_qtsQAo0nQ",
+              "youtube_id": "V_qtsQAo0nQ",
+              "youtube_url": "https://www.youtube.com/watch?v=V_qtsQAo0nQ",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lessons 21–30",
+      "slug": "voa-anna-u3",
+      "lessons": [
+        {
+          "title": "Lesson 21: What Places Are in Your Town?",
+          "slug": "voa-anna-lesson-21",
+          "videos": [
+            {
+              "title": "Lesson 21: What Places Are in Your Town?",
+              "slug": "voa/3R6NiOxVEdw",
+              "youtube_id": "3R6NiOxVEdw",
+              "youtube_url": "https://www.youtube.com/watch?v=3R6NiOxVEdw",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 22: What Rooms Are in a Home?",
+          "slug": "voa-anna-lesson-22",
+          "videos": [
+            {
+              "title": "Lesson 22: What Rooms Are in a Home?",
+              "slug": "voa/ayHeOAh8mo8",
+              "youtube_id": "ayHeOAh8mo8",
+              "youtube_url": "https://www.youtube.com/watch?v=ayHeOAh8mo8",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 23: Where Do Wild Animals Live?",
+          "slug": "voa-anna-lesson-23",
+          "videos": [
+            {
+              "title": "Lesson 23: Where Do Wild Animals Live?",
+              "slug": "voa/Bqqs9qfVUjw",
+              "youtube_id": "Bqqs9qfVUjw",
+              "youtube_url": "https://www.youtube.com/watch?v=Bqqs9qfVUjw",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 24: What Is the Weather Today?",
+          "slug": "voa-anna-lesson-24",
+          "videos": [
+            {
+              "title": "Lesson 24: What Is the Weather Today?",
+              "slug": "voa/TYywHaXKJnI",
+              "youtube_id": "TYywHaXKJnI",
+              "youtube_url": "https://www.youtube.com/watch?v=TYywHaXKJnI",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 25: What games do you play?",
+          "slug": "voa-anna-lesson-25",
+          "videos": [
+            {
+              "title": "Lesson 25: What games do you play?",
+              "slug": "voa/-SzbknQWH98",
+              "youtube_id": "-SzbknQWH98",
+              "youtube_url": "https://www.youtube.com/watch?v=-SzbknQWH98",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 26: What do you do in a day?",
+          "slug": "voa-anna-lesson-26",
+          "videos": [
+            {
+              "title": "Lesson 26: What do you do in a day?",
+              "slug": "voa/cT2lf_GjeyI",
+              "youtube_id": "cT2lf_GjeyI",
+              "youtube_url": "https://www.youtube.com/watch?v=cT2lf_GjeyI",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 27: What are you wearing today?",
+          "slug": "voa-anna-lesson-27",
+          "videos": [
+            {
+              "title": "Lesson 27: What are you wearing today?",
+              "slug": "voa/D7fw7eDSc1Q",
+              "youtube_id": "D7fw7eDSc1Q",
+              "youtube_url": "https://www.youtube.com/watch?v=D7fw7eDSc1Q",
+              "duration_sec": 297,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 28: How do you go to school?",
+          "slug": "voa-anna-lesson-28",
+          "videos": [
+            {
+              "title": "Lesson 28: How do you go to school?",
+              "slug": "voa/1sUDwRKqm_E",
+              "youtube_id": "1sUDwRKqm_E",
+              "youtube_url": "https://www.youtube.com/watch?v=1sUDwRKqm_E",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 29: What do you do in school?",
+          "slug": "voa-anna-lesson-29",
+          "videos": [
+            {
+              "title": "Lesson 29: What do you do in school?",
+              "slug": "voa/R2RyS_Roqqk",
+              "youtube_id": "R2RyS_Roqqk",
+              "youtube_url": "https://www.youtube.com/watch?v=R2RyS_Roqqk",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 30: What food can you make?",
+          "slug": "voa-anna-lesson-30",
+          "videos": [
+            {
+              "title": "Lesson 30: What food can you make?",
+              "slug": "voa/b1xr57Mkc-4",
+              "youtube_id": "b1xr57Mkc-4",
+              "youtube_url": "https://www.youtube.com/watch?v=b1xr57Mkc-4",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lessons 31–40",
+      "slug": "voa-anna-u4",
+      "lessons": [
+        {
+          "title": "Lesson 31: What do friends do together?",
+          "slug": "voa-anna-lesson-31",
+          "videos": [
+            {
+              "title": "Lesson 31: What do friends do together?",
+              "slug": "voa/r6DbBjxIOTY",
+              "youtube_id": "r6DbBjxIOTY",
+              "youtube_url": "https://www.youtube.com/watch?v=r6DbBjxIOTY",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 32: What is your hobby?",
+          "slug": "voa-anna-lesson-32",
+          "videos": [
+            {
+              "title": "Lesson 32: What is your hobby?",
+              "slug": "voa/mCMm5pvzIKE",
+              "youtube_id": "mCMm5pvzIKE",
+              "youtube_url": "https://www.youtube.com/watch?v=mCMm5pvzIKE",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 33: How do you like to exercise?",
+          "slug": "voa-anna-lesson-33",
+          "videos": [
+            {
+              "title": "Lesson 33: How do you like to exercise?",
+              "slug": "voa/u0f7-eiIhZU",
+              "youtube_id": "u0f7-eiIhZU",
+              "youtube_url": "https://www.youtube.com/watch?v=u0f7-eiIhZU",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 34: What music do you like?",
+          "slug": "voa-anna-lesson-34",
+          "videos": [
+            {
+              "title": "Lesson 34: What music do you like?",
+              "slug": "voa/yPmbOvNWuZA",
+              "youtube_id": "yPmbOvNWuZA",
+              "youtube_url": "https://www.youtube.com/watch?v=yPmbOvNWuZA",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 35: How do you use computers?",
+          "slug": "voa-anna-lesson-35",
+          "videos": [
+            {
+              "title": "Lesson 35: How do you use computers?",
+              "slug": "voa/aHxTrhZDGMk",
+              "youtube_id": "aHxTrhZDGMk",
+              "youtube_url": "https://www.youtube.com/watch?v=aHxTrhZDGMk",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 36: What is in our solar system?",
+          "slug": "voa-anna-lesson-36",
+          "videos": [
+            {
+              "title": "Lesson 36: What is in our solar system?",
+              "slug": "voa/uLneQGJQ_6E",
+              "youtube_id": "uLneQGJQ_6E",
+              "youtube_url": "https://www.youtube.com/watch?v=uLneQGJQ_6E",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 37: What country are you from?",
+          "slug": "voa-anna-lesson-37",
+          "videos": [
+            {
+              "title": "Lesson 37: What country are you from?",
+              "slug": "voa/LPMVVzoVnP0",
+              "youtube_id": "LPMVVzoVnP0",
+              "youtube_url": "https://www.youtube.com/watch?v=LPMVVzoVnP0",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 38: How can you help the environment?",
+          "slug": "voa-anna-lesson-38",
+          "videos": [
+            {
+              "title": "Lesson 38: How can you help the environment?",
+              "slug": "voa/Rlb3mhN5dCU",
+              "youtube_id": "Rlb3mhN5dCU",
+              "youtube_url": "https://www.youtube.com/watch?v=Rlb3mhN5dCU",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 39: Where are the dinosaurs?",
+          "slug": "voa-anna-lesson-39",
+          "videos": [
+            {
+              "title": "Lesson 39: Where are the dinosaurs?",
+              "slug": "voa/vAoVf2rIJFc",
+              "youtube_id": "vAoVf2rIJFc",
+              "youtube_url": "https://www.youtube.com/watch?v=vAoVf2rIJFc",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 40: What job do you want in the future?",
+          "slug": "voa-anna-lesson-40",
+          "videos": [
+            {
+              "title": "Lesson 40: What job do you want in the future?",
+              "slug": "voa/P5v-ZDjGQ5o",
+              "youtube_id": "P5v-ZDjGQ5o",
+              "youtube_url": "https://www.youtube.com/watch?v=P5v-ZDjGQ5o",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

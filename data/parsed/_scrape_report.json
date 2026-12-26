@@ -15,9 +15,9 @@
     "slug": "ms-biology",
     "title": "Middle school biology ",
     "units": 11,
-    "videos": 42,
+    "videos": 43,
     "missing_youtube_id": 0,
-    "total_video_minutes": 181
+    "total_video_minutes": 188
   },
   {
     "key": "ms-chemistry",
@@ -45,9 +45,9 @@
     "slug": "middle-school-earth-and-space-science",
     "title": "Middle school Earth and space science",
     "units": 7,
-    "videos": 25,
+    "videos": 26,
     "missing_youtube_id": 0,
-    "total_video_minutes": 147
+    "total_video_minutes": 149
   },
   {
     "key": "pre-algebra",
@@ -57,7 +57,7 @@
     "units": 15,
     "videos": 294,
     "missing_youtube_id": 0,
-    "total_video_minutes": 1296
+    "total_video_minutes": 1292
   },
   {
     "key": "basic-geometry",
@@ -87,7 +87,7 @@
     "units": 10,
     "videos": 123,
     "missing_youtube_id": 0,
-    "total_video_minutes": 515
+    "total_video_minutes": 516
   },
   {
     "key": "sat-reading-writing",
@@ -97,7 +97,7 @@
     "units": 5,
     "videos": 29,
     "missing_youtube_id": 0,
-    "total_video_minutes": 141
+    "total_video_minutes": 146
   },
   {
     "key": "sat-rw-full",
@@ -107,7 +107,7 @@
     "units": 12,
     "videos": 71,
     "missing_youtube_id": 0,
-    "total_video_minutes": 333
+    "total_video_minutes": 347
   },
   {
     "key": "us-government",
@@ -218,5 +218,95 @@
     "videos": 302,
     "missing_youtube_id": 0,
     "total_video_minutes": 1588
+  },
+  {
+    "key": "early-math",
+    "ok": true,
+    "slug": "early-math",
+    "title": "Early math review",
+    "units": 8,
+    "videos": 129,
+    "missing_youtube_id": 0,
+    "total_video_minutes": 412
+  },
+  {
+    "key": "reading-2",
+    "ok": true,
+    "slug": "cc-2nd-reading-vocab",
+    "title": "2nd grade reading & vocabulary ",
+    "units": 3,
+    "videos": 41,
+    "missing_youtube_id": 0,
+    "total_video_minutes": 167
+  },
+  {
+    "key": "reading-3",
+    "ok": true,
+    "slug": "cc-3rd-reading-vocab",
+    "title": "3rd grade reading & vocabulary ",
+    "units": 3,
+    "videos": 49,
+    "missing_youtube_id": 0,
+    "total_video_minutes": 217
+  },
+  {
+    "key": "reading-4",
+    "ok": true,
+    "slug": "cc-4th-reading-vocab",
+    "title": "4th grade reading & vocabulary ",
+    "units": 3,
+    "videos": 47,
+    "missing_youtube_id": 0,
+    "total_video_minutes": 225
+  },
+  {
+    "key": "reading-5",
+    "ok": true,
+    "slug": "cc-5th-reading-vocab",
+    "title": "5th grade reading & vocabulary ",
+    "units": 3,
+    "videos": 50,
+    "missing_youtube_id": 0,
+    "total_video_minutes": 242
+  },
+  {
+    "key": "reading-6",
+    "ok": true,
+    "slug": "cc-6th-reading-vocab",
+    "title": "6th grade reading & vocabulary ",
+    "units": 3,
+    "videos": 47,
+    "missing_youtube_id": 0,
+    "total_video_minutes": 228
+  },
+  {
+    "key": "reading-7",
+    "ok": true,
+    "slug": "cc-7th-reading-vocab",
+    "title": "7th grade reading & vocabulary",
+    "units": 3,
+    "videos": 37,
+    "missing_youtube_id": 0,
+    "total_video_minutes": 187
+  },
+  {
+    "key": "reading-8",
+    "ok": true,
+    "slug": "cc-8th-reading-vocab",
+    "title": "8th grade reading & vocabulary",
+    "units": 3,
+    "videos": 36,
+    "missing_youtube_id": 0,
+    "total_video_minutes": 181
+  },
+  {
+    "key": "reading-9",
+    "ok": true,
+    "slug": "cc-9th-reading-vocab",
+    "title": "9th grade reading & vocabulary ",
+    "units": 3,
+    "videos": 32,
+    "missing_youtube_id": 0,
+    "total_video_minutes": 192
   }
 ]

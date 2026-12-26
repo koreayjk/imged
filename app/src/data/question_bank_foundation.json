@@ -1,0 +1,3209 @@
+{
+ "_comment": "기초 과정(f1~f3) 연습 문항. scripts/build_foundation_bank.py 로 생성.",
+ "questions": [
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-be-verb",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Hello! My name ___ Anna."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "am"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "is"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "are"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "be"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "Use 'is' with 'my name'.",
+    "ko": "'my name'에는 is를 씁니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-be-verb",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "I ___ a student."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "is"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "are"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "am"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "be"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "Use 'am' with 'I'.",
+    "ko": "I에는 am을 씁니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-be-verb",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "They ___ my friends."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "is"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "am"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "be"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "are"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "Use 'are' with 'they'.",
+    "ko": "they에는 are를 씁니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-articles",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "This is ___ apple."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "a"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "an"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "the two"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "some"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "Use 'an' before a vowel sound: an apple.",
+    "ko": "모음 소리 앞에는 an을 씁니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-plurals",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "One book, two ___."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "book"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "bookes"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "books"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "a book"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "Add -s for more than one: books.",
+    "ko": "둘 이상이면 -s를 붙입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-greetings",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "A: How are you?  B: ___"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "I am ten."
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "I'm fine, thank you."
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "My name is Tom."
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "It is a pen."
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "'How are you?' asks how you feel.",
+    "ko": "안부를 묻는 말에는 기분을 답합니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-questions",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "A: What is your name?  B: ___"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "I am fine."
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "Yes, I am."
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "My name is Mai."
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "It is red."
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "Answer with your name.",
+    "ko": "이름을 묻는 말에는 이름을 답합니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-numbers",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Which word is the number 12?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "two"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "twenty"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "ten"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "twelve"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "12 is 'twelve'.",
+    "ko": "12는 twelve입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-pronouns",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "This is my mother. ___ is a teacher."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "He"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "She"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "It"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "They"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "Use 'she' for a woman.",
+    "ko": "여성은 she로 받습니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-simple-present",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "I ___ rice every day."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "eat"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "eats"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "eating"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "ate"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "With 'I', use the base verb: eat.",
+    "ko": "I 뒤에는 동사 원형을 씁니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-this-that",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "___ are my shoes."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "This"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "That"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "These"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "It"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "Use 'these' for more than one thing near you.",
+    "ko": "가까이 있는 여러 개는 these입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f1",
+   "skill_tag": "foundation-vocabulary",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Which one is an animal?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "chair"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "dog"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "water"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "school"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "A dog is an animal.",
+    "ko": "dog는 동물입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-present-continuous",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Look! The children ___ in the park."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "plays"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "play"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "are playing"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "played"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "Something happening now: are playing.",
+    "ko": "지금 일어나는 일은 are + -ing입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-past-simple",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Yesterday I ___ to the market."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "go"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "goes"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "going"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "went"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "The past of 'go' is 'went'.",
+    "ko": "go의 과거형은 went입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-past-simple",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "She ___ her homework last night."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "finished"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "finish"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "finishes"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "finishing"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "'Last night' is the past: finished.",
+    "ko": "last night은 과거이므로 finished입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-prepositions",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "The book is ___ the table."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "in"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "on"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "at"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "to"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "Things lie 'on' a table.",
+    "ko": "탁자 위에 있으면 on입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-comparatives",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "An elephant is ___ than a cat."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "big"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "biggest"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "more big"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "bigger"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "Compare two things with -er: bigger.",
+    "ko": "둘을 비교할 때는 -er을 붙입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-question-words",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "___ do you live?  — I live in Chiang Mai."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "Who"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "When"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "Where"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "What"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "'Where' asks about a place.",
+    "ko": "장소를 물을 때는 where입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-modals",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Fish ___ swim, but they cannot walk."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "can"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "cannot"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "must not"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "are"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "'Can' shows ability.",
+    "ko": "능력을 나타낼 때는 can입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-parts-of-speech",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "In 'The tall boy runs fast', which word is a verb?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "tall"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "boy"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "runs"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "The"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "A verb is an action word: runs.",
+    "ko": "동사는 동작을 나타내는 말입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-parts-of-speech",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "In 'She has a red bag', which word is an adjective?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "She"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "has"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "bag"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "red"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "An adjective describes a noun: red.",
+    "ko": "형용사는 명사를 꾸며 줍니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-third-person",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "My brother ___ football every Sunday."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "play"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "plays"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "playing"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "to play"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "With he/she/it, add -s: plays.",
+    "ko": "he/she/it에는 -s를 붙입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-negatives",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "I ___ like coffee. I like tea."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "am not"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "not"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "don't"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "doesn't"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "With 'I', use 'don't' to say no.",
+    "ko": "I의 부정은 don't입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f2",
+   "skill_tag": "foundation-vocabulary",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "The opposite of 'hot' is ___."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "warm"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "cold"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "big"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "fast"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "Hot and cold are opposites.",
+    "ko": "hot의 반대말은 cold입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-present-perfect",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "I ___ never ___ snow."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "have / seen"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "has / saw"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "am / seeing"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "did / see"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "Life experience: have + past participle.",
+    "ko": "경험은 have + 과거분사로 말합니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-conditionals",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "If it rains tomorrow, we ___ at home."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "stay"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "stayed"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "will stay"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "staying"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "If + present, will + verb.",
+    "ko": "if절이 현재면 주절은 will입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-connectors",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "I was tired, ___ I went to bed early."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "but"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "so"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "because"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "or"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "'So' shows a result.",
+    "ko": "so는 결과를 나타냅니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-connectors",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "She passed the test ___ she studied every day."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "so"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "but"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "because"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "or"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "'Because' gives the reason.",
+    "ko": "because는 이유를 나타냅니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-main-idea",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Bees visit flowers to collect food. While they do this, they carry pollen from flower to flower, which helps plants make seeds. — What is the main idea?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "Bees are dangerous."
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "Bees help plants while they collect food."
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "Flowers are colorful."
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "Seeds are small."
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "The text explains how bees help plants.",
+    "ko": "꿀벌이 식물을 돕는다는 것이 글의 요지입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-inference",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Tom took his umbrella and wore a raincoat when he left the house. — What can you infer?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "It was sunny."
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "Tom was sick."
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "It was probably raining."
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "Tom was late."
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "Umbrella and raincoat suggest rain.",
+    "ko": "우산과 비옷으로 비가 온다고 추론할 수 있습니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-context-vocab",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "The river was so wide that we could not see the other side. — 'Wide' means"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "very deep"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "far from one side to the other"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "very cold"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "moving fast"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "If you cannot see the other side, it is far across.",
+    "ko": "건너편이 안 보일 만큼 폭이 넓다는 뜻입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-evidence",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Claim: Exercise is good for sleep. Which sentence supports it?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "Many people like sports."
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "People who walk daily fall asleep faster."
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "Shoes can be expensive."
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "Sleep is eight hours long."
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "It gives a fact that links exercise to better sleep.",
+    "ko": "운동과 수면의 관계를 보여 주는 문장입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-passive",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "English ___ in many countries."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "speaks"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "is speaking"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "is spoken"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "spoke"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "Passive: is + past participle.",
+    "ko": "수동태는 be + 과거분사입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-relative",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "The girl ___ sits next to me is from Myanmar."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "who"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "which"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "where"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "what"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "Use 'who' for people.",
+    "ko": "사람을 받는 관계대명사는 who입니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-sequence",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "First, wash the rice. ___, add water and cook it."
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "Because"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "Then"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "But"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "Although"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "'Then' shows the next step.",
+    "ko": "then은 다음 순서를 나타냅니다."
+   }
+  },
+  {
+   "subject": "rla",
+   "stage": "f3",
+   "skill_tag": "foundation-text-structure",
+   "difficulty": 2,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "A text says 'Dogs are friendly, but cats are quiet.' What is it doing?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "Listing steps"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "Comparing two things"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "Telling a story"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "Giving a cause"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "It shows how two things differ.",
+    "ko": "두 대상을 비교·대조하고 있습니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-counting",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "What number comes after 9?",
+    "ko": "9 다음 수는?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "10"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "8"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "11"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "19"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 10.",
+    "ko": "정답은 10입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-addition",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "3 + 4 = ?",
+    "ko": "3 + 4 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "6"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "7"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "8"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "12"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 7.",
+    "ko": "정답은 7입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-addition",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "8 + 5 = ?",
+    "ko": "8 + 5 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "12"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "14"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "13"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "3"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 13.",
+    "ko": "정답은 13입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-subtraction",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "9 − 3 = ?",
+    "ko": "9 − 3 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "5"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "7"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "12"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "6"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 6.",
+    "ko": "정답은 6입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-subtraction",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "15 − 7 = ?",
+    "ko": "15 − 7 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "8"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "7"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "9"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "22"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 8.",
+    "ko": "정답은 8입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-place-value",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "In the number 47, how many tens are there?",
+    "ko": "47에서 십의 자리 숫자는?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "7"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "4"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "40"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "11"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 4.",
+    "ko": "정답은 4입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-addition",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "20 + 30 = ?",
+    "ko": "20 + 30 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "40"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "60"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "50"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "23"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 50.",
+    "ko": "정답은 50입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-addition",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "46 + 12 = ?",
+    "ko": "46 + 12 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "56"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "68"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "34"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "58"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 58.",
+    "ko": "정답은 58입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-subtraction",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "75 − 20 = ?",
+    "ko": "75 − 20 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "55"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "65"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "45"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "95"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 55.",
+    "ko": "정답은 55입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-compare",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Which number is the biggest?",
+    "ko": "가장 큰 수는?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "19"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "91"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "79"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "90"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 91.",
+    "ko": "정답은 91입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-counting",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "5, 10, 15, 20, ___",
+    "ko": "5, 10, 15, 20, ___"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "21"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "30"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "25"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "24"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 25.",
+    "ko": "정답은 25입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f1",
+   "skill_tag": "foundation-multiplication",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "2 × 3 = ?",
+    "ko": "2 × 3 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "5"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "8"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "23"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "6"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 6.",
+    "ko": "정답은 6입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-multiplication",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "7 × 8 = ?",
+    "ko": "7 × 8 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "56"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "54"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "48"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "63"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 56.",
+    "ko": "정답은 56입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-multiplication",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "12 × 5 = ?",
+    "ko": "12 × 5 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "50"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "60"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "65"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "17"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 60.",
+    "ko": "정답은 60입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-division",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "24 ÷ 6 = ?",
+    "ko": "24 ÷ 6 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "3"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "6"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "4"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "18"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 4.",
+    "ko": "정답은 4입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-division",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "35 ÷ 5 = ?",
+    "ko": "35 ÷ 5 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "5"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "6"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "30"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "7"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 7.",
+    "ko": "정답은 7입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-remainders",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "17 ÷ 5 leaves what remainder?",
+    "ko": "17 ÷ 5 의 나머지는?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "2"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "3"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "1"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "5"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 2.",
+    "ko": "정답은 2입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-place-value",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "What is the value of the 6 in 3,642?",
+    "ko": "3,642에서 6이 나타내는 값은?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "6"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "600"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "60"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "6000"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 600.",
+    "ko": "정답은 600입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-addition",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "358 + 247 = ?",
+    "ko": "358 + 247 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "595"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "615"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "605"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "505"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 605.",
+    "ko": "정답은 605입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-subtraction",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "1,000 − 365 = ?",
+    "ko": "1,000 − 365 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "645"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "735"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "535"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "635"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 635.",
+    "ko": "정답은 635입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-multiplication",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "23 × 4 = ?",
+    "ko": "23 × 4 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "92"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "82"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "96"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "27"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 92.",
+    "ko": "정답은 92입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-word-problem",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "A box holds 6 eggs. How many eggs are in 9 boxes?",
+    "ko": "한 상자에 달걀 6개. 9상자면 모두 몇 개?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "15"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "54"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "45"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "63"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 54.",
+    "ko": "정답은 54입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-word-problem",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "40 pencils are shared equally by 8 students. How many does each get?",
+    "ko": "연필 40자루를 8명이 똑같이 나누면 한 명당?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "4"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "6"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "5"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "32"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 5.",
+    "ko": "정답은 5입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f2",
+   "skill_tag": "foundation-decimals",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Which number is the same as 5 tenths?",
+    "ko": "5/10와 같은 소수는?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "0.05"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "5.0"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "0.15"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "0.5"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 0.5.",
+    "ko": "정답은 0.5입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-exponents",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "2³ = ?",
+    "ko": "2³ = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "8"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "6"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "9"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "5"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 8.",
+    "ko": "정답은 8입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-exponents",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "10² = ?",
+    "ko": "10² = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "20"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "100"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "1000"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "12"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 100.",
+    "ko": "정답은 100입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-negatives",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "−3 + 8 = ?",
+    "ko": "−3 + 8 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "−5"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "11"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "5"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "−11"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 5.",
+    "ko": "정답은 5입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-negatives",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "4 − 9 = ?",
+    "ko": "4 − 9 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "5"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "13"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "−13"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "−5"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "The answer is −5.",
+    "ko": "정답은 −5입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-negatives",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "(−6) × 3 = ?",
+    "ko": "(−6) × 3 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "−18"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "18"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "−9"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "−3"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "The answer is −18.",
+    "ko": "정답은 −18입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-multi-digit",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "125 × 12 = ?",
+    "ko": "125 × 12 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "1250"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "1500"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "1400"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "137"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 1500.",
+    "ko": "정답은 1500입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-multi-digit",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "864 ÷ 24 = ?",
+    "ko": "864 ÷ 24 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "34"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "38"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "36"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "26"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 36.",
+    "ko": "정답은 36입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-decimals",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "2.5 + 1.75 = ?",
+    "ko": "2.5 + 1.75 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "3.25"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "4.0"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "20.0"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "4.25"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 4.25.",
+    "ko": "정답은 4.25입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-decimals",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "0.6 × 0.5 = ?",
+    "ko": "0.6 × 0.5 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "0.3"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "3.0"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "0.03"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "1.1"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "a"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 0.3.",
+    "ko": "정답은 0.3입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-fractions",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "1/2 + 1/4 = ?",
+    "ko": "1/2 + 1/4 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "2/6"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "3/4"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "1/6"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "2/4"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "b"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 3/4.",
+    "ko": "정답은 3/4입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-fractions",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "2/3 × 3/4 = ?",
+    "ko": "2/3 × 3/4 = ?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "5/7"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "6/7"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "1/2"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "8/9"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "c"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 1/2.",
+    "ko": "정답은 1/2입니다."
+   }
+  },
+  {
+   "subject": "math",
+   "stage": "f3",
+   "skill_tag": "foundation-fractions",
+   "difficulty": 1,
+   "format": "mc",
+   "purpose": "practice",
+   "stem_i18n": {
+    "en": "Which fraction is equal to 0.25?",
+    "ko": "0.25와 같은 분수는?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text_i18n": {
+      "en": "1/2"
+     }
+    },
+    {
+     "id": "b",
+     "text_i18n": {
+      "en": "2/5"
+     }
+    },
+    {
+     "id": "c",
+     "text_i18n": {
+      "en": "1/25"
+     }
+    },
+    {
+     "id": "d",
+     "text_i18n": {
+      "en": "1/4"
+     }
+    }
+   ],
+   "answer": {
+    "choice": "d"
+   },
+   "explanation_i18n": {
+    "en": "The answer is 1/4.",
+    "ko": "정답은 1/4입니다."
+   }
+  }
+ ]
+}

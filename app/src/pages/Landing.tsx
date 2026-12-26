@@ -7,8 +7,11 @@ import imgLibertyBg from '../assets/lp/liberty-bg.jpg'
 
 /** 실제 설계 값 (config/durations.json + data/syllabus/*_basic.json 산출) */
 const PLANS = [
-  { key: '6m', weeks: 26, days: 130, topics: 426, daily: 240, scope: 'lpScope6m' },
-  { key: '1y', weeks: 52, days: 260, topics: 512, daily: 180, scope: 'lpScope1y' },
+  { key: 'f1', weeks: 26, days: 130, topics: 127, daily: 120, scope: 'lpScopeF1' },
+  { key: 'f2', weeks: 26, days: 130, topics: 114, daily: 120, scope: 'lpScopeF2' },
+  { key: 'f3', weeks: 26, days: 130, topics: 166, daily: 120, scope: 'lpScopeF3' },
+  { key: '6m', weeks: 26, days: 130, topics: 441, daily: 240, scope: 'lpScope6m' },
+  { key: '1y', weeks: 52, days: 260, topics: 527, daily: 180, scope: 'lpScope1y' },
 ] as const
 
 export default function Landing() {
@@ -28,6 +31,7 @@ export default function Landing() {
     [t.lpH1t, t.lpH1d], [t.lpH2t, t.lpH2d], [t.lpH3t, t.lpH3d],
   ]
   const durLabel: Record<string, string> = {
+    f1: t.df1, f2: t.df2, f3: t.df3,
     '6m': lang === 'ko' ? '6개월' : '6 months',
     '1y': lang === 'ko' ? '1년' : '1 year',
   }
@@ -105,8 +109,8 @@ export default function Landing() {
         <dl className="lp-figures">
           <div><dt>3,145</dt><dd>{t.lpStat1}</dd></div>
           <div><dt>4</dt><dd>{t.lpStat2}</dd></div>
-          <div><dt>24</dt><dd>{t.lpStat3}</dd></div>
-          <div><dt>4</dt><dd>{t.lpStat4}</dd></div>
+          <div><dt>9</dt><dd>{t.lpStat3}</dd></div>
+          <div><dt>5</dt><dd>{t.lpStat4}</dd></div>
         </dl>
       </section>
 
@@ -140,7 +144,7 @@ export default function Landing() {
                   <td className="num">{p.daily}<span>{t.lpDurUnitM}</span></td>
                   <td className="scope">
                     <span className="lp-meter" aria-hidden="true">
-                      <i style={{ width: `${Math.round((p.topics / 512) * 100)}%` }} />
+                      <i style={{ width: `${Math.round((p.topics / 527) * 100)}%` }} />
                     </span>
                     {t[p.scope]}
                   </td>

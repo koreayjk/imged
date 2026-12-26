@@ -19,7 +19,7 @@ export default function Lesson() {
 
   const di = Number(dayIndex); const bi = Number(blockIndex); const vi = Number(videoIndex)
   const video = roadmap?.days[di]?.blocks[bi]?.videos?.[vi]
-  const summary = useSummary(video?.youtube_id ?? null, lang)
+  const summary = useSummary(video?.youtube_id ?? null, p.nativeLang ?? lang)
 
   const hostRef = useRef<HTMLDivElement>(null)
   const playerRef = useRef<any>(null)
@@ -160,7 +160,7 @@ export default function Lesson() {
             </>
           )
           : <p className="muted">{t.summaryPending}</p>}
-        <p className="muted small">{t.source}: Khan Academy (CC BY-NC-SA) · <a href={video.youtube_url ?? '#'} target="_blank" rel="noreferrer">{t.watchOnYt}</a></p>
+        <p className="muted small">{t.source}: {video.source === 'voa' ? 'VOA Learning English (public domain)' : 'Khan Academy (CC BY-NC-SA)'} · <a href={video.youtube_url ?? '#'} target="_blank" rel="noreferrer">{t.watchOnYt}</a></p>
       </div>
     </div>
   )

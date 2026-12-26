@@ -1,0 +1,438 @@
+{
+  "key": "voa-lle2",
+  "tier": "T0",
+  "subject": "rla",
+  "slug": "voa-lle2",
+  "scraped_at": "2026-12-26T13:51:07Z",
+  "source": "voa-youtube",
+  "source_org": "voa",
+  "cefr": "A2–B1",
+  "course_title": "Let's Learn English Level 2 (VOA)",
+  "course_slug": "voa-lle2",
+  "units": [
+    {
+      "title": "Lessons 1–10",
+      "slug": "voa-lle2-u1",
+      "lessons": [
+        {
+          "title": "Lesson 1: Budget Cuts",
+          "slug": "voa-lle2-lesson-1",
+          "videos": [
+            {
+              "title": "Lesson 1: Budget Cuts",
+              "slug": "voa/4XaAE5NRHVM",
+              "youtube_id": "4XaAE5NRHVM",
+              "youtube_url": "https://www.youtube.com/watch?v=4XaAE5NRHVM",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: The Interview",
+          "slug": "voa-lle2-lesson-2",
+          "videos": [
+            {
+              "title": "Lesson 2: The Interview",
+              "slug": "voa/xokbf-np33Q",
+              "youtube_id": "xokbf-np33Q",
+              "youtube_url": "https://www.youtube.com/watch?v=xokbf-np33Q",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 3: He Said - She Said",
+          "slug": "voa-lle2-lesson-3",
+          "videos": [
+            {
+              "title": "Lesson 3: He Said - She Said",
+              "slug": "voa/a7X5ftOnp74",
+              "youtube_id": "a7X5ftOnp74",
+              "youtube_url": "https://www.youtube.com/watch?v=a7X5ftOnp74",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 4: Run Away With the Circus!",
+          "slug": "voa-lle2-lesson-4",
+          "videos": [
+            {
+              "title": "Lesson 4: Run Away With the Circus!",
+              "slug": "voa/OR0d7fb_Ls0",
+              "youtube_id": "OR0d7fb_Ls0",
+              "youtube_url": "https://www.youtube.com/watch?v=OR0d7fb_Ls0",
+              "duration_sec": 314,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 5: Greatest Vacation of All Time",
+          "slug": "voa-lle2-lesson-5",
+          "videos": [
+            {
+              "title": "Lesson 5: Greatest Vacation of All Time",
+              "slug": "voa/yJ5fpEFx6j8",
+              "youtube_id": "yJ5fpEFx6j8",
+              "youtube_url": "https://www.youtube.com/watch?v=yJ5fpEFx6j8",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 6: Will It Float?",
+          "slug": "voa-lle2-lesson-6",
+          "videos": [
+            {
+              "title": "Lesson 6: Will It Float?",
+              "slug": "voa/5xdLrGkmbcg",
+              "youtube_id": "5xdLrGkmbcg",
+              "youtube_url": "https://www.youtube.com/watch?v=5xdLrGkmbcg",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 7: Tip Your Tour Guide",
+          "slug": "voa-lle2-lesson-7",
+          "videos": [
+            {
+              "title": "Lesson 7: Tip Your Tour Guide",
+              "slug": "voa/x9MqYQYAGdA",
+              "youtube_id": "x9MqYQYAGdA",
+              "youtube_url": "https://www.youtube.com/watch?v=x9MqYQYAGdA",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 8",
+          "slug": "voa-lle2-lesson-8",
+          "videos": [
+            {
+              "title": "Lesson 8",
+              "slug": "voa/WoJVDTaQQ5A",
+              "youtube_id": "WoJVDTaQQ5A",
+              "youtube_url": "https://www.youtube.com/watch?v=WoJVDTaQQ5A",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 9: Pets Are Family, Too!",
+          "slug": "voa-lle2-lesson-9",
+          "videos": [
+            {
+              "title": "Lesson 9: Pets Are Family, Too!",
+              "slug": "voa/8aa3uD1Ywjc",
+              "youtube_id": "8aa3uD1Ywjc",
+              "youtube_url": "https://www.youtube.com/watch?v=8aa3uD1Ywjc",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 10: Visit to Peru",
+          "slug": "voa-lle2-lesson-10",
+          "videos": [
+            {
+              "title": "Lesson 10: Visit to Peru",
+              "slug": "voa/O08F0xp1UGk",
+              "youtube_id": "O08F0xp1UGk",
+              "youtube_url": "https://www.youtube.com/watch?v=O08F0xp1UGk",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lessons 11–20",
+      "slug": "voa-lle2-u2",
+      "lessons": [
+        {
+          "title": "Lesson 11: The Big Snow",
+          "slug": "voa-lle2-lesson-11",
+          "videos": [
+            {
+              "title": "Lesson 11: The Big Snow",
+              "slug": "voa/DimMV7rUOhQ",
+              "youtube_id": "DimMV7rUOhQ",
+              "youtube_url": "https://www.youtube.com/watch?v=DimMV7rUOhQ",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 12: Run! Bees!",
+          "slug": "voa-lle2-lesson-12",
+          "videos": [
+            {
+              "title": "Lesson 12: Run! Bees!",
+              "slug": "voa/VwoIWAsBQgM",
+              "youtube_id": "VwoIWAsBQgM",
+              "youtube_url": "https://www.youtube.com/watch?v=VwoIWAsBQgM",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 13: Save the Bees!",
+          "slug": "voa-lle2-lesson-13",
+          "videos": [
+            {
+              "title": "Lesson 13: Save the Bees!",
+              "slug": "voa/sh-haAqZiy8",
+              "youtube_id": "sh-haAqZiy8",
+              "youtube_url": "https://www.youtube.com/watch?v=sh-haAqZiy8",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 14: Made for Each Other",
+          "slug": "voa-lle2-lesson-14",
+          "videos": [
+            {
+              "title": "Lesson 14: Made for Each Other",
+              "slug": "voa/5fkai35hhVI",
+              "youtube_id": "5fkai35hhVI",
+              "youtube_url": "https://www.youtube.com/watch?v=5fkai35hhVI",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 15: Before and After",
+          "slug": "voa-lle2-lesson-15",
+          "videos": [
+            {
+              "title": "Lesson 15: Before and After",
+              "slug": "voa/bUvWLxbXtkE",
+              "youtube_id": "bUvWLxbXtkE",
+              "youtube_url": "https://www.youtube.com/watch?v=bUvWLxbXtkE",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 16: Find Your Joy!",
+          "slug": "voa-lle2-lesson-16",
+          "videos": [
+            {
+              "title": "Lesson 16: Find Your Joy!",
+              "slug": "voa/0drJKfs3voQ",
+              "youtube_id": "0drJKfs3voQ",
+              "youtube_url": "https://www.youtube.com/watch?v=0drJKfs3voQ",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 17: Flour Baby, Part 1",
+          "slug": "voa-lle2-lesson-17",
+          "videos": [
+            {
+              "title": "Lesson 17: Flour Baby, Part 1",
+              "slug": "voa/Ow8u0Zk2wV4",
+              "youtube_id": "Ow8u0Zk2wV4",
+              "youtube_url": "https://www.youtube.com/watch?v=Ow8u0Zk2wV4",
+              "duration_sec": 302,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 18: Flour Baby, Part 2",
+          "slug": "voa-lle2-lesson-18",
+          "videos": [
+            {
+              "title": "Lesson 18: Flour Baby, Part 2",
+              "slug": "voa/AMjUoPYXkdY",
+              "youtube_id": "AMjUoPYXkdY",
+              "youtube_url": "https://www.youtube.com/watch?v=AMjUoPYXkdY",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 19: Movie Night",
+          "slug": "voa-lle2-lesson-19",
+          "videos": [
+            {
+              "title": "Lesson 19: Movie Night",
+              "slug": "voa/-e3XRPYy-ig",
+              "youtube_id": "-e3XRPYy-ig",
+              "youtube_url": "https://www.youtube.com/watch?v=-e3XRPYy-ig",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 20: The Test Drive",
+          "slug": "voa-lle2-lesson-20",
+          "videos": [
+            {
+              "title": "Lesson 20: The Test Drive",
+              "slug": "voa/s9gHdZNuBuU",
+              "youtube_id": "s9gHdZNuBuU",
+              "youtube_url": "https://www.youtube.com/watch?v=s9gHdZNuBuU",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lessons 21–30",
+      "slug": "voa-lle2-u3",
+      "lessons": [
+        {
+          "title": "Lesson 21: It Speaks to Me",
+          "slug": "voa-lle2-lesson-21",
+          "videos": [
+            {
+              "title": "Lesson 21: It Speaks to Me",
+              "slug": "voa/Gn383Wyl0UQ",
+              "youtube_id": "Gn383Wyl0UQ",
+              "youtube_url": "https://www.youtube.com/watch?v=Gn383Wyl0UQ",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 22: Trash to Treasure, Part 2",
+          "slug": "voa-lle2-lesson-22",
+          "videos": [
+            {
+              "title": "Lesson 22: Trash to Treasure, Part 2",
+              "slug": "voa/EOyRn0ajkgM",
+              "youtube_id": "EOyRn0ajkgM",
+              "youtube_url": "https://www.youtube.com/watch?v=EOyRn0ajkgM",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 23: Rock Star",
+          "slug": "voa-lle2-lesson-23",
+          "videos": [
+            {
+              "title": "Lesson 23: Rock Star",
+              "slug": "voa/V_b9YReldOk",
+              "youtube_id": "V_b9YReldOk",
+              "youtube_url": "https://www.youtube.com/watch?v=V_b9YReldOk",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 24: I Feel Super!",
+          "slug": "voa-lle2-lesson-24",
+          "videos": [
+            {
+              "title": "Lesson 24: I Feel Super!",
+              "slug": "voa/yjFq34vMMJQ",
+              "youtube_id": "yjFq34vMMJQ",
+              "youtube_url": "https://www.youtube.com/watch?v=yjFq34vMMJQ",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 25: Only Human",
+          "slug": "voa-lle2-lesson-25",
+          "videos": [
+            {
+              "title": "Lesson 25: Only Human",
+              "slug": "voa/HTn-fhGncO0",
+              "youtube_id": "HTn-fhGncO0",
+              "youtube_url": "https://www.youtube.com/watch?v=HTn-fhGncO0",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 26: Two Annas",
+          "slug": "voa-lle2-lesson-26",
+          "videos": [
+            {
+              "title": "Lesson 26: Two Annas",
+              "slug": "voa/an8xrZuIKuQ",
+              "youtube_id": "an8xrZuIKuQ",
+              "youtube_url": "https://www.youtube.com/watch?v=an8xrZuIKuQ",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 28: For the Birds",
+          "slug": "voa-lle2-lesson-28",
+          "videos": [
+            {
+              "title": "Lesson 28: For the Birds",
+              "slug": "voa/uUl6WkwKNxs",
+              "youtube_id": "uUl6WkwKNxs",
+              "youtube_url": "https://www.youtube.com/watch?v=uUl6WkwKNxs",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 29: Where There's Smoke...",
+          "slug": "voa-lle2-lesson-29",
+          "videos": [
+            {
+              "title": "Lesson 29: Where There's Smoke...",
+              "slug": "voa/Az3f5OQDtAw",
+              "youtube_id": "Az3f5OQDtAw",
+              "youtube_url": "https://www.youtube.com/watch?v=Az3f5OQDtAw",
+              "duration_sec": 305,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 30: Dream a Little Dream",
+          "slug": "voa-lle2-lesson-30",
+          "videos": [
+            {
+              "title": "Lesson 30: Dream a Little Dream",
+              "slug": "voa/mhCAuZBPaNM",
+              "youtube_id": "mhCAuZBPaNM",
+              "youtube_url": "https://www.youtube.com/watch?v=mhCAuZBPaNM",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

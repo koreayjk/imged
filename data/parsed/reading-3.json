@@ -1,0 +1,548 @@
+{
+  "key": "reading-3",
+  "tier": "T0",
+  "subject": "rla",
+  "slug": "cc-3rd-reading-vocab",
+  "scraped_at": "2026-12-26T13:53:59Z",
+  "source": "tsv-export",
+  "course_title": "3rd grade reading & vocabulary ",
+  "course_slug": "cc-3rd-reading-vocab",
+  "units": [
+    {
+      "title": "Pets",
+      "slug": "xaf0c1b5d7010608e:cc-3rd-pets",
+      "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets",
+      "lessons": [
+        {
+          "title": "Building knowledge",
+          "slug": "xaf0c1b5d7010608e:building-knowledge",
+          "videos": [],
+          "exercise_count": 0
+        },
+        {
+          "title": "Close reading: informational text",
+          "slug": "xaf0c1b5d7010608e:close-reading",
+          "videos": [
+            {
+              "title": "Summarizing informational text",
+              "slug": "v/what-is-a-summary-reading-nonfiction-khan-academy",
+              "youtube_id": "as7xe8UQEr4",
+              "youtube_url": "https://www.youtube.com/watch?v=as7xe8UQEr4",
+              "duration_sec": 162,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets/xaf0c1b5d7010608e:close-reading/v/what-is-a-summary-reading-nonfiction-khan-academy"
+            },
+            {
+              "title": "What is a main idea? | Reading",
+              "slug": "v/what-is-a-main-idea-reading-khan-academy",
+              "youtube_id": "4swFGRhQoMI",
+              "youtube_url": "https://www.youtube.com/watch?v=4swFGRhQoMI",
+              "duration_sec": 314,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/what-is-a-main-idea-reading-khan-academy"
+            },
+            {
+              "title": "Finding connections between ideas within a passage",
+              "slug": "v/finding-connections-between-ideas-reading",
+              "youtube_id": "Ox_JaA6nX_Q",
+              "youtube_url": "https://www.youtube.com/watch?v=Ox_JaA6nX_Q",
+              "duration_sec": 183,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/finding-connections-between-ideas-reading"
+            },
+            {
+              "title": "Using text features to locate information | Reading",
+              "slug": "v/using-text-features-to-locate-information-reading",
+              "youtube_id": "v6EDEr_20sc",
+              "youtube_url": "https://www.youtube.com/watch?v=v6EDEr_20sc",
+              "duration_sec": 344,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:reading-for-understanding-informational-text/v/using-text-features-to-locate-information-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Close reading: opinions",
+          "slug": "xaf0c1b5d7010608e:close-reading-opinions",
+          "videos": [
+            {
+              "title": "Making inferences in informational texts",
+              "slug": "v/making-inferences-in-informational-texts-reading-khan-academy",
+              "youtube_id": "gUW2jit3uvo",
+              "youtube_url": "https://www.youtube.com/watch?v=gUW2jit3uvo",
+              "duration_sec": 308,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-rural-suburban-urban/xfb4fc0bf01437792:rural-suburban-urban-reading-for-understanding-informational/v/making-inferences-in-informational-texts-reading-khan-academy"
+            },
+            {
+              "title": "Evaluating a source’s reasoning and evidence",
+              "slug": "v/evaluating-a-sources-reasoning-and-evidence",
+              "youtube_id": "v4HhzvSgUpU",
+              "youtube_url": "https://www.youtube.com/watch?v=v4HhzvSgUpU",
+              "duration_sec": 442,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets/xaf0c1b5d7010608e:close-reading-opinions/v/evaluating-a-sources-reasoning-and-evidence"
+            },
+            {
+              "title": "Reading more than one source on a topic",
+              "slug": "v/reading-more-than-one-source-on-a-topic-reading-khan-academy",
+              "youtube_id": "lcXgSEF4iCM",
+              "youtube_url": "https://www.youtube.com/watch?v=lcXgSEF4iCM",
+              "duration_sec": 196,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:reading-for-understanding-informational-text/v/reading-more-than-one-source-on-a-topic-reading-khan-academy"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Applying vocabulary knowledge",
+          "slug": "xaf0c1b5d7010608e:applying-knowledge",
+          "videos": [
+            {
+              "title": "Using context clues to figure out new words",
+              "slug": "v/using-context-clues-to-figure-out-new-words-reading",
+              "youtube_id": "CiNggzdWkIo",
+              "youtube_url": "https://www.youtube.com/watch?v=CiNggzdWkIo",
+              "duration_sec": 288,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:applying-knowledge/v/using-context-clues-to-figure-out-new-words-reading"
+            },
+            {
+              "title": "Figurative language",
+              "slug": "v/figurative-language-reading",
+              "youtube_id": "lzKj-bLvrYQ",
+              "youtube_url": "https://www.youtube.com/watch?v=lzKj-bLvrYQ",
+              "duration_sec": 358,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets/xaf0c1b5d7010608e:applying-knowledge/v/figurative-language-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: fiction",
+          "slug": "xaf0c1b5d7010608e:reading-for-understanding",
+          "videos": [
+            {
+              "title": "Characters' thoughts and feelings | Reading ",
+              "slug": "v/characters-thoughts-and-feelings-reading",
+              "youtube_id": "v7QuOr1PP7o",
+              "youtube_url": "https://www.youtube.com/watch?v=v7QuOr1PP7o",
+              "duration_sec": 201,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading/v/characters-thoughts-and-feelings-reading"
+            },
+            {
+              "title": "Character actions in stories | Reading",
+              "slug": "v/character-actions-in-stories-reading",
+              "youtube_id": "tW9TG22U3Go",
+              "youtube_url": "https://www.youtube.com/watch?v=tW9TG22U3Go",
+              "duration_sec": 241,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading-little-red-riding-hood/v/character-actions-in-stories-reading"
+            },
+            {
+              "title": "What do pictures bring to a story? | Reading",
+              "slug": "v/what-do-pictures-bring-to-a-story-reading",
+              "youtube_id": "0zoZmYbJ3tE",
+              "youtube_url": "https://www.youtube.com/watch?v=0zoZmYbJ3tE",
+              "duration_sec": 161,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading-little-red-riding-hood/v/what-do-pictures-bring-to-a-story-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: poetry",
+          "slug": "xaf0c1b5d7010608e:reading-for-understanding-poetry",
+          "videos": [
+            {
+              "title": "The elements of a poem",
+              "slug": "v/the-elements-of-a-poem-reading",
+              "youtube_id": "LO21tYrTD8Y",
+              "youtube_url": "https://www.youtube.com/watch?v=LO21tYrTD8Y",
+              "duration_sec": 306,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:reading-for-understanding-drama-and-poetry/v/the-elements-of-a-poem-reading"
+            },
+            {
+              "title": "A story's point of view | Reading",
+              "slug": "v/a-storys-point-of-view-reading",
+              "youtube_id": "GGS3NcmAZnw",
+              "youtube_url": "https://www.youtube.com/watch?v=GGS3NcmAZnw",
+              "duration_sec": 223,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading/v/a-storys-point-of-view-reading"
+            }
+          ],
+          "exercise_count": 1
+        }
+      ]
+    },
+    {
+      "title": "Homes",
+      "slug": "xaf0c1b5d7010608e:cc-3rd-homes",
+      "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-homes",
+      "lessons": [
+        {
+          "title": "Building knowledge",
+          "slug": "xaf0c1b5d7010608e:untitled-79",
+          "videos": [],
+          "exercise_count": 0
+        },
+        {
+          "title": "Close reading: informational text",
+          "slug": "xaf0c1b5d7010608e:close-reading-informational-text",
+          "videos": [
+            {
+              "title": "Making inferences in informational texts",
+              "slug": "v/making-inferences-in-informational-texts-reading-khan-academy",
+              "youtube_id": "gUW2jit3uvo",
+              "youtube_url": "https://www.youtube.com/watch?v=gUW2jit3uvo",
+              "duration_sec": 308,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-rural-suburban-urban/xfb4fc0bf01437792:rural-suburban-urban-reading-for-understanding-informational/v/making-inferences-in-informational-texts-reading-khan-academy"
+            },
+            {
+              "title": "What is a main idea? | Reading",
+              "slug": "v/what-is-a-main-idea-reading-khan-academy",
+              "youtube_id": "4swFGRhQoMI",
+              "youtube_url": "https://www.youtube.com/watch?v=4swFGRhQoMI",
+              "duration_sec": 314,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/what-is-a-main-idea-reading-khan-academy"
+            },
+            {
+              "title": "Relationships between scientific ideas in a text",
+              "slug": "v/relationships-between-scientific-ideas-in-a-text-reading",
+              "youtube_id": "NbTeg3Fe_Ys",
+              "youtube_url": "https://www.youtube.com/watch?v=NbTeg3Fe_Ys",
+              "duration_sec": 461,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/relationships-between-scientific-ideas-in-a-text-reading"
+            },
+            {
+              "title": "Interpreting text features",
+              "slug": "v/interpreting-text-features-reading",
+              "youtube_id": "Zx2A9WAswCo",
+              "youtube_url": "https://www.youtube.com/watch?v=Zx2A9WAswCo",
+              "duration_sec": 190,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/interpreting-text-features-reading"
+            },
+            {
+              "title": "Finding connections between ideas within a passage",
+              "slug": "v/finding-connections-between-ideas-reading",
+              "youtube_id": "Ox_JaA6nX_Q",
+              "youtube_url": "https://www.youtube.com/watch?v=Ox_JaA6nX_Q",
+              "duration_sec": 183,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/finding-connections-between-ideas-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Close reading: fiction",
+          "slug": "xaf0c1b5d7010608e:close-reading-fiction",
+          "videos": [
+            {
+              "title": "Looking back at the text for evidence",
+              "slug": "v/looking-back-at-the-text-for-evidence",
+              "youtube_id": "iP7HnX5mr5c",
+              "youtube_url": "https://www.youtube.com/watch?v=iP7HnX5mr5c",
+              "duration_sec": 264,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading-little-red-riding-hood/v/looking-back-at-the-text-for-evidence"
+            },
+            {
+              "title": "Messages and morals | Reading",
+              "slug": "v/messages-and-morals-reading",
+              "youtube_id": "Tevlz2S2Mzk",
+              "youtube_url": "https://www.youtube.com/watch?v=Tevlz2S2Mzk",
+              "duration_sec": 141,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-fiction/v/messages-and-morals-reading"
+            },
+            {
+              "title": "Summarizing stories | Reading",
+              "slug": "v/summarizing-stories-reading-khan-academy",
+              "youtube_id": "SmnR4AZ-XM8",
+              "youtube_url": "https://www.youtube.com/watch?v=SmnR4AZ-XM8",
+              "duration_sec": 158,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading/v/summarizing-stories-reading-khan-academy"
+            },
+            {
+              "title": "Character actions in stories | Reading",
+              "slug": "v/character-actions-in-stories-reading",
+              "youtube_id": "tW9TG22U3Go",
+              "youtube_url": "https://www.youtube.com/watch?v=tW9TG22U3Go",
+              "duration_sec": 241,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading-little-red-riding-hood/v/character-actions-in-stories-reading"
+            },
+            {
+              "title": "What do pictures bring to a story? | Reading",
+              "slug": "v/what-do-pictures-bring-to-a-story-reading",
+              "youtube_id": "0zoZmYbJ3tE",
+              "youtube_url": "https://www.youtube.com/watch?v=0zoZmYbJ3tE",
+              "duration_sec": 161,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading-little-red-riding-hood/v/what-do-pictures-bring-to-a-story-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Applying vocabulary knowledge",
+          "slug": "xaf0c1b5d7010608e:applying-vocabulary-knowledge",
+          "videos": [
+            {
+              "title": "Using context clues to figure out new words",
+              "slug": "v/using-context-clues-to-figure-out-new-words-reading",
+              "youtube_id": "CiNggzdWkIo",
+              "youtube_url": "https://www.youtube.com/watch?v=CiNggzdWkIo",
+              "duration_sec": 288,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:applying-knowledge/v/using-context-clues-to-figure-out-new-words-reading"
+            },
+            {
+              "title": "Figurative language",
+              "slug": "v/figurative-language-reading",
+              "youtube_id": "lzKj-bLvrYQ",
+              "youtube_url": "https://www.youtube.com/watch?v=lzKj-bLvrYQ",
+              "duration_sec": 358,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets/xaf0c1b5d7010608e:applying-knowledge/v/figurative-language-reading"
+            },
+            {
+              "title": "What are affixes? | Reading",
+              "slug": "v/what-are-affixes-reading",
+              "youtube_id": "WYSnf6qy4WA",
+              "youtube_url": "https://www.youtube.com/watch?v=WYSnf6qy4WA",
+              "duration_sec": 187,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:applying-knowledge/v/what-are-affixes-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: informational text",
+          "slug": "xaf0c1b5d7010608e:reading-for-understanding-informational-text",
+          "videos": [
+            {
+              "title": "Summarizing informational text",
+              "slug": "v/what-is-a-summary-reading-nonfiction-khan-academy",
+              "youtube_id": "as7xe8UQEr4",
+              "youtube_url": "https://www.youtube.com/watch?v=as7xe8UQEr4",
+              "duration_sec": 162,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets/xaf0c1b5d7010608e:close-reading/v/what-is-a-summary-reading-nonfiction-khan-academy"
+            },
+            {
+              "title": "What language shows cause and effect? | Reading",
+              "slug": "v/cause-and-effect-reading",
+              "youtube_id": "TiORG0pHskE",
+              "youtube_url": "https://www.youtube.com/watch?v=TiORG0pHskE",
+              "duration_sec": 450,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-extreme-environments/xaf0c1b5d7010608e:extreme-environments-close-reading-informational/v/cause-and-effect-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: fiction",
+          "slug": "xaf0c1b5d7010608e:reading-for-understanding-fiction",
+          "videos": [
+            {
+              "title": "Making inferences in literary texts",
+              "slug": "v/making-inferences-in-literary-texts-reading",
+              "youtube_id": "INFWXZ_tl4M",
+              "youtube_url": "https://www.youtube.com/watch?v=INFWXZ_tl4M",
+              "duration_sec": 215,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:reading-for-understanding/v/making-inferences-in-literary-texts-reading"
+            },
+            {
+              "title": "Understanding theme",
+              "slug": "v/understanding-theme-reading",
+              "youtube_id": "MAu3e5GZo4k",
+              "youtube_url": "https://www.youtube.com/watch?v=MAu3e5GZo4k",
+              "duration_sec": 378,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-extreme-environments/xaf0c1b5d7010608e:extreme-environments-close-reading-fiction/v/understanding-theme-reading"
+            },
+            {
+              "title": "The elements of a story",
+              "slug": "v/the-elements-of-a-story-reading",
+              "youtube_id": "Zr1xLtSMMLo",
+              "youtube_url": "https://www.youtube.com/watch?v=Zr1xLtSMMLo",
+              "duration_sec": 314,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-fiction/v/the-elements-of-a-story-reading"
+            },
+            {
+              "title": "Reading (and comparing) multiple books | Reading",
+              "slug": "v/reading-and-comparing-multiple-books",
+              "youtube_id": "1clS_RN6NuI",
+              "youtube_url": "https://www.youtube.com/watch?v=1clS_RN6NuI",
+              "duration_sec": 214,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading/v/reading-and-comparing-multiple-books"
+            }
+          ],
+          "exercise_count": 1
+        }
+      ]
+    },
+    {
+      "title": "Extreme Environments",
+      "slug": "xaf0c1b5d7010608e:cc-3rd-extreme-environments",
+      "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-extreme-environments",
+      "lessons": [
+        {
+          "title": "Building knowledge",
+          "slug": "xaf0c1b5d7010608e:extreme-environments-building-knowledge",
+          "videos": [],
+          "exercise_count": 0
+        },
+        {
+          "title": "Close reading: informational text",
+          "slug": "xaf0c1b5d7010608e:extreme-environments-close-reading-informational",
+          "videos": [
+            {
+              "title": "Summarizing informational text",
+              "slug": "v/what-is-a-summary-reading-nonfiction-khan-academy",
+              "youtube_id": "as7xe8UQEr4",
+              "youtube_url": "https://www.youtube.com/watch?v=as7xe8UQEr4",
+              "duration_sec": 162,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets/xaf0c1b5d7010608e:close-reading/v/what-is-a-summary-reading-nonfiction-khan-academy"
+            },
+            {
+              "title": "What language shows cause and effect? | Reading",
+              "slug": "v/cause-and-effect-reading",
+              "youtube_id": "TiORG0pHskE",
+              "youtube_url": "https://www.youtube.com/watch?v=TiORG0pHskE",
+              "duration_sec": 450,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-extreme-environments/xaf0c1b5d7010608e:extreme-environments-close-reading-informational/v/cause-and-effect-reading"
+            },
+            {
+              "title": "Interpreting text features",
+              "slug": "v/interpreting-text-features-reading",
+              "youtube_id": "Zx2A9WAswCo",
+              "youtube_url": "https://www.youtube.com/watch?v=Zx2A9WAswCo",
+              "duration_sec": 190,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/interpreting-text-features-reading"
+            },
+            {
+              "title": "Finding connections between ideas within a passage",
+              "slug": "v/finding-connections-between-ideas-reading",
+              "youtube_id": "Ox_JaA6nX_Q",
+              "youtube_url": "https://www.youtube.com/watch?v=Ox_JaA6nX_Q",
+              "duration_sec": 183,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/finding-connections-between-ideas-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Close reading: fiction",
+          "slug": "xaf0c1b5d7010608e:extreme-environments-close-reading-fiction",
+          "videos": [
+            {
+              "title": "Summarizing stories | Reading",
+              "slug": "v/summarizing-stories-reading-khan-academy",
+              "youtube_id": "SmnR4AZ-XM8",
+              "youtube_url": "https://www.youtube.com/watch?v=SmnR4AZ-XM8",
+              "duration_sec": 158,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading/v/summarizing-stories-reading-khan-academy"
+            },
+            {
+              "title": "Understanding theme",
+              "slug": "v/understanding-theme-reading",
+              "youtube_id": "MAu3e5GZo4k",
+              "youtube_url": "https://www.youtube.com/watch?v=MAu3e5GZo4k",
+              "duration_sec": 378,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-extreme-environments/xaf0c1b5d7010608e:extreme-environments-close-reading-fiction/v/understanding-theme-reading"
+            },
+            {
+              "title": "Characters' thoughts and feelings | Reading ",
+              "slug": "v/characters-thoughts-and-feelings-reading",
+              "youtube_id": "v7QuOr1PP7o",
+              "youtube_url": "https://www.youtube.com/watch?v=v7QuOr1PP7o",
+              "duration_sec": 201,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading/v/characters-thoughts-and-feelings-reading"
+            },
+            {
+              "title": "A story's point of view | Reading",
+              "slug": "v/a-storys-point-of-view-reading",
+              "youtube_id": "GGS3NcmAZnw",
+              "youtube_url": "https://www.youtube.com/watch?v=GGS3NcmAZnw",
+              "duration_sec": 223,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading/v/a-storys-point-of-view-reading"
+            },
+            {
+              "title": "Reading (and comparing) multiple books | Reading",
+              "slug": "v/reading-and-comparing-multiple-books",
+              "youtube_id": "1clS_RN6NuI",
+              "youtube_url": "https://www.youtube.com/watch?v=1clS_RN6NuI",
+              "duration_sec": 214,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:close-reading/v/reading-and-comparing-multiple-books"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Applying vocabulary knowledge",
+          "slug": "xaf0c1b5d7010608e:extreme-environments-vocabulary",
+          "videos": [
+            {
+              "title": "Using context clues to figure out new words",
+              "slug": "v/using-context-clues-to-figure-out-new-words-reading",
+              "youtube_id": "CiNggzdWkIo",
+              "youtube_url": "https://www.youtube.com/watch?v=CiNggzdWkIo",
+              "duration_sec": 288,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:applying-knowledge/v/using-context-clues-to-figure-out-new-words-reading"
+            },
+            {
+              "title": "Figurative language",
+              "slug": "v/figurative-language-reading",
+              "youtube_id": "lzKj-bLvrYQ",
+              "youtube_url": "https://www.youtube.com/watch?v=lzKj-bLvrYQ",
+              "duration_sec": 358,
+              "relative_url": "/ela/cc-3rd-reading-vocab/xaf0c1b5d7010608e:cc-3rd-pets/xaf0c1b5d7010608e:applying-knowledge/v/figurative-language-reading"
+            },
+            {
+              "title": "What are affixes? | Reading",
+              "slug": "v/what-are-affixes-reading",
+              "youtube_id": "WYSnf6qy4WA",
+              "youtube_url": "https://www.youtube.com/watch?v=WYSnf6qy4WA",
+              "duration_sec": 187,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-fairy-tales-retold/xfb4fc0bf01437792:applying-knowledge/v/what-are-affixes-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: informational text; Antarctica",
+          "slug": "xaf0c1b5d7010608e:extreme-environments-reading-for-understanding-informational-antarctica",
+          "videos": [
+            {
+              "title": "What is a main idea? | Reading",
+              "slug": "v/what-is-a-main-idea-reading-khan-academy",
+              "youtube_id": "4swFGRhQoMI",
+              "youtube_url": "https://www.youtube.com/watch?v=4swFGRhQoMI",
+              "duration_sec": 314,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/what-is-a-main-idea-reading-khan-academy"
+            },
+            {
+              "title": "Relationships between scientific ideas in a text",
+              "slug": "v/relationships-between-scientific-ideas-in-a-text-reading",
+              "youtube_id": "NbTeg3Fe_Ys",
+              "youtube_url": "https://www.youtube.com/watch?v=NbTeg3Fe_Ys",
+              "duration_sec": 461,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:close-reading-informational-text/v/relationships-between-scientific-ideas-in-a-text-reading"
+            }
+          ],
+          "exercise_count": 1
+        },
+        {
+          "title": "Reading for understanding: informational text; The Arctic Circle",
+          "slug": "xaf0c1b5d7010608e:extreme-environments-reading-for-understanding-informational-arctic-circle",
+          "videos": [
+            {
+              "title": "Using text features to locate information | Reading",
+              "slug": "v/using-text-features-to-locate-information-reading",
+              "youtube_id": "v6EDEr_20sc",
+              "youtube_url": "https://www.youtube.com/watch?v=v6EDEr_20sc",
+              "duration_sec": 344,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:reading-for-understanding-informational-text/v/using-text-features-to-locate-information-reading"
+            },
+            {
+              "title": "Reading more than one source on a topic",
+              "slug": "v/reading-more-than-one-source-on-a-topic-reading-khan-academy",
+              "youtube_id": "lcXgSEF4iCM",
+              "youtube_url": "https://www.youtube.com/watch?v=lcXgSEF4iCM",
+              "duration_sec": 196,
+              "relative_url": "/ela/cc-2nd-reading-vocab/xfb4fc0bf01437792:cc-2nd-the-moon/xfb4fc0bf01437792:reading-for-understanding-informational-text/v/reading-more-than-one-source-on-a-topic-reading-khan-academy"
+            }
+          ],
+          "exercise_count": 1
+        }
+      ]
+    }
+  ]
+}

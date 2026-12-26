@@ -3,9 +3,9 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
 const MODELS = ["gemini-3.6-flash", "gemini-2.5-flash", "gemini-flash-latest"];
-const LANGS = ["ko", "zh", "th"] as const;
+const LANGS = ["my", "ko", "zh", "th"] as const;
 const LANG_NAME: Record<string, string> = {
-  ko: "Korean", zh: "Simplified Chinese", th: "Thai",
+  my: "Burmese (Myanmar)", ko: "Korean", zh: "Simplified Chinese", th: "Thai",
 };
 
 const cors = {
@@ -19,7 +19,8 @@ function buildPrompt(items: Item[]): string {
   const list = items.map((it, i) =>
     `${i + 1}. [${it.youtube_id}] "${it.title}"\n${it.en}`).join("\n\n");
   return `You are translating short lesson summaries for a GED self-study app.
-The students are teenagers in Chiang Mai, Thailand, studying for the US GED exam.
+The students are children and teenagers in Chiang Mai, Thailand — many are refugees from
+Myanmar with little prior schooling — working toward the US GED exam.
 Their English is still developing, so the translation must be plain and concrete.
 
 Rules:
@@ -44,11 +45,12 @@ const SCHEMA = {
         type: "object",
         properties: {
           youtube_id: { type: "string" },
+          my: { type: "string" },
           ko: { type: "string" },
           zh: { type: "string" },
           th: { type: "string" },
         },
-        required: ["youtube_id", "ko", "zh", "th"],
+        required: ["youtube_id", "my", "ko", "zh", "th"],
       },
     },
   },
@@ -125,7 +127,7 @@ Deno.serve(async (req) => {
       if (!LANGS.every((l) => (tr[l] ?? "").trim().length > 4)) continue;
       rows.push({
         youtube_id: tr.youtube_id,
-        summary_i18n: { ko: tr.ko.trim(), zh: tr.zh.trim(), th: tr.th.trim() },
+        summary_i18n: { my: tr.my.trim(), ko: tr.ko.trim(), zh: tr.zh.trim(), th: tr.th.trim() },
         model,
         translated_at: new Date().toISOString(),
       });

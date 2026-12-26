@@ -17,7 +17,10 @@ export function daysPerWeek(days: SyllabusDay[]): number {
 const MS_DAY = 86_400_000
 
 function parseISO(iso: string): Date {
-  const d = new Date(`${iso}T00:00:00`)
+  // 시작일은 날짜만(2026-08-24) 올 수도, 타임스탬프 전체가 올 수도 있다.
+  // 전체 타임스탬프에 T00:00:00을 또 붙이면 Invalid Date가 되어 '오늘'로 대체되고,
+  // 그 결과 달력의 시작일이 매일 바뀌어 버린다 — 앞 10자만 쓴다.
+  const d = new Date(`${iso.slice(0, 10)}T00:00:00`)
   return Number.isNaN(d.getTime()) ? new Date() : d
 }
 

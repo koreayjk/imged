@@ -1,0 +1,942 @@
+{
+  "key": "voa-lle1",
+  "tier": "T0",
+  "subject": "rla",
+  "slug": "voa-lle1",
+  "scraped_at": "2026-12-26T13:51:07Z",
+  "source": "voa-youtube",
+  "source_org": "voa",
+  "cefr": "A1–A2",
+  "course_title": "Let's Learn English Level 1 (VOA)",
+  "course_slug": "voa-lle1",
+  "units": [
+    {
+      "title": "Lessons 1–13",
+      "slug": "voa-lle1-u1",
+      "lessons": [
+        {
+          "title": "Lesson 1 - Welcome!",
+          "slug": "voa-lle1-lesson-1",
+          "videos": [
+            {
+              "title": "Lesson 1 - Welcome!",
+              "slug": "voa/WR9_nsLyaEY",
+              "youtube_id": "WR9_nsLyaEY",
+              "youtube_url": "https://www.youtube.com/watch?v=WR9_nsLyaEY",
+              "duration_sec": 231,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Hello, I'm Anna!",
+          "slug": "voa-lle1-lesson-2",
+          "videos": [
+            {
+              "title": "Lesson 2: Hello, I'm Anna!",
+              "slug": "voa/1-U7o9xjWQc",
+              "youtube_id": "1-U7o9xjWQc",
+              "youtube_url": "https://www.youtube.com/watch?v=1-U7o9xjWQc",
+              "duration_sec": 240,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 2 Speaking Practice",
+              "slug": "voa/EACvUFj-bTI",
+              "youtube_id": "EACvUFj-bTI",
+              "youtube_url": "https://www.youtube.com/watch?v=EACvUFj-bTI",
+              "duration_sec": 147,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 3: I'm Here!",
+          "slug": "voa-lle1-lesson-3",
+          "videos": [
+            {
+              "title": "Lesson 3: I'm Here!",
+              "slug": "voa/IEA9LMy-N3M",
+              "youtube_id": "IEA9LMy-N3M",
+              "youtube_url": "https://www.youtube.com/watch?v=IEA9LMy-N3M",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 4: What is it?",
+          "slug": "voa-lle1-lesson-4",
+          "videos": [
+            {
+              "title": "Lesson 4: What is it?",
+              "slug": "voa/Z5PF-vJdUdc",
+              "youtube_id": "Z5PF-vJdUdc",
+              "youtube_url": "https://www.youtube.com/watch?v=Z5PF-vJdUdc",
+              "duration_sec": 322,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 5: Where Are You?",
+          "slug": "voa-lle1-lesson-5",
+          "videos": [
+            {
+              "title": "Lesson 5: Where Are You?",
+              "slug": "voa/lDaZB5BBw7M",
+              "youtube_id": "lDaZB5BBw7M",
+              "youtube_url": "https://www.youtube.com/watch?v=lDaZB5BBw7M",
+              "duration_sec": 241,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 6 - Where Is the Gym",
+          "slug": "voa-lle1-lesson-6",
+          "videos": [
+            {
+              "title": "Lesson 6 - Where Is the Gym",
+              "slug": "voa/T3AJ29_2IX8",
+              "youtube_id": "T3AJ29_2IX8",
+              "youtube_url": "https://www.youtube.com/watch?v=T3AJ29_2IX8",
+              "duration_sec": 442,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 7 - What Are You Doing?",
+          "slug": "voa-lle1-lesson-7",
+          "videos": [
+            {
+              "title": "Lesson 7 - What Are You Doing?",
+              "slug": "voa/Ka33lX-kbMg",
+              "youtube_id": "Ka33lX-kbMg",
+              "youtube_url": "https://www.youtube.com/watch?v=Ka33lX-kbMg",
+              "duration_sec": 474,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 8: Are You Busy?",
+          "slug": "voa-lle1-lesson-8",
+          "videos": [
+            {
+              "title": "Lesson 8: Are You Busy?",
+              "slug": "voa/sp0cwcd1fGE",
+              "youtube_id": "sp0cwcd1fGE",
+              "youtube_url": "https://www.youtube.com/watch?v=sp0cwcd1fGE",
+              "duration_sec": 235,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 9: Is It Cold?",
+          "slug": "voa-lle1-lesson-9",
+          "videos": [
+            {
+              "title": "Lesson 9: Is It Cold?",
+              "slug": "voa/ZfdNbSe7Prw",
+              "youtube_id": "ZfdNbSe7Prw",
+              "youtube_url": "https://www.youtube.com/watch?v=ZfdNbSe7Prw",
+              "duration_sec": 303,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 10: Come Over to My Place",
+          "slug": "voa-lle1-lesson-10",
+          "videos": [
+            {
+              "title": "Lesson 10: Come Over to My Place",
+              "slug": "voa/1Lo_ICJYxZI",
+              "youtube_id": "1Lo_ICJYxZI",
+              "youtube_url": "https://www.youtube.com/watch?v=1Lo_ICJYxZI",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 11: This Is My Neighborhood",
+          "slug": "voa-lle1-lesson-11",
+          "videos": [
+            {
+              "title": "Lesson 11: This Is My Neighborhood",
+              "slug": "voa/8_npDNRKGIE",
+              "youtube_id": "8_npDNRKGIE",
+              "youtube_url": "https://www.youtube.com/watch?v=8_npDNRKGIE",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 12: Meet My Family",
+          "slug": "voa-lle1-lesson-12",
+          "videos": [
+            {
+              "title": "Lesson 12: Meet My Family",
+              "slug": "voa/cyRaZA9ZD08",
+              "youtube_id": "cyRaZA9ZD08",
+              "youtube_url": "https://www.youtube.com/watch?v=cyRaZA9ZD08",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 13: Happy Birthday, William Shakespeare!",
+          "slug": "voa-lle1-lesson-13",
+          "videos": [
+            {
+              "title": "Lesson 13: Happy Birthday, William Shakespeare!",
+              "slug": "voa/jkutq1P7AHU",
+              "youtube_id": "jkutq1P7AHU",
+              "youtube_url": "https://www.youtube.com/watch?v=jkutq1P7AHU",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lessons 14–26",
+      "slug": "voa-lle1-u2",
+      "lessons": [
+        {
+          "title": "Lesson 14: How About This?",
+          "slug": "voa-lle1-lesson-14",
+          "videos": [
+            {
+              "title": "Lesson 14: How About This?",
+              "slug": "voa/4Xn1Ysdmuvg",
+              "youtube_id": "4Xn1Ysdmuvg",
+              "youtube_url": "https://www.youtube.com/watch?v=4Xn1Ysdmuvg",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 15: I Love People-Watching!",
+          "slug": "voa-lle1-lesson-15",
+          "videos": [
+            {
+              "title": "Lesson 15: I Love People-Watching!",
+              "slug": "voa/c6_7RYaNgdA",
+              "youtube_id": "c6_7RYaNgdA",
+              "youtube_url": "https://www.youtube.com/watch?v=c6_7RYaNgdA",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 16: Where Are You From?",
+          "slug": "voa-lle1-lesson-16",
+          "videos": [
+            {
+              "title": "Lesson 16: Where Are You From?",
+              "slug": "voa/QQavoMYmMVE",
+              "youtube_id": "QQavoMYmMVE",
+              "youtube_url": "https://www.youtube.com/watch?v=QQavoMYmMVE",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 17: Are You Free on Friday?",
+          "slug": "voa-lle1-lesson-17",
+          "videos": [
+            {
+              "title": "Lesson 17: Are You Free on Friday?",
+              "slug": "voa/91sCUUVTDV8",
+              "youtube_id": "91sCUUVTDV8",
+              "youtube_url": "https://www.youtube.com/watch?v=91sCUUVTDV8",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 18: She Always Does That",
+          "slug": "voa-lle1-lesson-18",
+          "videos": [
+            {
+              "title": "Lesson 18: She Always Does That",
+              "slug": "voa/he12VfXp5Ec",
+              "youtube_id": "he12VfXp5Ec",
+              "youtube_url": "https://www.youtube.com/watch?v=he12VfXp5Ec",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 19: When Do I Start?",
+          "slug": "voa-lle1-lesson-19",
+          "videos": [
+            {
+              "title": "Lesson 19: When Do I Start?",
+              "slug": "voa/lgEodUvA5Po",
+              "youtube_id": "lgEodUvA5Po",
+              "youtube_url": "https://www.youtube.com/watch?v=lgEodUvA5Po",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 20: What Can You Do?",
+          "slug": "voa-lle1-lesson-20",
+          "videos": [
+            {
+              "title": "Lesson 20: What Can You Do?",
+              "slug": "voa/2juFXfLsSJk",
+              "youtube_id": "2juFXfLsSJk",
+              "youtube_url": "https://www.youtube.com/watch?v=2juFXfLsSJk",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 21: Can You Come to the Party?",
+          "slug": "voa-lle1-lesson-21",
+          "videos": [
+            {
+              "title": "Lesson 21: Can You Come to the Party?",
+              "slug": "voa/A9lwBqNZEh8",
+              "youtube_id": "A9lwBqNZEh8",
+              "youtube_url": "https://www.youtube.com/watch?v=A9lwBqNZEh8",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 22: Next Summer...",
+          "slug": "voa-lle1-lesson-22",
+          "videos": [
+            {
+              "title": "Lesson 22: Next Summer...",
+              "slug": "voa/8Whu9xgm3dE",
+              "youtube_id": "8Whu9xgm3dE",
+              "youtube_url": "https://www.youtube.com/watch?v=8Whu9xgm3dE",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 22 Speaking Practice",
+              "slug": "voa/sxgEoiRjYtI",
+              "youtube_id": "sxgEoiRjYtI",
+              "youtube_url": "https://www.youtube.com/watch?v=sxgEoiRjYtI",
+              "duration_sec": 531,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 22 Pronunciation Practice",
+              "slug": "voa/PwDJILthcjU",
+              "youtube_id": "PwDJILthcjU",
+              "youtube_url": "https://www.youtube.com/watch?v=PwDJILthcjU",
+              "duration_sec": 127,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 23: What Do You Want?",
+          "slug": "voa-lle1-lesson-23",
+          "videos": [
+            {
+              "title": "Lesson 23: What Do You Want?",
+              "slug": "voa/DzaLlp_kG6c",
+              "youtube_id": "DzaLlp_kG6c",
+              "youtube_url": "https://www.youtube.com/watch?v=DzaLlp_kG6c",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 24: Yesterday Was Amazing",
+          "slug": "voa-lle1-lesson-24",
+          "videos": [
+            {
+              "title": "Lesson 24: Yesterday Was Amazing",
+              "slug": "voa/7BDjr0Oc6VM",
+              "youtube_id": "7BDjr0Oc6VM",
+              "youtube_url": "https://www.youtube.com/watch?v=7BDjr0Oc6VM",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 25: Watch Out!",
+          "slug": "voa-lle1-lesson-25",
+          "videos": [
+            {
+              "title": "Lesson 25: Watch Out!",
+              "slug": "voa/bfRNAlZRiHg",
+              "youtube_id": "bfRNAlZRiHg",
+              "youtube_url": "https://www.youtube.com/watch?v=bfRNAlZRiHg",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 26: This Game Is Fun!",
+          "slug": "voa-lle1-lesson-26",
+          "videos": [
+            {
+              "title": "Lesson 26: This Game Is Fun!",
+              "slug": "voa/x2SQcTFvVzw",
+              "youtube_id": "x2SQcTFvVzw",
+              "youtube_url": "https://www.youtube.com/watch?v=x2SQcTFvVzw",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lessons 27–39",
+      "slug": "voa-lle1-u3",
+      "lessons": [
+        {
+          "title": "Lesson 27",
+          "slug": "voa-lle1-lesson-27",
+          "videos": [
+            {
+              "title": "Lesson 27",
+              "slug": "voa/d_4TVWhqX4E",
+              "youtube_id": "d_4TVWhqX4E",
+              "youtube_url": "https://www.youtube.com/watch?v=d_4TVWhqX4E",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 28: I Passed It!",
+          "slug": "voa-lle1-lesson-28",
+          "videos": [
+            {
+              "title": "Lesson 28: I Passed It!",
+              "slug": "voa/rn7kmGroxKs",
+              "youtube_id": "rn7kmGroxKs",
+              "youtube_url": "https://www.youtube.com/watch?v=rn7kmGroxKs",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 29: A Long Time Ago",
+          "slug": "voa-lle1-lesson-29",
+          "videos": [
+            {
+              "title": "Lesson 29: A Long Time Ago",
+              "slug": "voa/_demyJmMyCo",
+              "youtube_id": "_demyJmMyCo",
+              "youtube_url": "https://www.youtube.com/watch?v=_demyJmMyCo",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Level 1 - Lesson 30",
+          "slug": "voa-lle1-lesson-30",
+          "videos": [
+            {
+              "title": "Level 1 - Lesson 30",
+              "slug": "voa/h1ZEPZIh4to",
+              "youtube_id": "h1ZEPZIh4to",
+              "youtube_url": "https://www.youtube.com/watch?v=h1ZEPZIh4to",
+              "duration_sec": 604,
+              "relative_url": ""
+            },
+            {
+              "title": "Level 1 - Lesson 30 - Speaking Practice",
+              "slug": "voa/IlBaOlsjyrY",
+              "youtube_id": "IlBaOlsjyrY",
+              "youtube_url": "https://www.youtube.com/watch?v=IlBaOlsjyrY",
+              "duration_sec": 605,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 31 Take Me Out to the Ball Game",
+          "slug": "voa-lle1-lesson-31",
+          "videos": [
+            {
+              "title": "Lesson 31 Take Me Out to the Ball Game",
+              "slug": "voa/xfMnWypEufs",
+              "youtube_id": "xfMnWypEufs",
+              "youtube_url": "https://www.youtube.com/watch?v=xfMnWypEufs",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Level 1 - Lesson 31 Speaking Practice",
+              "slug": "voa/habxA9VA910",
+              "youtube_id": "habxA9VA910",
+              "youtube_url": "https://www.youtube.com/watch?v=habxA9VA910",
+              "duration_sec": 567,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 32: Welcome to the Treehouse!",
+          "slug": "voa-lle1-lesson-32",
+          "videos": [
+            {
+              "title": "Lesson 32: Welcome to the Treehouse!",
+              "slug": "voa/1egFRwUFc48",
+              "youtube_id": "1egFRwUFc48",
+              "youtube_url": "https://www.youtube.com/watch?v=1egFRwUFc48",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 33: Learning America's Sport",
+          "slug": "voa-lle1-lesson-33",
+          "videos": [
+            {
+              "title": "Lesson 33: Learning America's Sport",
+              "slug": "voa/GpiXMzf3FvY",
+              "youtube_id": "GpiXMzf3FvY",
+              "youtube_url": "https://www.youtube.com/watch?v=GpiXMzf3FvY",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 34: What Will I Do?",
+          "slug": "voa-lle1-lesson-34",
+          "videos": [
+            {
+              "title": "Lesson 34: What Will I Do?",
+              "slug": "voa/qIiGG0pwzwk",
+              "youtube_id": "qIiGG0pwzwk",
+              "youtube_url": "https://www.youtube.com/watch?v=qIiGG0pwzwk",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 35: Let's Make Dinner!",
+          "slug": "voa-lle1-lesson-35",
+          "videos": [
+            {
+              "title": "Lesson 35: Let's Make Dinner!",
+              "slug": "voa/6rFolPv2ntQ",
+              "youtube_id": "6rFolPv2ntQ",
+              "youtube_url": "https://www.youtube.com/watch?v=6rFolPv2ntQ",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 36: I Can Fix this!",
+          "slug": "voa-lle1-lesson-36",
+          "videos": [
+            {
+              "title": "Lesson 36: I Can Fix this!",
+              "slug": "voa/NXYXu9Kcb7o",
+              "youtube_id": "NXYXu9Kcb7o",
+              "youtube_url": "https://www.youtube.com/watch?v=NXYXu9Kcb7o",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 37: Let's Agree to Disagree",
+          "slug": "voa-lle1-lesson-37",
+          "videos": [
+            {
+              "title": "Lesson 37: Let's Agree to Disagree",
+              "slug": "voa/AGYPb0eeIs8",
+              "youtube_id": "AGYPb0eeIs8",
+              "youtube_url": "https://www.youtube.com/watch?v=AGYPb0eeIs8",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 37 Speaking Practice",
+              "slug": "voa/jnkVKJrTQhI",
+              "youtube_id": "jnkVKJrTQhI",
+              "youtube_url": "https://www.youtube.com/watch?v=jnkVKJrTQhI",
+              "duration_sec": 203,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 38: She’s my best friend!",
+          "slug": "voa-lle1-lesson-38",
+          "videos": [
+            {
+              "title": "Lesson 38: She’s my best friend!",
+              "slug": "voa/oPEzfd7ZKQs",
+              "youtube_id": "oPEzfd7ZKQs",
+              "youtube_url": "https://www.youtube.com/watch?v=oPEzfd7ZKQs",
+              "duration_sec": 305,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 39: It’s Unbelievable!",
+          "slug": "voa-lle1-lesson-39",
+          "videos": [
+            {
+              "title": "Lesson 39: It’s Unbelievable!",
+              "slug": "voa/FpCQfJLD4K8",
+              "youtube_id": "FpCQfJLD4K8",
+              "youtube_url": "https://www.youtube.com/watch?v=FpCQfJLD4K8",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lessons 40–52",
+      "slug": "voa-lle1-u4",
+      "lessons": [
+        {
+          "title": "Lesson 40: The Woods Are Alive",
+          "slug": "voa-lle1-lesson-40",
+          "videos": [
+            {
+              "title": "Lesson 40: The Woods Are Alive",
+              "slug": "voa/sHVX77yDQbs",
+              "youtube_id": "sHVX77yDQbs",
+              "youtube_url": "https://www.youtube.com/watch?v=sHVX77yDQbs",
+              "duration_sec": 301,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 41: Teamwork Works Best With a Team",
+          "slug": "voa-lle1-lesson-41",
+          "videos": [
+            {
+              "title": "Lesson 41: Teamwork Works Best With a Team",
+              "slug": "voa/jCSHkjcmZvs",
+              "youtube_id": "jCSHkjcmZvs",
+              "youtube_url": "https://www.youtube.com/watch?v=jCSHkjcmZvs",
+              "duration_sec": 300,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 42: I Was Minding My Own Business",
+          "slug": "voa-lle1-lesson-42",
+          "videos": [
+            {
+              "title": "Lesson 42: I Was Minding My Own Business",
+              "slug": "voa/0aa78zW51so",
+              "youtube_id": "0aa78zW51so",
+              "youtube_url": "https://www.youtube.com/watch?v=0aa78zW51so",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 42 Speaking Practice",
+              "slug": "voa/P2ijn92tvn8",
+              "youtube_id": "P2ijn92tvn8",
+              "youtube_url": "https://www.youtube.com/watch?v=P2ijn92tvn8",
+              "duration_sec": 461,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 43: Time for Plan B",
+          "slug": "voa-lle1-lesson-43",
+          "videos": [
+            {
+              "title": "Lesson 43: Time for Plan B",
+              "slug": "voa/4z_TK18v2u8",
+              "youtube_id": "4z_TK18v2u8",
+              "youtube_url": "https://www.youtube.com/watch?v=4z_TK18v2u8",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 43 Speaking Practice",
+              "slug": "voa/xCs62NwZr0k",
+              "youtube_id": "xCs62NwZr0k",
+              "youtube_url": "https://www.youtube.com/watch?v=xCs62NwZr0k",
+              "duration_sec": 317,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 43 Pronunciation Practice",
+              "slug": "voa/dfIPUcwcDP0",
+              "youtube_id": "dfIPUcwcDP0",
+              "youtube_url": "https://www.youtube.com/watch?v=dfIPUcwcDP0",
+              "duration_sec": 102,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 44 Speaking Practice",
+          "slug": "voa-lle1-lesson-44",
+          "videos": [
+            {
+              "title": "Lesson 44 Speaking Practice",
+              "slug": "voa/SosJIruNC9Y",
+              "youtube_id": "SosJIruNC9Y",
+              "youtube_url": "https://www.youtube.com/watch?v=SosJIruNC9Y",
+              "duration_sec": 466,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 44 Pronunciation Practice",
+              "slug": "voa/w-oq4RkEiDI",
+              "youtube_id": "w-oq4RkEiDI",
+              "youtube_url": "https://www.youtube.com/watch?v=w-oq4RkEiDI",
+              "duration_sec": 100,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 45 This Land is Your Land",
+          "slug": "voa-lle1-lesson-45",
+          "videos": [
+            {
+              "title": "Lesson 45 This Land is Your Land",
+              "slug": "voa/R4SVqLFBhVY",
+              "youtube_id": "R4SVqLFBhVY",
+              "youtube_url": "https://www.youtube.com/watch?v=R4SVqLFBhVY",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 45 Speaking Practice",
+              "slug": "voa/qLH-_0ZJluU",
+              "youtube_id": "qLH-_0ZJluU",
+              "youtube_url": "https://www.youtube.com/watch?v=qLH-_0ZJluU",
+              "duration_sec": 351,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 45 Pronunciation Practice",
+              "slug": "voa/5i95QZhOQfo",
+              "youtube_id": "5i95QZhOQfo",
+              "youtube_url": "https://www.youtube.com/watch?v=5i95QZhOQfo",
+              "duration_sec": 76,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 46: May I Borrow That?",
+          "slug": "voa-lle1-lesson-46",
+          "videos": [
+            {
+              "title": "Lesson 46: May I Borrow That?",
+              "slug": "voa/1z7pSR1nW54",
+              "youtube_id": "1z7pSR1nW54",
+              "youtube_url": "https://www.youtube.com/watch?v=1z7pSR1nW54",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 46 Speaking Practice",
+              "slug": "voa/5wR4WPkb440",
+              "youtube_id": "5wR4WPkb440",
+              "youtube_url": "https://www.youtube.com/watch?v=5wR4WPkb440",
+              "duration_sec": 494,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 46 Pronunciation Practice",
+              "slug": "voa/BhG3apP4ZAo",
+              "youtube_id": "BhG3apP4ZAo",
+              "youtube_url": "https://www.youtube.com/watch?v=BhG3apP4ZAo",
+              "duration_sec": 96,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 47: How Can I Help?",
+          "slug": "voa-lle1-lesson-47",
+          "videos": [
+            {
+              "title": "Lesson 47: How Can I Help?",
+              "slug": "voa/vlNqXVmMPNY",
+              "youtube_id": "vlNqXVmMPNY",
+              "youtube_url": "https://www.youtube.com/watch?v=vlNqXVmMPNY",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 47 Speaking Practice",
+              "slug": "voa/rb7Bs70qpJ4",
+              "youtube_id": "rb7Bs70qpJ4",
+              "youtube_url": "https://www.youtube.com/watch?v=rb7Bs70qpJ4",
+              "duration_sec": 454,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 48: Have You Ever...?",
+          "slug": "voa-lle1-lesson-48",
+          "videos": [
+            {
+              "title": "Lesson 48: Have You Ever...?",
+              "slug": "voa/Dngj5yTCQIY",
+              "youtube_id": "Dngj5yTCQIY",
+              "youtube_url": "https://www.youtube.com/watch?v=Dngj5yTCQIY",
+              "duration_sec": 300,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 48 Speaking Practice",
+              "slug": "voa/lHZccocip3w",
+              "youtube_id": "lHZccocip3w",
+              "youtube_url": "https://www.youtube.com/watch?v=lHZccocip3w",
+              "duration_sec": 562,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 48 Pronunciation Practice",
+              "slug": "voa/Hx-Wrjwn8h4",
+              "youtube_id": "Hx-Wrjwn8h4",
+              "youtube_url": "https://www.youtube.com/watch?v=Hx-Wrjwn8h4",
+              "duration_sec": 87,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 49: Operation Spy",
+          "slug": "voa-lle1-lesson-49",
+          "videos": [
+            {
+              "title": "Lesson 49: Operation Spy",
+              "slug": "voa/qDqwN0mXm1o",
+              "youtube_id": "qDqwN0mXm1o",
+              "youtube_url": "https://www.youtube.com/watch?v=qDqwN0mXm1o",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 49 Pronunciation Practice",
+              "slug": "voa/1kZeXhbcdyU",
+              "youtube_id": "1kZeXhbcdyU",
+              "youtube_url": "https://www.youtube.com/watch?v=1kZeXhbcdyU",
+              "duration_sec": 136,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 50: Back to School",
+          "slug": "voa-lle1-lesson-50",
+          "videos": [
+            {
+              "title": "Lesson 50: Back to School",
+              "slug": "voa/DGAUQIcY8FA",
+              "youtube_id": "DGAUQIcY8FA",
+              "youtube_url": "https://www.youtube.com/watch?v=DGAUQIcY8FA",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 50 Speaking Practice",
+              "slug": "voa/Lgu62oh16zw",
+              "youtube_id": "Lgu62oh16zw",
+              "youtube_url": "https://www.youtube.com/watch?v=Lgu62oh16zw",
+              "duration_sec": 541,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 51",
+          "slug": "voa-lle1-lesson-51",
+          "videos": [
+            {
+              "title": "Lesson 51",
+              "slug": "voa/GvjBCQ3KOws",
+              "youtube_id": "GvjBCQ3KOws",
+              "youtube_url": "https://www.youtube.com/watch?v=GvjBCQ3KOws",
+              "duration_sec": 295,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 51 Speaking Practice",
+              "slug": "voa/wf15ej6vRkY",
+              "youtube_id": "wf15ej6vRkY",
+              "youtube_url": "https://www.youtube.com/watch?v=wf15ej6vRkY",
+              "duration_sec": 319,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 51 Pronunciation Practice",
+              "slug": "voa/upickl1_6Ak",
+              "youtube_id": "upickl1_6Ak",
+              "youtube_url": "https://www.youtube.com/watch?v=upickl1_6Ak",
+              "duration_sec": 91,
+              "relative_url": ""
+            }
+          ]
+        },
+        {
+          "title": "Lesson 52: Taking Chances",
+          "slug": "voa-lle1-lesson-52",
+          "videos": [
+            {
+              "title": "Lesson 52: Taking Chances",
+              "slug": "voa/vJPvOYb1K10",
+              "youtube_id": "vJPvOYb1K10",
+              "youtube_url": "https://www.youtube.com/watch?v=vJPvOYb1K10",
+              "duration_sec": 301,
+              "relative_url": ""
+            },
+            {
+              "title": "Lesson 52 Pronunciation Practice",
+              "slug": "voa/m2VnyoZIlM4",
+              "youtube_id": "m2VnyoZIlM4",
+              "youtube_url": "https://www.youtube.com/watch?v=m2VnyoZIlM4",
+              "duration_sec": 56,
+              "relative_url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

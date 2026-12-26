@@ -2,7 +2,7 @@ import { Navigate, useNavigate } from 'react-router-dom'
 import { useAppState } from '../lib/useStore'
 import { store } from '../lib/store'
 import { useT, type Dict } from '../lib/i18n'
-import type { Duration } from '../lib/types'
+import { isFoundation, type Duration } from '../lib/types'
 
 interface Option {
   key: Duration
@@ -26,6 +26,8 @@ export default function Setup() {
   if (!profile) return <Navigate to="/login" replace />
   if (profile.role === 'admin') return <Navigate to="/admin" replace />
   if (!profile.cefrBand) return <Navigate to="/screening" replace />
+  // 기초 과정 학생은 고를 것이 없다 — 기초 과정을 마치고 선별을 다시 통과해야 GED 과정이 열린다
+  if (isFoundation(profile.duration)) return <Navigate to="/today" replace />
   // B1은 하루 4시간짜리 6개월 과정을 감당하기 어렵다 — 1년만 제시한다
   const only1y = profile.cefrBand === 'b1'
 

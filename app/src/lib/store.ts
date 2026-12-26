@@ -4,9 +4,11 @@ import type {
   AttemptRecord, CurriculumStyle, DayState, Duration, Level, Profile, Question,
   SyllabusTemplate, VideoProgress,
 } from './types'
+import { isFoundation } from './types'
 import sampleQuestions from '../data/sample_questions.json'
 import bankMath from '../data/question_bank_math.json'
 import bankRla from '../data/question_bank_rla.json'
+import bankFoundation from '../data/question_bank_foundation.json'
 
 const KEY = 'ged-app-v1'
 
@@ -52,6 +54,25 @@ export const store = {
   },
 
   setProfile(p: Profile) { state = { ...state, profile: p }; save() },
+
+  /**
+   * 다른 과정으로 넘어간다 (기초1 → 기초2 → 기초3 → 재선별 후 GED 과정).
+   * 일차·블록 진행은 과정마다 따로이므로 초기화하고, 시청·풀이 기록은 남긴다.
+   * next가 null이면 영어 선별부터 다시 본다.
+   */
+  startCourse(next: Duration | null) {
+    if (!state.profile) return
+    state = {
+      ...state,
+      dayStates: {}, currentDayIndex: 0,
+      profile: next
+        ? { ...state.profile, duration: next, style: 'parallel', levelMath: 'basic',
+            levelEnglish: 'basic', startedAt: new Date().toISOString().slice(0, 10) }
+        : { ...state.profile, duration: null, cefrBand: null, cefrPct: null,
+            levelMath: null, levelEnglish: null },
+    }
+    save()
+  },
 
   /** 서버 상태로 로컬 전체 교체 (Supabase 로그인 시) */
   hydrate(partial: Partial<AppState>) {
@@ -144,6 +165,7 @@ export function getQuestions(): Question[] {
     ...(sampleQuestions as { questions: Question[] }).questions,
     ...(bankMath as { questions: Question[] }).questions,
     ...(bankRla as { questions: Question[] }).questions,
+    ...(bankFoundation as { questions: Question[] }).questions,
   ]
 }
 
@@ -151,9 +173,18 @@ export function placementQuestions(subject: 'math' | 'rla'): Question[] {
   return getQuestions().filter((q) => q.purpose === 'placement' && q.subject === subject)
 }
 
-export function practiceQuestions(subject: string, n: number): Question[] {
-  const pool = getQuestions().filter((q) => q.purpose === 'practice' && q.subject === subject)
-  const fallback = getQuestions().filter((q) => q.subject === subject)
+export function practiceQuestions(subject: string, n: number, stage?: Duration | null): Question[] {
+  const all = getQuestions()
+  if (stage && isFoundation(stage)) {
+    // 기초 과정 학생에게 GED 수준 문항을 내면 읽지도 못한다. 그 단계 문항만 쓰고,
+    // 없으면 빈 배열을 돌려준다 (호출부가 '준비 중'으로 처리).
+    const own = all.filter((q) => q.stage === stage && q.subject === subject)
+    const src = own.length > 0 ? own : all.filter((q) => q.stage === stage && q.subject === 'rla')
+    return [...src].sort(() => Math.random() - 0.5).slice(0, n)
+  }
+  const ged = all.filter((q) => !q.stage)
+  const pool = ged.filter((q) => q.purpose === 'practice' && q.subject === subject)
+  const fallback = ged.filter((q) => q.subject === subject)
   const src = pool.length > 0 ? pool : fallback
   return [...src].sort(() => Math.random() - 0.5).slice(0, n)
 }

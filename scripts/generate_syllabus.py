@@ -78,11 +78,29 @@ def unit_decision(course_key, unit_title, scope, duration_tier):
 
     for entry in rules.get("exclude", []):
         if re.search(entry["match"], t):
+            if duration_tier in entry.get("except_tiers", []):
+                continue            # 기초 과정에서는 이 유닛이 바로 학습 대상이다
             return "exclude", "normal", entry["reason"]
     for entry in rules.get("optional", []):
         if re.search(entry["match"], t):
             return "include", "low", entry["reason"]
     return "include", "normal", "GED 범위 내"
+
+
+def slice_course(courses_by_key, item):
+    """재생목록 항목 → 코스. "arithmetic#4-12" 처럼 쓰면 4~12번째 유닛만 잘라 쓴다.
+
+    한 코스를 여러 단계에 나눠 배치하기 위함 (기초 과정이 산수·VOA 코스를 단계별로 나눠 듣는다).
+    """
+    key, _, rng = item.partition("#")
+    course = courses_by_key.get(key)
+    if not course or not rng:
+        return course
+    a, _, b = rng.partition("-")
+    lo, hi = int(a), int(b or a)
+    out = dict(course)
+    out["units"] = course["units"][lo - 1:hi]
+    return out
 
 
 def filter_course(course, scope, overrides, duration_tier, level_skips=None):
@@ -104,6 +122,7 @@ def filter_course(course, scope, overrides, duration_tier, level_skips=None):
                 rec = {
                     "course": course["key"], "course_title": course["course_title"],
                     "subject": course["subject"],
+                    "source": course.get("source_org", "khan"),
                     "unit": unit["title"], "lesson": lesson["title"],
                     "title": v["title"], "slug": v.get("slug"),
                     "youtube_id": v.get("youtube_id"), "youtube_url": v.get("youtube_url"),
@@ -180,11 +199,14 @@ def schedule_duration(dur_key, dur, courses_by_key, scope, overrides, session, l
         #  두 코스의 SAT Grammar practice도 동일). 앞선 코스 것을 남긴다.
         seen_ids: set[str] = set()
         for key in playlist:
-            course = courses_by_key.get(key)
+            course = slice_course(courses_by_key, key)
             if not course:
                 continue
             inc, exc, lvl_skip = filter_course(course, scope, overrides, tier, level_skips)
-            selections.setdefault(key, (inc, exc))
+            # 선별표는 코스 단위로 남긴다 (유닛 범위 항목은 같은 코스 표에 합친다)
+            base = key.partition("#")[0]
+            prev = selections.get(base, ([], []))
+            selections[base] = (prev[0] + inc, prev[1] + exc)
             fresh = []
             for v in inc:
                 vid = v.get("youtube_id")
@@ -259,9 +281,17 @@ def schedule_duration(dur_key, dur, courses_by_key, scope, overrides, session, l
             spread.add(name)
             slots_left[name] = n_days
             remain_sec[name] = total_sec
-            debt[name] = 0.0
+            # 첫날에 새 영상이 반드시 나오도록 이월분을 채워서 시작한다
+            # (0에서 시작하면 하루 0.6편 페이스일 때 1일차가 영상 없이 비어버린다)
+            debt[name] = max(0.0, 1.0 - len(q) / n_days)
     int_start, int_end = dur["integration"]["weeks"]
-    mock_cycle = ["math", "rla", "science", "social"]
+    review_only = dur["integration"].get("kind") == "review"
+    if review_only:      # 기초 과정: 이 단계에서 배운 과목만 돌며 복습
+        mock_cycle = list(dict.fromkeys(
+            {"english": "rla"}.get(t["name"], t["name"]) for t in dur["tracks"]))
+    else:
+        mock_cycle = ["math", "rla", "science", "social"]
+    last_vids = {}        # 트랙별 직전 레슨 영상 — 새 영상이 없는 날 복습용
 
     for week in range(1, weeks_total + 1):
         for dow in range(1, days_per_week + 1):
@@ -271,11 +301,12 @@ def schedule_duration(dur_key, dur, courses_by_key, scope, overrides, session, l
             if int_start <= week <= int_end:
                 subj = mock_cycle[(dow - 1) % len(mock_cycle)]
                 total_min = dur["daily_total_min"] - session["warmup_min"] - session["checkin_min"]
-                last_two = week > int_end - 2
+                last_two = week > int_end - 2 and not review_only
                 day["blocks"].append({
                     "type": "mock" if last_two else "integration",
                     "subject": subj, "minutes": total_min,
                     "note": ("풀-모의고사 + 오답 분석" if last_two
+                             else f"{SUBJECT_LABEL[subj]} 단계 복습 — 이 단계에서 배운 내용 다시 풀기" if review_only
                              else f"{SUBJECT_LABEL[subj]} 취약 스킬 복습 + 실전 문항 세트"),
                 })
             else:
@@ -324,7 +355,13 @@ def schedule_duration(dur_key, dur, courses_by_key, scope, overrides, session, l
                     block = {"type": "study", "track": track["name"], "label": track["label"],
                              "minutes": track_min, "videos": vids,
                              "practice_minutes": practice_min}
-                    if not vids:
+                    if vids:
+                        last_vids[name] = [v for v in vids if v["lesson"] == vids[-1]["lesson"]]
+                    elif track.get("review_on_empty") and last_vids.get(name):
+                        block["videos"] = last_vids[name]
+                        block["review"] = True
+                        block["note"] = "복습 — 지난 강의를 다시 보고 따라 말하기"
+                    else:
                         block["note"] = "영상 큐 소진 → 문항 연습·복습으로 대체"
                     day["blocks"].append(block)
             if dow == days_per_week:
@@ -520,16 +557,22 @@ def main():
                 continue
             dur["tracks"] = override["tracks"]
             dur["integration"] = override["integration"]
-            missing = [k for t in dur["tracks"] for k in t["playlist"] if k not in courses_by_key]
+            missing = [k for t in dur["tracks"] for k in t["playlist"]
+                       if k.partition("#")[0] not in courses_by_key]
             if missing:
                 all_warnings.append(
                     f"[{dur['label']}/{style['label']}] 코스 데이터 누락: {sorted(set(missing))} — 해당 코스 없이 생성됨")
+            # 과정별 세션 설정 덮어쓰기 (기초 과정은 워밍업·체크인이 짧고 서술형이 없다)
+            session = {**durations_cfg["session"], **dur.get("session", {})}
+            SESSION = session
             for level_key, level in levels.items():
                 if level_filter and level_key not in level_filter:
                     continue
+                if dur.get("levels") and level_key not in dur["levels"]:
+                    continue            # 기초 과정은 레벨 구분 없이 한 벌만 만든다
                 result = schedule_duration(dur_key, dur, courses_by_key, scope, overrides,
-                                           durations_cfg["session"], level)
-                if level_key == "basic" and style_key == "focus":
+                                           session, level)
+                if level_key == "basic":
                     merged_selections.update(result["selections"])
                 write_syllabus_md(dur_key, dur, result, level, style)
                 write_trim_md(dur, result, level, style)

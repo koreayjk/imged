@@ -41,6 +41,18 @@
             "match": "get ready: information and ideas|get ready: craft and structure",
             "reason": "중급(B2급) 배치: SAT R&W 준비 유닛 진단 통과 가정 — 본 과정으로 바로 진입"
           }
+        ],
+        "reading-7": [
+          {
+            "match": "^.*$",
+            "reason": "중급(B2) 배치: 해당 학년 읽기 전략은 진단 통과 가정"
+          }
+        ],
+        "reading-8": [
+          {
+            "match": "^.*$",
+            "reason": "중급(B2) 배치: 해당 학년 읽기 전략은 진단 통과 가정"
+          }
         ]
       },
       "extra_playlist": {}
@@ -95,6 +107,24 @@
           {
             "match": "^.*$",
             "reason": "상급(C1급) 배치: 준비 과정 전체 생략 — SAT R&W 본 과정부터 시작"
+          }
+        ],
+        "reading-7": [
+          {
+            "match": "^.*$",
+            "reason": "상급(C1) 배치: 해당 학년 읽기 전략은 진단 통과 가정"
+          }
+        ],
+        "reading-8": [
+          {
+            "match": "^.*$",
+            "reason": "상급(C1) 배치: 해당 학년 읽기 전략은 진단 통과 가정"
+          }
+        ],
+        "reading-9": [
+          {
+            "match": "^.*$",
+            "reason": "상급(C1) 배치: 해당 학년 읽기 전략은 진단 통과 가정"
           }
         ]
       },

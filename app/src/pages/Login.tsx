@@ -26,6 +26,9 @@ export default function Login() {
         const { session } = await signUp(email.trim(), password, name.trim(), nativeLang)
         if (!session) { setMsg(t.checkEmail); return }
         await startSync(session.user.id)
+        // 가입 때 고른 모국어를 프로필에 반영 (DB 제약 때문에 가입 메타데이터에는 안전한 값만 넣는다)
+        const mine = store.get().profile
+        if (mine && mine.nativeLang !== nativeLang) store.setProfile({ ...mine, nativeLang })
       } else {
         const { session } = await signIn(email.trim(), password)
         if (session) await startSync(session.user.id)
@@ -58,6 +61,7 @@ export default function Login() {
           if (v === 'ko' || v === 'en') setUiLang(v)
         }}
       >
+        <option value="my">မြန်မာ (Burmese)</option>
         <option value="ko">한국어</option>
         <option value="en">English</option>
         <option value="zh">中文</option>

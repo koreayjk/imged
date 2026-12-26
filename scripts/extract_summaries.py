@@ -54,7 +54,12 @@ def main() -> None:
     need = needed_video_ids()
     print(f"실라버스 사용 영상: {len(need)}편")
 
+    # 칸 export에 없는 출처(VOA 등)의 요약은 그대로 둔다
     out: dict[str, dict[str, str]] = {}
+    if OUT.exists():
+        for k, v in json.loads(OUT.read_text(encoding="utf-8")).items():
+            if v.get("source") and v["source"] != "khan":
+                out[k] = v
     with open(tsv, newline="", encoding="utf-8") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
             if row.get("kind") != "Video":
