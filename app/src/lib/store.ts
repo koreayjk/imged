@@ -221,10 +221,13 @@ export function warmupItems(n: number, stage?: Duration | null): QuizItem[] {
   const byId = new Map(getQuestions().map((q) => [questionId(q), q]))
   const math = practiceQuestions('math', n, stage)
   const rla = practiceQuestions('rla', n, stage)
+  // 기초3은 과학도 배우므로 새 문항에 과학을 섞는다
+  const sci = stage === 'f3' ? practiceQuestions('science', n, stage) : []
   const filler: Question[] = []
   for (let i = 0; i < n; i++) {
     if (math[i]) filler.push(math[i])
     if (rla[i]) filler.push(rla[i])
+    if (sci[i]) filler.push(sci[i])
   }
   return pickWarmup(state.reviewQueue ?? {}, toISO(new Date()), n, byId, filler, questionId)
 }

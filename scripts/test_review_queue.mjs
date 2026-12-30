@@ -91,6 +91,11 @@ const qa = { subject: 'math', skill_tag: 'x', stem_i18n: { en: '3 + 4 = ?', ko: 
 t('같은 문항은 같은 ID', questionId(qa) === questionId({ ...qa, stem_i18n: { en: '3 + 4 = ?' } }))
 t('다른 문항은 다른 ID', questionId(qa) !== questionId({ ...qa, stem_i18n: { en: '3 + 5 = ?' } }))
 t('간격 설정', INTERVALS.join() === '1,3,7,21')
+// 실제 문제은행 전체에서 ID가 겹치지 않아야 한다 (겹치면 서로 다른 문항의 복습 기록이 섞인다)
+const all = ['sample_questions', 'question_bank_math', 'question_bank_rla', 'question_bank_foundation']
+  .flatMap((f) => { const d = JSON.parse(readFileSync(join(root, 'src/data', f + '.json'), 'utf8')); return Array.isArray(d) ? d : d.questions })
+const ids = new Set(all.map(questionId))
+t(`문제은행 ${all.length}문항의 ID가 모두 다르다`, ids.size === all.length, `${ids.size} / ${all.length}`)
 
 console.log(`\n${pass} 통과 / ${fail} 실패`)
 process.exit(fail ? 1 : 0)

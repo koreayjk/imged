@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useAppState } from '../lib/useStore'
+import { isFoundation } from '../lib/types'
 import { store, practiceQuestions, warmupItems, asQuizItems, type QuizItem } from '../lib/store'
 import type { ReviewOutcome } from '../lib/review'
 import { useRoadmap, blockTitle } from '../lib/roadmap'
@@ -29,8 +30,10 @@ export default function Quiz() {
     const subject = block.type === 'study'
       ? (block.track === 'english' ? 'rla' : block.track === 't0' || block.track === 'math' ? 'math' : block.track!)
       : block.subject ?? 'math'
-    return asQuizItems(practiceQuestions(subject === 'science' || subject === 'social' ? 'rla' : subject, n, p.duration))
-    // 데모: 과학·사회 자체 문항이 아직 없어 영어(지문분석) 문항으로 대체. 문제은행 확장 시 제거.
+    // 기초 과정은 과목별 자체 문항을 쓴다 (기초3 과학 포함; 없으면 그 단계 영어 문항으로 대체된다).
+    // GED 과정은 과학·사회 자체 문항이 아직 없어 영어(지문분석) 문항으로 대체한다.
+    const foundation = !!p.duration && isFoundation(p.duration)
+    return asQuizItems(practiceQuestions(!foundation && (subject === 'science' || subject === 'social') ? 'rla' : subject, n, p.duration))
   }, [block, p.duration])
   const questions = items.map((x) => x.q)
 

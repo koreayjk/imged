@@ -62,7 +62,7 @@ python3 scripts/generate_syllabus.py f1 basic # 과정·레벨 키로 부분 생
 | `data/syllabus/<과정>_<레벨>_parallel.json` | 앱이 읽는 원본 |
 | `data/parsed/voa-*.json` | VOA 코스 (칸 코스와 같은 모양) |
 | `config/screening_test.json` | 영어 선별 테스트 (2단계) |
-| `config/question_bank_foundation.json` | 기초 과정 연습 문항 72개 |
+| `config/question_bank_foundation.json` | 기초 과정 연습 문항 304개 (영어 116 · 수학 164 · 기초3 과학 24, 해설 4개 언어) |
 
 ## 숫자 읽는 법
 
@@ -78,7 +78,7 @@ python3 scripts/generate_syllabus.py f1 basic # 과정·레벨 키로 부분 생
 
 ## 아직 부족한 것
 
-- **기초 과정 연습 문항이 적다.** 단계·과목당 12문항(총 72)뿐이라 같은 문항이 자주 반복된다. 늘려야 한다.
+- **기초 과정 연습 문항은 304개다** (단계·과목당 36~58, 기초3 과학 24). 처음 72개에서 늘렸지만 26주 과정에 비하면 여전히 반복이 생긴다. 미얀마어·태국어 해설은 원어민 검수 전이다.
 - **VOA 강의 요약이 없다.** 칸 강의는 공식 설명을 요약으로 쓰지만 VOA 영상 설명은 수집하지 못했다.
 - **미얀마어 화면이 없다.** 화면 언어는 한국어·영어뿐이다. 미얀마어는 강의 요약 번역 대상으로만 추가했다.
   화면 번역은 원어민 검수가 필요하다.
