@@ -4,7 +4,8 @@ import { useAppState } from './lib/useStore'
 import { store } from './lib/store'
 import { supabase, supabaseEnabled } from './lib/supabase'
 import { signOut, startSync, stopSync } from './lib/sync'
-import { useT, setUiLang, durationLabel, levelLabel, styleLabel } from './lib/i18n'
+import { useT, durationLabel, levelLabel, styleLabel } from './lib/i18n'
+import LangSelect from './lib/LangSelect'
 import Landing from './pages/Landing'
 import Login from './pages/Login'
 import Screening from './pages/Screening'
@@ -20,7 +21,7 @@ import ReviewQuestions from './pages/ReviewQuestions'
 
 function Shell({ children }: { children: React.ReactNode }) {
   const { profile } = useAppState()
-  const { t, lang } = useT()
+  const { t } = useT()
   const loc = useLocation()
   if (!profile) return <Navigate to="/login" replace />
   const nav = profile.role === 'admin'
@@ -43,7 +44,7 @@ function Shell({ children }: { children: React.ReactNode }) {
             {profile.levelMath && ` · ${t.math} ${levelLabel(t, profile.levelMath)}`}
             {profile.levelEnglish && ` / ${t.english} ${levelLabel(t, profile.levelEnglish)}`}
           </span>
-          <button className="ghost small" onClick={() => setUiLang(lang === 'ko' ? 'en' : 'ko')}>{t.langToggle}</button>
+          <LangSelect />
           <button className="ghost" onClick={() => (supabaseEnabled ? signOut() : store.logout())}>{t.logout}</button>
         </div>
       </header>

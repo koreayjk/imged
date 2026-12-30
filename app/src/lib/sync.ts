@@ -3,6 +3,7 @@
 // - 이후: 스토어 변경을 디바운스(2초)로 student_state 에 업서트, 프로필 필드는 profiles 에 반영
 import { supabase } from './supabase'
 import { store } from './store'
+import { adoptNativeLang } from './i18n'
 import type { Profile } from './types'
 
 let syncedUserId: string | null = null
@@ -65,6 +66,7 @@ export async function startSync(userId: string) {
     startedAt: saved?.startedAt ?? prof?.enrolled_at ?? null,
   }
 
+  adoptNativeLang(profile.nativeLang)
   applyingRemote = true
   const { profileExtra: _drop, ...remote } = (st?.state ?? {}) as Record<string, unknown>
   void _drop

@@ -95,6 +95,60 @@ MATH = [
  ("f3","fractions","Which fraction is equal to 0.25?","0.25와 같은 분수는?","1/4",["1/2","2/5","1/25"],"None"),
 ]
 
+# 영어 해설(en) → (미얀마어, 태국어). 문항 ID는 영어 문제문으로 만들므로 번역을 고쳐도 복습 기록은 유지된다.
+# 원어민 검수 전 초벌 번역이다. 영어 예시 단어는 번역하지 않고 그대로 둔다.
+EXPLAIN_L10N = {
+ "Use 'is' with 'my name'.": ("'my name' နှင့် is ကို သုံးပါ။", "ใช้ is กับ 'my name'"),
+ "Use 'am' with 'I'.": ("I နှင့် am ကို သုံးပါ။", "ใช้ am กับ I"),
+ "Use 'are' with 'they'.": ("they နှင့် are ကို သုံးပါ။", "ใช้ are กับ they"),
+ "Use 'an' before a vowel sound: an apple.": ("သရသံဖြင့်စသော စကားလုံးရှေ့တွင် an ကို သုံးပါ — an apple။", "ใช้ an หน้าคำที่ขึ้นต้นด้วยเสียงสระ: an apple"),
+ "Add -s for more than one: books.": ("တစ်ခုထက်ပိုလျှင် -s ထည့်ပါ — books။", "ถ้ามีมากกว่าหนึ่งให้เติม -s: books"),
+ "'How are you?' asks how you feel.": ("'How are you?' သည် နေကောင်းလားဟု မေးခြင်း ဖြစ်ပါသည်။", "'How are you?' เป็นการถามว่าคุณสบายดีไหม"),
+ "Answer with your name.": ("သင့်အမည်ဖြင့် ဖြေပါ။", "ตอบด้วยชื่อของคุณ"),
+ "12 is 'twelve'.": ("12 သည် twelve ဖြစ်ပါသည်။", "12 คือ twelve"),
+ "Use 'she' for a woman.": ("အမျိုးသမီးအတွက် she ကို သုံးပါ။", "ใช้ she แทนผู้หญิง"),
+ "With 'I', use the base verb: eat.": ("I နှင့်ဆိုလျှင် ကြိယာမူရင်းပုံစံကို သုံးပါ — eat။", "กับ I ใช้กริยารูปเดิม: eat"),
+ "Use 'these' for more than one thing near you.": ("အနီးရှိ ပစ္စည်းတစ်ခုထက်ပိုလျှင် these ကို သုံးပါ။", "ใช้ these กับของหลายชิ้นที่อยู่ใกล้ตัว"),
+ "A dog is an animal.": ("dog (ခွေး) သည် တိရစ္ဆာန် ဖြစ်ပါသည်။", "dog (สุนัข) เป็นสัตว์"),
+ "Something happening now: are playing.": ("ယခုဖြစ်နေသောအရာအတွက် are + -ing ကို သုံးပါ — are playing။", "สิ่งที่กำลังเกิดขึ้นตอนนี้ใช้ are + -ing: are playing"),
+ "The past of 'go' is 'went'.": ("go ၏ အတိတ်ပုံစံမှာ went ဖြစ်ပါသည်။", "รูปอดีตของ go คือ went"),
+ "'Last night' is the past: finished.": ("'last night' သည် အတိတ်ဖြစ်သောကြောင့် finished ကို သုံးပါ။", "'last night' เป็นอดีต จึงใช้ finished"),
+ "Things lie 'on' a table.": ("စားပွဲပေါ်တွင် ရှိလျှင် on ကို သုံးပါ။", "ของที่อยู่บนโต๊ะใช้ on"),
+ "Compare two things with -er: bigger.": ("နှစ်ခုကို နှိုင်းယှဉ်လျှင် -er ထည့်ပါ — bigger။", "เปรียบเทียบสองสิ่งให้เติม -er: bigger"),
+ "'Where' asks about a place.": ("နေရာကို မေးလျှင် where ကို သုံးပါ။", "where ใช้ถามถึงสถานที่"),
+ "'Can' shows ability.": ("can သည် လုပ်နိုင်စွမ်းကို ပြပါသည်။", "can แสดงความสามารถ"),
+ "A verb is an action word: runs.": ("ကြိယာသည် လုပ်ဆောင်ချက်ကို ပြသော စကားလုံး ဖြစ်ပါသည် — runs။", "คำกริยาคือคำที่แสดงการกระทำ: runs"),
+ "An adjective describes a noun: red.": ("နာမဝိသေသနသည် နာမ်ကို ဖော်ပြပါသည် — red။", "คำคุณศัพท์ใช้ขยายคำนาม: red"),
+ "With he/she/it, add -s: plays.": ("he/she/it နှင့်ဆိုလျှင် -s ထည့်ပါ — plays။", "กับ he/she/it ให้เติม -s: plays"),
+ "With 'I', use 'don't' to say no.": ("I နှင့် အငြင်းဝါကျတွင် don't ကို သုံးပါ။", "กับ I ใช้ don't ในประโยคปฏิเสธ"),
+ "Hot and cold are opposites.": ("hot (ပူ) နှင့် cold (အေး) သည် ဆန့်ကျင်ဘက် ဖြစ်ပါသည်။", "hot (ร้อน) กับ cold (เย็น) เป็นคำตรงข้ามกัน"),
+ "Life experience: have + past participle.": ("အတွေ့အကြုံကို ပြောလျှင် have + past participle ကို သုံးပါ။", "พูดถึงประสบการณ์ใช้ have + past participle"),
+ "If + present, will + verb.": ("if ဝါကျတွင် ပစ္စုပ္ပန်ကာလ၊ ပင်မဝါကျတွင် will + ကြိယာ ကို သုံးပါ။", "ประโยค if ใช้ปัจจุบันกาล ประโยคหลักใช้ will + กริยา"),
+ "'So' shows a result.": ("so သည် ရလဒ်ကို ပြပါသည်။", "so แสดงผลลัพธ์"),
+ "'Because' gives the reason.": ("because သည် အကြောင်းရင်းကို ပြပါသည်။", "because บอกเหตุผล"),
+ "The text explains how bees help plants.": ("ဤစာသည် ပျားများက အပင်များကို မည်သို့ကူညီသည်ကို ရှင်းပြထားပါသည်။", "บทอ่านอธิบายว่าผึ้งช่วยพืชอย่างไร"),
+ "Umbrella and raincoat suggest rain.": ("ထီးနှင့် မိုးကာအင်္ကျီကြောင့် မိုးရွာနေသည်ဟု ကောက်ချက်ဆွဲနိုင်ပါသည်။", "ร่มและเสื้อกันฝนบอกเป็นนัยว่าฝนตก"),
+ "If you cannot see the other side, it is far across.": ("တစ်ဖက်ကမ်းကို မမြင်ရလျှင် တစ်ဖက်မှတစ်ဖက်သို့ ဝေးသည်ဟု ဆိုလိုပါသည်။", "ถ้ามองไม่เห็นอีกฝั่ง แสดงว่าจากฝั่งหนึ่งไปอีกฝั่งหนึ่งไกลมาก"),
+ "It gives a fact that links exercise to better sleep.": ("လေ့ကျင့်ခန်းနှင့် အိပ်စက်ခြင်း ဆက်စပ်ပုံကို ပြသော အချက်အလက် ဖြစ်ပါသည်။", "ประโยคนี้ให้ข้อเท็จจริงที่เชื่อมโยงการออกกำลังกายกับการนอนหลับที่ดีขึ้น"),
+ "Passive: is + past participle.": ("ကံပြုဝါကျ (passive) သည် is + past participle ဖြစ်ပါသည်။", "ประโยคกรรมวาจก (passive) ใช้ is + past participle"),
+ "Use 'who' for people.": ("လူအတွက် who ကို သုံးပါ။", "ใช้ who กับคน"),
+ "'Then' shows the next step.": ("then သည် နောက်အဆင့်ကို ပြပါသည်။", "then แสดงขั้นตอนถัดไป"),
+ "It shows how two things differ.": ("အရာနှစ်ခု မည်သို့ကွာခြားသည်ကို ပြထားပါသည်။", "ข้อความนี้แสดงว่าสองสิ่งต่างกันอย่างไร"),
+}
+
+# 수학 문장제(en) → (미얀마어, 태국어). 식만 있는 문제는 번역이 필요 없다.
+STEM_L10N = {
+ "What number comes after 9?": ("9 ပြီးလျှင် မည်သည့်ဂဏန်း လာသနည်း?", "ตัวเลขใดอยู่ถัดจาก 9?"),
+ "In the number 47, how many tens are there?": ("47 တွင် ဆယ်စု ဘယ်နှစ်ခု ရှိသနည်း?", "ในจำนวน 47 เลขหลักสิบคือเลขอะไร?"),
+ "Which number is the biggest?": ("မည်သည့်ဂဏန်းက အကြီးဆုံးလဲ?", "จำนวนใดมากที่สุด?"),
+ "17 ÷ 5 leaves what remainder?": ("17 ÷ 5 ၏ အကြွင်းသည် မည်မျှနည်း?", "17 ÷ 5 เหลือเศษเท่าไร?"),
+ "What is the value of the 6 in 3,642?": ("3,642 တွင် 6 ၏ တန်ဖိုးသည် မည်မျှနည်း?", "ใน 3,642 เลข 6 มีค่าเท่าไร?"),
+ "A box holds 6 eggs. How many eggs are in 9 boxes?": ("သေတ္တာတစ်လုံးတွင် ကြက်ဥ 6 လုံး ပါသည်။ သေတ္တာ 9 လုံးတွင် ကြက်ဥ မည်မျှ ရှိသနည်း?", "กล่องหนึ่งมีไข่ 6 ฟอง 9 กล่องมีไข่กี่ฟอง?"),
+ "40 pencils are shared equally by 8 students. How many does each get?": ("ခဲတံ 40 ကို ကျောင်းသား 8 ယောက် အညီအမျှ ခွဲဝေလျှင် တစ်ယောက်လျှင် မည်မျှ ရသနည်း?", "ดินสอ 40 แท่ง แบ่งให้นักเรียน 8 คนเท่า ๆ กัน แต่ละคนได้กี่แท่ง?"),
+ "Which number is the same as 5 tenths?": ("5/10 နှင့် တူညီသော ဒသမကိန်းသည် မည်သည်နည်း?", "ทศนิยมใดเท่ากับ 5/10?"),
+ "Which fraction is equal to 0.25?": ("0.25 နှင့် တူညီသော အပိုင်းဂဏန်းသည် မည်သည်နည်း?", "เศษส่วนใดเท่ากับ 0.25?"),
+}
+
 
 def main():
     qs = []
@@ -106,9 +160,11 @@ def main():
             "stem_i18n": {"en": stem},
             "choices": [{"id": "abcd"[i], "text_i18n": {"en": c}} for i, c in enumerate(choices)],
             "answer": {"choice": "abcd"[ans]},
-            "explanation_i18n": {"en": ex_en, "ko": ex_ko},
+            "explanation_i18n": {"en": ex_en, "ko": ex_ko,
+                                 "my": EXPLAIN_L10N[ex_en][0], "th": EXPLAIN_L10N[ex_en][1]},
         })
     for n, (stage, skill, en, ko, right, wrong, check) in enumerate(MATH):
+        assert en in STEM_L10N or not any(c.isalpha() for c in en.replace("×", "")), f"문장제 번역 누락: {en}"
         if check != "None":
             assert eval(check) == right, (en, eval(check), right)   # 정답 기계 검증
         opts = [right] + list(wrong)
@@ -119,10 +175,13 @@ def main():
         qs.append({
             "subject": "math", "stage": stage, "skill_tag": f"foundation-{skill}",
             "difficulty": 1, "format": "mc", "purpose": "practice",
-            "stem_i18n": {"en": en, "ko": ko},
+            # 문장제는 모국어로도 보여 준다. 식만 있는 문제(3 + 4 = ?)는 영어와 같다
+            "stem_i18n": {"en": en, "ko": ko,
+                          "my": STEM_L10N.get(en, (en, en))[0], "th": STEM_L10N.get(en, (en, en))[1]},
             "choices": [{"id": "abcd"[i], "text_i18n": {"en": c}} for i, c in enumerate(text)],
             "answer": {"choice": "abcd"[k]},
-            "explanation_i18n": {"en": f"The answer is {text[k]}.", "ko": f"정답은 {text[k]}입니다."},
+            "explanation_i18n": {"en": f"The answer is {text[k]}.", "ko": f"정답은 {text[k]}입니다.",
+                                 "my": f"အဖြေမှာ {text[k]} ဖြစ်ပါသည်။", "th": f"คำตอบคือ {text[k]}"},
         })
     OUT.write_text(json.dumps({"_comment": "기초 과정(f1~f3) 연습 문항. scripts/build_foundation_bank.py 로 생성.",
                                "questions": qs}, ensure_ascii=False, indent=1), encoding="utf-8")

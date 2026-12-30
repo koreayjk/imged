@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useAppState } from '../lib/useStore'
-import { useT, type Dict } from '../lib/i18n'
+import { useT, trackLabel, type Dict } from '../lib/i18n'
 import {
   daysPerWeek, dateForDayIndex, weekCells, previewRange, toISO,
 } from '../lib/schedule'
@@ -90,7 +90,7 @@ function PreviewCard({ t, days, week, totalWeeks }: {
             {tracks.map((tr) => (
               <section key={tr.track} className="plan-track">
                 <header className="plan-track-head">
-                  <span className="plan-track-name">{tr.label}</span>
+                  <span className="plan-track-name">{trackLabel(t, tr.track) || tr.label}</span>
                   <span className="muted small">{t.planVideos(tr.videoCount)}</span>
                 </header>
                 <ul className="plan-units">

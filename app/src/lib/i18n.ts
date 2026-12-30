@@ -1,22 +1,62 @@
-// UI 다국어 (한국어/영어 완전 지원). 콘텐츠 다국어(zh/th 해설)는 별도 파이프라인.
+// UI 다국어 — 한국어·영어(기준) + 미얀마어·태국어.
+// 미얀마어·태국어 사전(i18n.my.ts, i18n.th.ts)은 학생 화면 문구만 담고, 없는 키는 영어로 대체된다.
+// 관리자 화면은 한국어·영어만 지원한다.
 import { useSyncExternalStore } from 'react'
+import { my } from './i18n.my'
+import { th } from './i18n.th'
 
-export type UiLang = 'ko' | 'en'
+export type UiLang = 'ko' | 'en' | 'my' | 'th'
+/** 언어 선택 메뉴에 보이는 순서와 이름 (각 언어 자기 표기) */
+export const UI_LANGS: { code: UiLang; name: string }[] = [
+  { code: 'my', name: 'မြန်မာ' },
+  { code: 'th', name: 'ไทย' },
+  { code: 'en', name: 'English' },
+  { code: 'ko', name: '한국어' },
+]
+export const isUiLang = (v: unknown): v is UiLang => UI_LANGS.some((l) => l.code === v)
+
 const UI_LANG_KEY = 'ged-ui-lang'
 
+function applyDocLang(lang: UiLang) {
+  // 글꼴·줄간격을 언어별로 조정하려면 <html lang>이 맞아야 한다 (미얀마 문자는 줄간격이 더 필요하다)
+  try { document.documentElement.lang = lang } catch { /* 브라우저 밖 */ }
+}
+
+let chosen = false          // 사용자가 직접 고른 적이 있는가
 let uiLang: UiLang = (() => {
   try {
     const saved = localStorage.getItem(UI_LANG_KEY)
-    if (saved === 'ko' || saved === 'en') return saved
+    if (isUiLang(saved)) { chosen = true; return saved }
   } catch { /* 무시 */ }
+  // 고른 적이 없으면 기기 언어가 미얀마어·태국어일 때만 그 언어로 시작한다 (그 밖에는 기존처럼 한국어)
+  try {
+    for (const l of navigator.languages ?? [navigator.language]) {
+      const code = l.toLowerCase().split('-')[0]
+      if (code === 'my' || code === 'th') return code
+    }
+  } catch { /* 브라우저 밖 */ }
   return 'ko'
 })()
+applyDocLang(uiLang)
 
 const listeners = new Set<() => void>()
 
 export function setUiLang(lang: UiLang) {
   uiLang = lang
+  chosen = true
   try { localStorage.setItem(UI_LANG_KEY, lang) } catch { /* 무시 */ }
+  applyDocLang(lang)
+  listeners.forEach((fn) => fn())
+}
+
+/**
+ * 화면 언어를 고른 적이 없는 기기에서, 프로필의 모국어로 화면 언어를 맞춘다.
+ * (다른 기기에서 로그인했을 때 미얀마어 학생에게 한국어 화면이 뜨지 않게)
+ */
+export function adoptNativeLang(nativeLang: string | null | undefined) {
+  if (chosen || !isUiLang(nativeLang) || nativeLang === uiLang) return
+  uiLang = nativeLang
+  applyDocLang(nativeLang)
   listeners.forEach((fn) => fn())
 }
 
@@ -190,7 +230,7 @@ const dict = {
     planLockNote: '미리보기입니다. 해당 날짜가 되면 열립니다.',
     planMore: (n: number) => `외 ${n}편`,
     trTitle: '강의 요약 번역',
-    trNote: '칸 아카데미 공식 강의 설명(영어)을 한국어·중국어·태국어로 번역해 저장합니다. 번역 전에는 학생에게 영어 원문이 보입니다.',
+    trNote: '칸 아카데미 공식 강의 설명(영어)을 한국어·중국어·태국어·미얀마어로 번역해 저장합니다. 번역 전에는 학생에게 영어 원문이 보입니다.',
     trRun: (n: number) => `${n}편 번역`,
     trRunning: '번역 중…',
     trProgress: (a: number, b: number, p: number) => `${a} / ${b}편 완료 (${p}%)`,
@@ -275,7 +315,7 @@ const dict = {
     lpF2t: '두 번의 테스트', lpF2d: '영어 선별 테스트로 어느 과정에서 시작할지 정합니다. GED 과정에 들어갈 때는 수학·영어 배치 테스트로 기초/중급/상급을 나누고, 이미 아는 단원은 건너뜁니다.',
     lpF3t: '검증된 무료 강의', lpF3d: '영어 기초는 VOA Learning English, 교과는 칸 아카데미. 필요한 범위만 골라 순서대로 배치했습니다. 90% 이상 시청해야 완료됩니다.',
     lpF4t: '문제 중심 학습', lpF4d: '영상만 보고 넘어가지 않습니다. 강의 뒤에 문항이 열리고 즉시 채점과 해설이 나옵니다. 틀린 문제는 1·3·7·21일 간격으로 워밍업에 다시 나옵니다.',
-    lpF5t: '모국어 지원', lpF5d: '가입할 때 모국어를 고릅니다(미얀마어·한국어·영어·중국어·태국어). 강의 요약은 모국어 번역을 지원하고, 문제 해설은 한국어와 영어로 제공합니다. 화면 언어는 한국어·영어입니다.',
+    lpF5t: '모국어 지원', lpF5d: '화면을 미얀마어·태국어·영어·한국어 네 가지로 볼 수 있습니다. 기초 과정 문제 해설은 미얀마어와 태국어로도 나오고, 강의 요약은 모국어 번역을 지원합니다.',
     lpF6t: '진도 관리', lpF6d: '연속 학습일, 취약 스킬, 시청 시간이 자동 기록됩니다. 관리자가 이탈 위험을 조기에 발견합니다.',
     lpF7t: 'AI 에세이 채점', lpF7d: 'GED 과정에서는 금요일마다 서술형(Extended Response)을 쓰고 실제 3항목 루브릭으로 채점받습니다. 점수만이 아니라 강점·보완점·문법 교정·다음 단계까지 설명합니다.',
     lpF8t: '영어 수준별 시작점', lpF8d: '강의가 모두 영어라, 시작 전 선별 테스트로 출발점을 정합니다. 영어가 처음인 학생은 VOA 초급 코스로 듣고 따라 말하기부터 시작해 단계별로 올라갑니다.',
@@ -481,7 +521,7 @@ const dict = {
     planLockNote: 'Preview only — unlocks when you reach these days.',
     planMore: (n: number) => `+${n} more`,
     trTitle: 'Translate lesson summaries',
-    trNote: 'Translates Khan Academy’s official English lesson descriptions into Korean, Chinese, and Thai. Until translated, students see the English original.',
+    trNote: 'Translates Khan Academy’s official English lesson descriptions into Korean, Chinese, Thai, and Burmese. Until translated, students see the English original.',
     trRun: (n: number) => `Translate ${n}`,
     trRunning: 'Translating…',
     trProgress: (a: number, b: number, p: number) => `${a} / ${b} done (${p}%)`,
@@ -565,7 +605,7 @@ const dict = {
     lpF2t: 'Two tests, two decisions', lpF2d: 'The English screening decides which course you start in. On entering the GED course, a math and English placement test sets Basic, Intermediate, or Advanced, and units you already know drop out.',
     lpF3t: 'Proven free lessons', lpF3d: 'Beginner English comes from VOA Learning English; school subjects come from Khan Academy. We kept only what is needed and put it in order. Watch 90% or more to complete a lesson.',
     lpF4t: 'Practice-first learning', lpF4d: 'Watching is not enough. Questions open after each lesson, with instant grading and an explanation. Anything you miss returns in your warm-up at 1·3·7·21-day intervals.',
-    lpF5t: 'Native-language support', lpF5d: 'Choose your native language at sign-up (Burmese, Korean, English, Chinese, Thai). Lesson summaries can be translated into it; question explanations come in Korean and English. The interface is in Korean and English.',
+    lpF5t: 'Native-language support', lpF5d: 'The interface comes in four languages: Burmese, Thai, English, and Korean. Foundation-course question explanations are also in Burmese and Thai, and lesson summaries can be translated into your native language.',
     lpF6t: 'Progress tracking', lpF6d: 'Streaks, weak skills, and watch time are recorded automatically. Admins spot at-risk students early.',
     lpF7t: 'AI essay scoring', lpF7d: 'In the GED course you write an Extended Response every Friday, graded on the real three-trait rubric. You get strengths, fixes, grammar corrections, and a next step — not only a score.',
     lpF8t: 'A starting point for every level', lpF8d: 'Every lesson is in English, so a screening test sets where you begin. Students new to English start by listening and repeating with VOA’s beginner course, then move up stage by stage.',
@@ -619,11 +659,24 @@ const dict = {
   },
 } as const
 
-export type Dict = typeof dict.ko
+/** 사전의 모양 — 문자열은 string으로, 함수는 같은 인자의 문자열 함수로 넓힌다 */
+type Widen<T> = {
+  [K in keyof T]: T[K] extends (...a: infer A) => unknown ? (...a: A) => string
+    : T[K] extends readonly unknown[] ? readonly string[] : string
+}
+export type Dict = Widen<typeof dict.ko>
+
+// 번역이 없는 키는 영어로 대체
+const tables: Record<UiLang, Dict> = {
+  ko: dict.ko as Dict,
+  en: dict.en as unknown as Dict,
+  my: { ...(dict.en as unknown as Dict), ...my },
+  th: { ...(dict.en as unknown as Dict), ...th },
+}
 
 export function useT(): { t: Dict; lang: UiLang } {
   const lang = useUiLang()
-  return { t: dict[lang] as Dict, lang }
+  return { t: tables[lang], lang }
 }
 
 /** 트랙 이름(name) → 표시 라벨. 실라버스 JSON의 한국어 label 대신 UI 언어를 따른다. */

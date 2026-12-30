@@ -9,7 +9,7 @@
   --ok: #14a44d;
   --no: #dc4c64;
   --radius: 12px;
-  font-family: 'Pretendard', 'Noto Sans KR', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'Pretendard', 'Noto Sans KR', 'Noto Sans Myanmar', 'Noto Sans Thai', -apple-system, 'Segoe UI', Roboto, sans-serif;
   color: var(--ink);
 }
 
@@ -376,9 +376,9 @@ input, select {
   --mute: #6C7873;
   --mute-ink: #A3B4AE;
 
-  --display: 'Gowun Batang', 'Nanum Myeongjo', Georgia, serif;
-  --body: 'Noto Sans KR', 'Inter', -apple-system, sans-serif;
-  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  --display: 'Gowun Batang', 'Nanum Myeongjo', 'Noto Sans Myanmar', 'Noto Sans Thai', Georgia, serif;
+  --body: 'Noto Sans KR', 'Inter', 'Noto Sans Myanmar', 'Noto Sans Thai', -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', 'Noto Sans Myanmar', 'Noto Sans Thai', ui-monospace, SFMono-Regular, monospace;
 
   position: relative;
   background: var(--paper);
@@ -879,6 +879,8 @@ input, select {
   /* 앱 화면 반응형 */
   .option-grid, .result-grid { grid-template-columns: 1fr; }
   .topbar { flex-wrap: wrap; }
+  /* 메뉴 이름이 긴 언어(미얀마어 등)에서 화면 밖으로 밀리지 않게 줄바꿈 */
+  .topbar nav { flex-wrap: wrap; gap: 0.2rem 0.4rem; }
   .userbox { width: 100%; justify-content: flex-end; }
 }
 
@@ -888,3 +890,26 @@ input, select {
 .choices .choice { cursor: default; }
 .gen-panel { background: #f6f9ff; border-color: #d7e4ff; }
 .gen-row { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; margin-top: 0.5rem; }
+
+/* ───────── 화면 언어 선택 + 미얀마어·태국어 조판 ───────── */
+.lang-select {
+  width: auto; font: inherit; font-size: 0.85rem; line-height: 1.6;
+  padding: 0.3rem 0.5rem; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--line); background: #fff; color: inherit;
+}
+.lang-select.lp-navbtn {
+  font: 600 0.84rem/1.6 var(--body); padding: 0.42rem 0.6rem;
+  color: #E7EEEB; background: rgba(255, 255, 255, 0.08); border: 1px solid var(--line-ink); border-radius: 4px;
+}
+.lang-select.lp-navbtn option { color: #14211d; background: #fff; }
+
+/* 미얀마 문자는 위아래로 붙는 기호가 많아 줄간격이 좁으면 겹친다. 자간을 벌리면 글자 조합이 깨져 보인다. */
+:lang(my) body, :lang(th) body { letter-spacing: 0; }
+:lang(my) *, :lang(th) * { letter-spacing: 0 !important; }
+:lang(my) body { line-height: 1.85; }
+:lang(my) h1, :lang(my) h2, :lang(my) h3, :lang(my) button, :lang(my) .badge, :lang(my) select { line-height: 1.7; }
+:lang(my) .lp h1, :lang(my) .lp h2 { line-height: 1.55; }
+:lang(th) body { line-height: 1.7; }
+:lang(th) h1, :lang(th) h2, :lang(th) h3 { line-height: 1.45; }
+/* 두 언어 모두 띄어쓰기가 드물어 긴 문장이 칸을 넘지 않게 한다 */
+:lang(my) body, :lang(th) body { overflow-wrap: anywhere; }

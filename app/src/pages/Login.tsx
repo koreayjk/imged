@@ -1,12 +1,13 @@
 import { useState } from 'react'
 import { store } from '../lib/store'
-import { useT, setUiLang } from '../lib/i18n'
+import { useT, setUiLang, isUiLang } from '../lib/i18n'
+import LangSelect from '../lib/LangSelect'
 import { supabaseEnabled } from '../lib/supabase'
 import { signIn, signUp, startSync } from '../lib/sync'
 import type { Lang } from '../lib/types'
 
 export default function Login() {
-  const { t, lang } = useT()
+  const { t } = useT()
   const [mode, setMode] = useState<'signin' | 'signup'>('signin')
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
@@ -58,7 +59,7 @@ export default function Login() {
         onChange={(e) => {
           const v = e.target.value as Lang
           setNativeLang(v)
-          if (v === 'ko' || v === 'en') setUiLang(v)
+          if (isUiLang(v)) setUiLang(v)     // 모국어가 화면 언어로 지원되면 화면도 바꾼다
         }}
       >
         <option value="my">မြန်မာ (Burmese)</option>
@@ -74,9 +75,7 @@ export default function Login() {
     <div className="center-page">
       <form className="card login-card" onSubmit={supabaseEnabled ? submitSupabase : submitDemo}>
         <div className="login-lang">
-          <button type="button" className="ghost small" onClick={() => setUiLang(lang === 'ko' ? 'en' : 'ko')}>
-            {t.langToggle}
-          </button>
+          <LangSelect />
         </div>
         <h1>{t.appName}</h1>
 

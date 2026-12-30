@@ -111,7 +111,7 @@ export default function Placement() {
       <div className="progressbar"><div style={{ width: `${(idx / qs.length) * 100}%` }} /></div>
       <div className="card">
         <p className="stem">{txt(q.stem_i18n, 'en')}</p>
-        {lang !== 'en' && q.stem_i18n[lang] && <p className="muted small">{q.stem_i18n[lang]}</p>}
+        {lang !== 'en' && q.stem_i18n[lang] && q.stem_i18n[lang] !== q.stem_i18n.en && <p className="muted small">{q.stem_i18n[lang]}</p>}
         <div className="choices">
           {q.choices.map((c) => (
             <button key={c.id} className="choice" onClick={() => answer(c.id)}>

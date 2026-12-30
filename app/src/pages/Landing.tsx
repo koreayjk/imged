@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useAppState } from '../lib/useStore'
-import { useT, setUiLang } from '../lib/i18n'
+import { useT } from '../lib/i18n'
+import LangSelect from '../lib/LangSelect'
 import imgHero from '../assets/lp/hero-bg.jpg'
 import imgBooks from '../assets/lp/books-bg.jpg'
 import imgLibertyBg from '../assets/lp/liberty-bg.jpg'
@@ -32,8 +33,8 @@ export default function Landing() {
   ]
   const durLabel: Record<string, string> = {
     f1: t.df1, f2: t.df2, f3: t.df3,
-    '6m': lang === 'ko' ? 'GED 6개월' : 'GED · 6 months',
-    '1y': lang === 'ko' ? 'GED 1년' : 'GED · 1 year',
+    '6m': { ko: 'GED 6개월', en: 'GED · 6 months', my: 'GED · 6 လ', th: 'GED · 6 เดือน' }[lang],
+    '1y': { ko: 'GED 1년', en: 'GED · 1 year', my: 'GED · 1 နှစ်', th: 'GED · 1 ปี' }[lang],
   }
 
   return (
@@ -49,9 +50,7 @@ export default function Landing() {
             {t.appName}
           </div>
           <div className="lp-nav-right">
-            <button className="lp-navbtn" onClick={() => setUiLang(lang === 'ko' ? 'en' : 'ko')}>
-              {t.langToggle}
-            </button>
+            <LangSelect className="lp-navbtn" />
             <Link className="lp-navbtn solid" to="/login">{t.lpCtaLogin}</Link>
           </div>
         </header>
