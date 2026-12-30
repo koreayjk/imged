@@ -228,4 +228,11 @@ export const th: Partial<Dict> = {
   lpBandTitle: 'เริ่มวันนี้ วันที่ 1 ก็จบวันนี้',
   lpBandSub: 'สมัคร ทำแบบคัดกรองภาษาอังกฤษ แล้ววันที่ 1 จะเปิดทันที',
   lpFootNote: 'GED® is a registered trademark of the American Council on Education. โปรแกรมเรียนด้วยตนเองนี้เป็นอิสระ ไม่เกี่ยวข้องกับ ACE หรือ GED Testing Service วิดีโอบทเรียน: Khan Academy (CC BY-NC-SA), VOA Learning English — ฝังจาก YouTube',
+
+  // เข้าสู่ระบบด้วยไอดี
+  loginIdOrEmail: 'ไอดีหรืออีเมล',
+  loginIdHint: 'ถ้าครูให้ไอดีมา ให้พิมพ์ไอดีนั้นที่นี่',
+  loginFailed: 'ไอดีหรือรหัสผ่านไม่ถูกต้อง',
+  classCodeOptional: 'รหัสห้องเรียน (ถ้าครูให้มา)',
+  classCodeBad: 'รหัสห้องเรียนไม่ถูกต้อง จึงยังไม่ได้เข้าห้องเรียน บัญชีสร้างเรียบร้อยแล้ว กรุณาถามรหัสจากครูอีกครั้ง',
 }

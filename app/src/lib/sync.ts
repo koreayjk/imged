@@ -4,12 +4,26 @@
 import { supabase } from './supabase'
 import { store } from './store'
 import { adoptNativeLang } from './i18n'
+import type { TeacherSet } from './directives'
 import type { Profile } from './types'
+
+/**
+ * 이메일이 없는 학생은 선생님이 만들어 준 아이디로 로그인한다. 인증 서버는 이메일만 받으므로
+ * 아이디 뒤에 이 도메인을 붙여 보낸다 (.invalid는 메일이 절대 가지 않는 예약 도메인).
+ * DB의 create_students()와 같은 값이어야 한다.
+ */
+export const LOGIN_DOMAIN = '@students.imged.invalid'
+export function toAuthEmail(idOrEmail: string): string {
+  const v = idOrEmail.trim()
+  return v.includes('@') ? v : v.toLowerCase().replace(/\s+/g, '') + LOGIN_DOMAIN
+}
 
 let syncedUserId: string | null = null
 let pushTimer: ReturnType<typeof setTimeout> | null = null
 let unsubscribe: (() => void) | null = null
 let applyingRemote = false
+let lastDirectiveCheck = 0
+let freshLogin = false          // 방금 로그인 화면에서 들어왔는가 (저장된 세션 복원과 구분)
 
 export function currentUserId() {
   return syncedUserId
@@ -26,9 +40,11 @@ export async function signUp(email: string, password: string, name: string, nati
   return data
 }
 
-export async function signIn(email: string, password: string) {
-  const { data, error } = await supabase!.auth.signInWithPassword({ email, password })
-  if (error) throw error
+/** 이메일 또는 선생님이 만들어 준 아이디로 로그인 */
+export async function signIn(idOrEmail: string, password: string) {
+  freshLogin = true
+  const { data, error } = await supabase!.auth.signInWithPassword({ email: toAuthEmail(idOrEmail), password })
+  if (error) { freshLogin = false; throw error }
   return data
 }
 
@@ -64,9 +80,12 @@ export async function startSync(userId: string) {
     levelMath: saved ? saved.levelMath ?? null : (prof?.placement_math as Profile['levelMath']) ?? null,
     levelEnglish: saved ? saved.levelEnglish ?? null : (prof?.placement_english as Profile['levelEnglish']) ?? null,
     startedAt: saved?.startedAt ?? prof?.enrolled_at ?? null,
+    classId: (prof?.class_id as string | null) ?? null,      // 반·아이디도 DB 값만 쓴다
+    loginId: (prof?.login_id as string | null) ?? null,
   }
 
-  adoptNativeLang(profile.nativeLang)
+  adoptNativeLang(profile.nativeLang, freshLogin && !!profile.loginId)
+  freshLogin = false
   applyingRemote = true
   const { profileExtra: _drop, ...remote } = (st?.state ?? {}) as Record<string, unknown>
   void _drop
@@ -77,12 +96,31 @@ export async function startSync(userId: string) {
     if (applyingRemote) return
     schedulePush()
   })
+
+  // 선생님이 바꾼 설정을 반영한다. 구독을 건 뒤에 하므로 반영 결과가 서버에도 저장된다.
+  if (profile.role === 'student') {
+    store.applyDirectives(prof?.teacher_set as TeacherSet | null)
+    lastDirectiveCheck = Date.now()
+    document.addEventListener('visibilitychange', onVisible)
+  }
+}
+
+/** 앱을 켜 둔 채로 다시 돌아왔을 때도 선생님의 변경을 확인한다 (1분에 한 번까지만) */
+function onVisible() {
+  if (document.visibilityState !== 'visible' || !syncedUserId) return
+  if (Date.now() - lastDirectiveCheck < 60_000) return
+  lastDirectiveCheck = Date.now()
+  const uid = syncedUserId
+  supabase!.from('profiles').select('teacher_set').eq('id', uid).maybeSingle().then(({ data }) => {
+    if (syncedUserId === uid && data) store.applyDirectives(data.teacher_set as TeacherSet | null)
+  })
 }
 
 export function stopSync() {
   if (pushTimer) { clearTimeout(pushTimer); pushTimer = null }
   unsubscribe?.()
   unsubscribe = null
+  document.removeEventListener('visibilitychange', onVisible)
   syncedUserId = null
 }
 
@@ -97,13 +135,14 @@ async function pushNow() {
   if (!uid) return
   const s = store.get()
   if (!s.profile) return
-  const { videoProgress, dayStates, currentDayIndex, attempts, attendance, reviewQueue } = s
+  const { videoProgress, dayStates, currentDayIndex, attempts, attendance, reviewQueue, teacherSetApplied } = s
+  if (s.profile.role !== 'student') return      // 선생님·관리자는 학습 상태가 없다
   try {
     await Promise.all([
       supabase!.from('student_state').upsert({
         user_id: uid,
         state: {
-          videoProgress, dayStates, currentDayIndex, attempts, attendance, reviewQueue,
+          videoProgress, dayStates, currentDayIndex, attempts, attendance, reviewQueue, teacherSetApplied,
           profileExtra: {
             nativeLang: s.profile.nativeLang, duration: s.profile.duration, style: s.profile.style,
             cefrBand: s.profile.cefrBand, cefrPct: s.profile.cefrPct,

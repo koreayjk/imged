@@ -5,3 +5,6 @@ data/raw/*.tsv
 
 # 로컬 검증용 데모 빌드
 dist-demo
+
+# 로컬 Supabase에 연결한 검증용 빌드
+dist-local

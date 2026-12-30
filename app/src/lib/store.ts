@@ -7,6 +7,7 @@ import type {
 import { isFoundation } from './types'
 import { applyAnswer, dueIds, pickWarmup, questionId, type ReviewOutcome, type ReviewQueue, type WarmupPick } from './review'
 import { toISO } from './schedule'
+import { applyTeacherSet, type TeacherSet } from './directives'
 import sampleQuestions from '../data/sample_questions.json'
 import bankMath from '../data/question_bank_math.json'
 import bankRla from '../data/question_bank_rla.json'
@@ -26,6 +27,8 @@ export interface AppState {
   attendance: Record<string, boolean>   // 'YYYY-MM-DD' → 학습함
   /** 틀린 문항의 간격 복습 큐 (문항 ID → 다음 복습 일정) */
   reviewQueue: ReviewQueue
+  /** 선생님이 바꾼 설정 중 마지막으로 반영한 것의 시각 */
+  teacherSetApplied?: string
 }
 
 const empty: AppState = {
@@ -71,7 +74,7 @@ export const store = {
       dayStates: {}, currentDayIndex: 0,
       profile: next
         ? { ...state.profile, duration: next, style: 'parallel', levelMath: 'basic',
-            levelEnglish: 'basic', startedAt: new Date().toISOString().slice(0, 10) }
+            levelEnglish: 'basic', startedAt: toISO(new Date()) }
         : { ...state.profile, duration: null, cefrBand: null, cefrPct: null,
             levelMath: null, levelEnglish: null },
     }
@@ -86,8 +89,19 @@ export const store = {
   logout() { state = { ...empty }; localStorage.removeItem(KEY); save() },
   reset() { this.logout() },
 
+  /** 선생님이 바꾼 설정(과정·레벨·시작일·선별 재응시)을 반영한다. 반영한 것이 있으면 true */
+  applyDirectives(set: TeacherSet | null | undefined): boolean {
+    if (!state.profile) return false
+    const next = applyTeacherSet(state as AppState & { profile: NonNullable<AppState['profile']> }, set, toISO(new Date()))
+    if (!next) return false
+    state = next
+    save()
+    return true
+  },
+
   markAttendanceToday() {
-    const today = new Date().toISOString().slice(0, 10)
+    // 학생이 있는 곳의 날짜로 기록한다 (UTC로 적으면 아침 7시 전 학습이 전날로 들어간다)
+    const today = toISO(new Date())
     if (!state.attendance[today]) {
       state = { ...state, attendance: { ...state.attendance, [today]: true } }
       save()
@@ -119,6 +133,7 @@ export const store = {
         },
       },
     }
+    if (completed && !prev.completed) this.markAttendanceToday()   // 영상 하나를 끝까지 봤으면 그날 학습한 것이다
     save()
   },
 
@@ -140,6 +155,13 @@ export const store = {
     save()
   },
 
+  /** 체크인 자가평가를 남긴다 (0 어려움 · 1 보통 · 2 쉬움) */
+  setCheckin(dayIndex: number, value: number) {
+    const ds = state.dayStates[dayIndex] ?? { doneBlocks: [], finished: false }
+    state = { ...state, dayStates: { ...state.dayStates, [dayIndex]: { ...ds, checkin: value } } }
+    save()
+  },
+
   advanceDay() {
     state = { ...state, currentDayIndex: state.currentDayIndex + 1 }
     save()
@@ -147,6 +169,8 @@ export const store = {
 
   recordAttempt(a: AttemptRecord) {
     state = { ...state, attempts: [...state.attempts, a] }
+    // 블록을 다 끝내지 못했어도 문제를 풀었으면 그날 학습한 것이다 (선생님 화면의 '하는 중')
+    this.markAttendanceToday()
     save()
   },
 

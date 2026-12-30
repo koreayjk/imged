@@ -55,7 +55,7 @@ function BlockRow({ t, b, dayIndex, blockIndex, active, done, totalBlocks }: {
         ) : b.type === 'checkin' ? (
           <div className="checkin-row">
             {[t.checkinHard, t.checkinOk, t.checkinEasy].map((label, i) => (
-              <button key={i} className="ghost" onClick={() => store.completeBlock(dayIndex, blockIndex, totalBlocks)}>
+              <button key={i} className="ghost" onClick={() => { store.setCheckin(dayIndex, i); store.completeBlock(dayIndex, blockIndex, totalBlocks) }}>
                 {label}
               </button>
             ))}

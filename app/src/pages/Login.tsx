@@ -4,6 +4,7 @@ import { useT, setUiLang, isUiLang } from '../lib/i18n'
 import LangSelect from '../lib/LangSelect'
 import { supabaseEnabled } from '../lib/supabase'
 import { signIn, signUp, startSync } from '../lib/sync'
+import { joinClass } from '../lib/teacher'
 import type { Lang } from '../lib/types'
 
 export default function Login() {
@@ -13,6 +14,7 @@ export default function Login() {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [nativeLang, setNativeLang] = useState<Lang>('ko')
+  const [classCode, setClassCode] = useState('')
   const [role, setRole] = useState<'student' | 'admin'>('student')
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState<string | null>(null)
@@ -26,6 +28,10 @@ export default function Login() {
         if (!name.trim()) { setMsg(t.namePh); return }
         const { session } = await signUp(email.trim(), password, name.trim(), nativeLang)
         if (!session) { setMsg(t.checkEmail); return }
+        // 반 코드를 적었으면 그 반에 들어간다. 코드가 틀려도 가입은 된 상태이므로 알리고 넘어간다.
+        if (classCode.trim()) {
+          try { await joinClass(classCode) } catch { window.alert(t.classCodeBad) }
+        }
         await startSync(session.user.id)
         // 가입 때 고른 모국어를 프로필에 반영 (DB 제약 때문에 가입 메타데이터에는 안전한 값만 넣는다)
         const mine = store.get().profile
@@ -35,7 +41,9 @@ export default function Login() {
         if (session) await startSync(session.user.id)
       }
     } catch (err: unknown) {
-      setMsg(err instanceof Error ? err.message : String(err))
+      const text = err instanceof Error ? err.message : String(err)
+      // 인증 서버의 영어 문구 대신 학생이 읽을 수 있는 말로 알려 준다
+      setMsg(/invalid login credentials/i.test(text) ? t.loginFailed : text)
     } finally {
       setBusy(false)
     }
@@ -88,15 +96,26 @@ export default function Login() {
               </label>
             )}
             <label>
-              {t.email}
-              <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required autoFocus />
+              {mode === 'signup' ? t.email : t.loginIdOrEmail}
+              <input
+                type={mode === 'signup' ? 'email' : 'text'} value={email} onChange={(e) => setEmail(e.target.value)}
+                required autoFocus autoCapitalize="none" autoCorrect="off" spellCheck={false}
+                autoComplete={mode === 'signup' ? 'email' : 'username'}
+              />
             </label>
             <label>
               {t.password}
               <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} minLength={6} required />
             </label>
             {mode === 'signup' && langSelect}
-            {msg && <p className="muted small">{msg}</p>}
+            {mode === 'signup' && (
+              <label>
+                {t.classCodeOptional}
+                <input value={classCode} onChange={(e) => setClassCode(e.target.value)} autoCapitalize="none" autoCorrect="off" spellCheck={false} />
+              </label>
+            )}
+            {mode === 'signin' && <p className="muted small login-hint">{t.loginIdHint}</p>}
+            {msg && <p className="form-err">{msg}</p>}
             <button type="submit" className="primary" disabled={busy}>
               {busy ? t.authWorking : mode === 'signup' ? t.signUp : t.signIn}
             </button>

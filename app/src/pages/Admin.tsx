@@ -1,15 +1,63 @@
 import { useEffect, useState } from 'react'
-import { Navigate } from 'react-router-dom'
+import { Link, Navigate } from 'react-router-dom'
 import { useAppState } from '../lib/useStore'
 import { useT, durationLabel, levelLabel, type Dict } from '../lib/i18n'
 import { supabaseEnabled } from '../lib/supabase'
 import { fetchStudents, type StudentSummary } from '../lib/sync'
+import { toISO } from '../lib/schedule'
+import { addTeacherByEmail, apiCode, fetchTeachers, revokeTeacher, type TeacherRow } from '../lib/teacher'
+import { apiMessage } from './Teacher'
+
+/** 선생님 지정 — 이메일로 가입한 계정에 담임 권한을 준다 */
+function TeacherAdmin() {
+  const { t } = useT()
+  const [rows, setRows] = useState<TeacherRow[] | null>(null)
+  const [email, setEmail] = useState('')
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null)
+  const load = () => fetchTeachers().then(setRows).catch((e) => setMsg({ ok: false, text: apiMessage(t, apiCode(e)) }))
+  useEffect(() => { load() }, [])   // eslint-disable-line react-hooks/exhaustive-deps
+
+  async function add(e: React.FormEvent) {
+    e.preventDefault()
+    try { const name = await addTeacherByEmail(email.trim()); setMsg({ ok: true, text: t.adTeacherAdded(name) }); setEmail(''); load() }
+    catch (x) { setMsg({ ok: false, text: apiMessage(t, apiCode(x)) }) }
+  }
+  async function revoke(r: TeacherRow) {
+    if (!window.confirm(t.adTeacherRevokeConfirm(r.name))) return
+    try { await revokeTeacher(r.id); setMsg(null); load() } catch (x) { setMsg({ ok: false, text: apiMessage(t, apiCode(x)) }) }
+  }
+  return (
+    <div className="card">
+      <h3>{t.adTeachers}</h3>
+      <p className="muted small">{t.adTeachersHint}</p>
+      <form className="inline-form" onSubmit={add}>
+        <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder={t.adTeacherEmailPh} required />
+        <button type="submit" className="primary">{t.adTeacherAdd}</button>
+      </form>
+      {msg && <p className={msg.ok ? 'form-ok' : 'form-err'}>{msg.text}</p>}
+      {rows && rows.length > 0 && (
+        <table className="table">
+          <thead><tr><th>{t.thName}</th><th>{t.adTeacherClasses}</th><th /></tr></thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.id}>
+                <td>{r.name}</td>
+                <td>{r.classes.length ? r.classes.join(', ') : <span className="muted">—</span>}</td>
+                <td className="right"><button className="ghost small" onClick={() => revoke(r)}>{t.adTeacherRevoke}</button></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
+    </div>
+  )
+}
 
 function Heatmap({ attendance }: { attendance: Record<string, boolean> }) {
   const cells: { date: string; on: boolean }[] = []
   for (let i = 13; i >= 0; i--) {
     const d = new Date(); d.setDate(d.getDate() - i)
-    const key = d.toISOString().slice(0, 10)
+    const key = toISO(d)
     cells.push({ date: key, on: !!attendance[key] })
   }
   return (
@@ -24,7 +72,7 @@ function riskOf(t: Dict, s: StudentSummary): string[] {
   const now = new Date()
   const recent3 = [0, 1, 2].some((i) => {
     const d = new Date(now); d.setDate(d.getDate() - i)
-    return s.attendance[d.toISOString().slice(0, 10)]
+    return s.attendance[toISO(d)]
   })
   if (!recent3) flags.push(t.risk3days)
   if (s.correctPct !== null && s.correctPct < 40) flags.push(t.riskAccuracy)
@@ -75,6 +123,8 @@ function SupabaseAdmin() {
           : <ul>{atRisk.map(({ s, flags }) => <li key={s.id}>🚨 <b>{s.name}</b> — {flags.join(' · ')}</li>)}</ul>}
       </div>
 
+      <TeacherAdmin />
+
       <div className="card">
         <h3>{t.studentsReal}</h3>
         {students.length === 0 ? <p className="muted">{t.noStudents}</p> : (
@@ -83,7 +133,7 @@ function SupabaseAdmin() {
             <tbody>
               {students.map((s) => (
                 <tr key={s.id}>
-                  <td>{s.name}</td>
+                  <td><Link to={`/teacher/student/${s.id}`}>{s.name}</Link></td>
                   <td>{s.duration ? durationLabel(t, s.duration) : '—'}</td>
                   <td>{s.levelMath ? levelLabel(t, s.levelMath) : '—'}</td>
                   <td>{s.levelEnglish ? levelLabel(t, s.levelEnglish) : '—'}</td>
@@ -111,7 +161,7 @@ function DemoAdmin() {
   const riskFlags: string[] = []
   const recent3 = [0, 1, 2].some((i) => {
     const d = new Date(); d.setDate(d.getDate() - i)
-    return state.attendance[d.toISOString().slice(0, 10)]
+    return state.attendance[toISO(d)]
   })
   if (!recent3) riskFlags.push(t.risk3days)
   if (correctPct !== null && correctPct < 40) riskFlags.push(t.riskAccuracy)

@@ -1,5 +1,6 @@
 // 학습 통계 — /today 우측 레일과 /progress가 같은 값을 쓰도록 한 곳에서 계산.
 import type { AppState } from './store'
+import { toISO } from './schedule'
 
 export interface StudyStats {
   doneDays: number
@@ -25,7 +26,7 @@ export function computeStats(state: AppState, totalDays: number): StudyStats {
   for (let i = 0; i < 400; i++) {
     const d = new Date()
     d.setDate(d.getDate() - i)
-    if (state.attendance[d.toISOString().slice(0, 10)]) streak++
+    if (state.attendance[toISO(d)]) streak++
     else if (i > 0) break
   }
 

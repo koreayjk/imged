@@ -4,6 +4,7 @@ import { useAppState } from '../lib/useStore'
 import { store, placementQuestions, scoreToLevel } from '../lib/store'
 import { useT, levelLabel } from '../lib/i18n'
 import type { Question } from '../lib/types'
+import { toISO } from '../lib/schedule'
 
 type Phase = 'intro' | 'math' | 'english' | 'result'
 
@@ -91,7 +92,7 @@ export default function Placement() {
           onClick={() => {
             store.setProfile({
               ...profile, levelMath: lm, levelEnglish: le,
-              startedAt: new Date().toISOString(),
+              startedAt: toISO(new Date()),
             })
             nav('/today')
           }}

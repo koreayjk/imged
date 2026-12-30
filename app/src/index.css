@@ -913,3 +913,135 @@ input, select {
 :lang(th) h1, :lang(th) h2, :lang(th) h3 { line-height: 1.45; }
 /* 두 언어 모두 띄어쓰기가 드물어 긴 문장이 칸을 넘지 않게 한다 */
 :lang(my) body, :lang(th) body { overflow-wrap: anywhere; }
+
+/* ───────────────────────── 선생님 화면 (반 현황판 · 학생 상세) */
+.teacher-page h2 { font-size: 1.25rem; margin: 0 0 0.2rem; }
+.teacher-page code {
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 0.92em;
+  background: #eef2fa; border-radius: 5px; padding: 0.05rem 0.35rem;
+}
+.class-bar { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.6rem; }
+.class-bar h1 { margin: 0; }
+.class-tabs { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.tab { border-radius: 999px; padding: 0.35rem 0.9rem; color: var(--muted); }
+.tab.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+.tab-n { font-variant-numeric: tabular-nums; opacity: 0.7; margin-left: 0.2rem; }
+.tab.add { border-style: dashed; }
+.class-head {
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  margin: 1rem 0 0.4rem;
+}
+.class-head p { margin: 0; }
+.head-pills { display: flex; gap: 0.3rem; flex-wrap: wrap; }
+.row-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
+.backlink { display: inline-block; font-size: 0.9rem; color: var(--muted); margin-bottom: 0.2rem; }
+
+.form-card { display: flex; flex-direction: column; gap: 0.7rem; }
+.form-card p { margin: 0; }
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.7rem; }
+.teacher-page textarea {
+  font: inherit; width: 100%; padding: 0.6rem 0.7rem; border: 1px solid var(--line);
+  border-radius: 10px; background: #fff; color: var(--ink); resize: vertical; line-height: 1.6;
+}
+.teacher-page input:focus-visible, .teacher-page select:focus-visible, .teacher-page textarea:focus-visible,
+.teacher-page button:focus-visible, .teacher-page a:focus-visible {
+  outline: 2px solid var(--primary); outline-offset: 1px;
+}
+.form-err, .form-ok, .pending-note { margin: 0.4rem 0; padding: 0.55rem 0.8rem; border-radius: 10px; font-size: 0.9rem; }
+.form-err { background: #fdecef; color: #a3243a; }
+.form-ok { background: #e6f6ec; color: #0d6b33; }
+.pending-note { background: #fff4e0; color: #7a5410; }
+.setup-note { border-left: 3px solid var(--primary); }
+button.danger { color: #a3243a; border-color: #f0c2ca; }
+.inline-form { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 0.5rem 0; }
+.inline-form input { flex: 1; min-width: 220px; }
+.login-hint { margin: -0.3rem 0 0; }
+
+.stat.alert { border-color: #f0c2ca; background: #fff8f9; }
+.stat.alert .score { color: #a3243a; }
+
+/* 상태 표시 — 색만으로 구분하지 않도록 글자를 함께 쓴다 */
+.pill {
+  display: inline-block; border-radius: 999px; padding: 0.12rem 0.6rem; font-size: 0.8rem;
+  white-space: nowrap; margin: 0.1rem 0.25rem 0.1rem 0;
+}
+.pill.ok { background: #e6f6ec; color: #0d6b33; }
+.pill.warn { background: #fff4e0; color: #7a5410; }
+.pill.off { background: #eef2fa; color: var(--muted); }
+.pill.bad { background: #fdecef; color: #a3243a; }
+
+.board-card { padding: 0.3rem 0.6rem; }
+.table-scroll { overflow-x: auto; }
+.table.board { min-width: 760px; }
+.table.board td { vertical-align: middle; }
+.table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rowlink { cursor: pointer; }
+.rowlink:hover td { background: #f8faff; }
+.behind { color: #a3243a; font-weight: 700; }
+.empty-note { padding: 1.4rem 0.6rem; margin: 0; }
+.weekdots { display: inline-flex; gap: 3px; vertical-align: middle; }
+.weekdots i { width: 13px; height: 13px; border-radius: 3px; background: var(--line); display: block; }
+.weekdots i.weekend { opacity: 0.45; }
+.weekdots i.on { background: var(--ok); opacity: 1; }
+
+.cred-card { border-color: #f0ddb4; }
+.cred-warn { margin: 0 0 0.6rem; padding: 0.55rem 0.8rem; border-radius: 10px; background: #fff4e0; color: #7a5410; font-size: 0.9rem; }
+.cred-table { margin-bottom: 0.8rem; }
+.cred-table code { font-size: 1.05em; letter-spacing: 0.04em; }
+.print-area { display: none; }
+
+.detail-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 0.2rem 1rem; align-items: start; }
+@media (max-width: 900px) { .detail-grid { grid-template-columns: minmax(0, 1fr); } }
+.mini-cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; max-width: 360px; }
+.mc {
+  aspect-ratio: 1.5; border-radius: 6px; background: #f1f3f8; color: var(--muted);
+  display: grid; place-items: center; font-size: 0.78rem; font-variant-numeric: tabular-nums;
+}
+.mc.on { background: var(--ok); color: #fff; font-weight: 700; }
+.mc.future { background: transparent; border: 1px dashed var(--line); }
+.mc.today { outline: 2px solid var(--ink); outline-offset: 1px; }
+.bar-cell { width: 30%; min-width: 80px; }
+.bar-cell .progressbar { margin: 0; }
+.progressbar > div.low { background: var(--no); }
+.wrong-list { list-style: none; margin: 0; padding: 0; }
+.wrong-list li { padding: 0.55rem 0; border-bottom: 1px solid var(--line); line-height: 1.5; }
+.wrong-list li:last-child { border-bottom: 0; }
+.action-list { display: flex; flex-direction: column; gap: 0.7rem; }
+.action-list > div { display: flex; align-items: center; gap: 0.7rem; flex-wrap: wrap; }
+.action-list button { white-space: nowrap; }
+
+/* 로그인 카드 인쇄 — 화면의 다른 것은 숨기고 카드만 A4에 두 줄씩 찍는다 */
+@media print {
+  body * { visibility: hidden; }
+  .print-area, .print-area * { visibility: visible; }
+  .print-area {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6mm;
+    position: absolute; left: 0; top: 0; width: 100%; padding: 8mm;
+  }
+  .topbar { display: none; }
+  .login-ticket {
+    border: 1px solid #999; border-radius: 3mm; padding: 5mm 6mm; break-inside: avoid; color: #000;
+  }
+  .ticket-app { font-size: 9pt; color: #555; }
+  .ticket-name { font-size: 15pt; font-weight: 800; margin: 1.5mm 0 2.5mm; }
+  .login-ticket dl { display: grid; grid-template-columns: auto 1fr; gap: 1mm 4mm; margin: 0; }
+  .login-ticket dt { font-size: 9pt; color: #555; align-self: center; }
+  .login-ticket dd {
+    margin: 0; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 16pt; font-weight: 700; letter-spacing: 0.06em;
+  }
+  .ticket-url { margin-top: 3mm; font-size: 9pt; color: #555; }
+}
+
+/* 요약 타일: 카드의 위아래 여백이 격자 간격에 더해져 줄 사이만 벌어지던 것을 맞춘다 */
+.stat-grid { margin: 0.6rem 0; }
+.stat-grid > .card { margin: 0; }
+.mc-head { text-align: center; font-size: 0.72rem; color: var(--muted); }
+.flags-inline { display: none; margin-top: 0.2rem; }
+/* 좁은 화면: 표를 옆으로 밀지 않고 이름·과정·오늘·완료일만 남긴다. 확인할 점은 이름 아래에 붙인다. */
+@media (max-width: 760px) {
+  .table.board { min-width: 0; }
+  .table.board .wide-only { display: none; }
+  .flags-inline { display: block; }
+  .class-head { align-items: flex-start; }
+}
+@media print { body { background: #fff; } }

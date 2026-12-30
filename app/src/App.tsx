@@ -18,6 +18,12 @@ import Essay from './pages/Essay'
 import ProgressPage from './pages/Progress'
 import Admin from './pages/Admin'
 import ReviewQuestions from './pages/ReviewQuestions'
+import Teacher from './pages/Teacher'
+import TeacherStudent from './pages/TeacherStudent'
+import { isStaff, type Profile } from './lib/types'
+
+/** 로그인한 사람이 처음 가야 할 화면 */
+const homeOf = (p: Profile | null) => (!p ? '/' : p.role === 'admin' ? '/admin' : p.role === 'teacher' ? '/teacher' : '/today')
 
 function Shell({ children }: { children: React.ReactNode }) {
   const { profile } = useAppState()
@@ -25,8 +31,10 @@ function Shell({ children }: { children: React.ReactNode }) {
   const loc = useLocation()
   if (!profile) return <Navigate to="/login" replace />
   const nav = profile.role === 'admin'
-    ? [['/admin', t.navDashboard] as const, ['/review', t.navReview] as const]
-    : [['/today', t.navToday] as const, ['/essay', t.navEssay] as const, ['/progress', t.navProgress] as const]
+    ? [['/admin', t.navDashboard] as const, ['/teacher', t.navClasses] as const, ['/review', t.navReview] as const]
+    : profile.role === 'teacher'
+      ? [['/teacher', t.navClasses] as const]
+      : [['/today', t.navToday] as const, ['/essay', t.navEssay] as const, ['/progress', t.navProgress] as const]
   return (
     <div className="shell">
       <header className="topbar">
@@ -39,10 +47,12 @@ function Shell({ children }: { children: React.ReactNode }) {
         <div className="userbox">
           <span>
             {profile.name}
-            {profile.duration && ` · ${durationLabel(t, profile.duration)}`}
-            {profile.style && ` · ${styleLabel(t, profile.style)}`}
-            {profile.levelMath && ` · ${t.math} ${levelLabel(t, profile.levelMath)}`}
-            {profile.levelEnglish && ` / ${t.english} ${levelLabel(t, profile.levelEnglish)}`}
+            {profile.role === 'teacher' && ` · ${t.teacherRole}`}
+            {profile.role === 'admin' && ` · ${t.admin}`}
+            {!isStaff(profile) && profile.duration && ` · ${durationLabel(t, profile.duration)}`}
+            {!isStaff(profile) && profile.style && ` · ${styleLabel(t, profile.style)}`}
+            {!isStaff(profile) && profile.levelMath && ` · ${t.math} ${levelLabel(t, profile.levelMath)}`}
+            {!isStaff(profile) && profile.levelEnglish && ` / ${t.english} ${levelLabel(t, profile.levelEnglish)}`}
           </span>
           <LangSelect />
           <button className="ghost" onClick={() => (supabaseEnabled ? signOut() : store.logout())}>{t.logout}</button>
@@ -56,10 +66,18 @@ function Shell({ children }: { children: React.ReactNode }) {
 function StudentGate({ children }: { children: React.ReactNode }) {
   const { profile } = useAppState()
   if (!profile) return <Navigate to="/login" replace />
+  if (isStaff(profile)) return <Navigate to={homeOf(profile)} replace />     // 선생님·관리자는 학습 화면이 없다
   // 영어 선별이 먼저다. 결과에 따라 기초 과정 또는 GED 과정이 정해진다.
   if (!profile.cefrBand) return <Navigate to="/screening" replace />
   if (!profile.duration) return <Navigate to="/setup" replace />
   if (!profile.levelMath || !profile.levelEnglish) return <Navigate to="/placement" replace />
+  return <>{children}</>
+}
+
+/** 선별·과정 선택·배치 화면 — 학생만 */
+function StudentOnly({ children }: { children: React.ReactNode }) {
+  const { profile } = useAppState()
+  if (profile && isStaff(profile)) return <Navigate to={homeOf(profile)} replace />
   return <>{children}</>
 }
 
@@ -83,10 +101,10 @@ export default function App() {
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         <Route path="/" element={<Landing />} />
-        <Route path="/login" element={profile ? <Navigate to={profile.role === 'admin' ? '/admin' : '/today'} replace /> : <Login />} />
-        <Route path="/screening" element={<Shell><Screening /></Shell>} />
-        <Route path="/setup" element={<Shell><Setup /></Shell>} />
-        <Route path="/placement" element={<Shell><Placement /></Shell>} />
+        <Route path="/login" element={profile ? <Navigate to={homeOf(profile)} replace /> : <Login />} />
+        <Route path="/screening" element={<Shell><StudentOnly><Screening /></StudentOnly></Shell>} />
+        <Route path="/setup" element={<Shell><StudentOnly><Setup /></StudentOnly></Shell>} />
+        <Route path="/placement" element={<Shell><StudentOnly><Placement /></StudentOnly></Shell>} />
         <Route path="/today" element={<Shell><StudentGate><Today /></StudentGate></Shell>} />
         <Route path="/lesson/:dayIndex/:blockIndex/:videoIndex" element={<Shell><StudentGate><Lesson /></StudentGate></Shell>} />
         <Route path="/quiz/:dayIndex/:blockIndex" element={<Shell><StudentGate><Quiz /></StudentGate></Shell>} />
@@ -94,7 +112,9 @@ export default function App() {
         <Route path="/progress" element={<Shell><StudentGate><ProgressPage /></StudentGate></Shell>} />
         <Route path="/admin" element={<Shell><Admin /></Shell>} />
         <Route path="/review" element={<Shell><ReviewQuestions /></Shell>} />
-        <Route path="*" element={<Navigate to={profile ? (profile.role === 'admin' ? '/admin' : '/today') : '/'} replace />} />
+        <Route path="/teacher" element={<Shell><Teacher /></Shell>} />
+        <Route path="/teacher/student/:id" element={<Shell><TeacherStudent /></Shell>} />
+        <Route path="*" element={<Navigate to={homeOf(profile)} replace />} />
       </Routes>
     </BrowserRouter>
   )

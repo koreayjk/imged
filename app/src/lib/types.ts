@@ -67,7 +67,8 @@ export type CurriculumStyle = 'parallel'
 
 export interface Profile {
   name: string
-  role: 'student' | 'admin'
+  /** teacher = 자기 반 학생만 보는 담임 선생님, admin = 전체 관리자 */
+  role: 'student' | 'teacher' | 'admin'
   nativeLang: Lang
   duration: Duration | null
   style: CurriculumStyle | null
@@ -77,7 +78,14 @@ export interface Profile {
   levelMath: Level | null
   levelEnglish: Level | null
   startedAt: string | null
+  /** 속한 반 (없으면 null) */
+  classId?: string | null
+  /** 선생님이 만들어 준 계정의 로그인 아이디 (이메일 가입자는 없음) */
+  loginId?: string | null
 }
+
+export const isStaff = (p: Pick<Profile, 'role'> | null | undefined): boolean =>
+  p?.role === 'teacher' || p?.role === 'admin'
 
 export interface VideoProgress {
   /** 실제로 본 구간의 길이(초). 같은 구간을 반복 재생해도 늘지 않는다. */
@@ -105,6 +113,8 @@ export interface DayState {
   doneBlocks: number[]
   finished: boolean
   finishedAt?: string
+  /** 체크인 자가평가 — 0 어려웠어요 · 1 보통이에요 · 2 쉬웠어요 (선생님 화면에 보인다) */
+  checkin?: number
 }
 
 export const DURATION_LABEL: Record<Duration, string> = {
