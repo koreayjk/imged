@@ -1,10 +1,10 @@
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useAppState } from '../lib/useStore'
-import { store, practiceQuestions } from '../lib/store'
+import { store, practiceQuestions, warmupItems, asQuizItems, type QuizItem } from '../lib/store'
+import type { ReviewOutcome } from '../lib/review'
 import { useRoadmap, blockTitle } from '../lib/roadmap'
 import { useT } from '../lib/i18n'
-import type { Question } from '../lib/types'
 
 function txt(i18n: Record<string, string>, lang: string) {
   return i18n[lang] ?? i18n.en ?? Object.values(i18n)[0] ?? ''
@@ -21,20 +21,24 @@ export default function Quiz() {
   const di = Number(dayIndex); const bi = Number(blockIndex)
   const block = roadmap?.days[di]?.blocks[bi]
 
-  const questions: Question[] = useMemo(() => {
+  const items: QuizItem[] = useMemo(() => {
     if (!block) return []
-    const n = block.type === 'warmup' ? 5 : block.type === 'study' ? 5 : 10
+    // 워밍업은 복습 큐에서 날짜가 된 오답을 먼저 낸다 (풀기 시작한 시점의 큐로 고정)
+    if (block.type === 'warmup') return warmupItems(5, p.duration)
+    const n = block.type === 'study' ? 5 : 10
     const subject = block.type === 'study'
       ? (block.track === 'english' ? 'rla' : block.track === 't0' || block.track === 'math' ? 'math' : block.track!)
       : block.subject ?? 'math'
-    return practiceQuestions(subject === 'science' || subject === 'social' ? 'rla' : subject, n, p.duration)
+    return asQuizItems(practiceQuestions(subject === 'science' || subject === 'social' ? 'rla' : subject, n, p.duration))
     // 데모: 과학·사회 자체 문항이 아직 없어 영어(지문분석) 문항으로 대체. 문제은행 확장 시 제거.
   }, [block, p.duration])
+  const questions = items.map((x) => x.q)
 
   const [idx, setIdx] = useState(0)
   const [chosen, setChosen] = useState<string | null>(null)
   const [results, setResults] = useState<boolean[]>([])
   const [showEnglish, setShowEnglish] = useState(false)
+  const [outcome, setOutcome] = useState<ReviewOutcome | null>(null)
   const [startTime] = useState(Date.now())
 
   if (!roadmap) return <div className="page muted">{t.loading}</div>
@@ -68,10 +72,12 @@ export default function Quiz() {
       seconds: Math.round((Date.now() - startTime) / 1000),
       at: new Date().toISOString(), source: `d${di}-b${bi}`,
     })
+    setOutcome(store.reviewAnswer(items[idx].id, correct))
   }
 
   function next() {
     setChosen(null)
+    setOutcome(null)
     if (idx + 1 < questions.length) setIdx(idx + 1)
   }
 
@@ -103,6 +109,7 @@ export default function Quiz() {
     <div className="page narrow">
       <div className="quiz-head">
         <span className="badge">{blockTitle(t, block)}</span>
+        {items[idx].review && <span className="badge review">{t.rvBadge}</span>}
         <span className="muted">{idx + 1} / {questions.length}</span>
       </div>
       <div className="progressbar"><div style={{ width: `${(results.length / questions.length) * 100}%` }} /></div>
@@ -129,6 +136,14 @@ export default function Quiz() {
           <div className={`explain ${isCorrect ? 'ok' : 'no'}`}>
             <div className="explain-head">{isCorrect ? t.correct : t.wrong}</div>
             <p>{txt(q.explanation_i18n, showEnglish ? 'en' : lang)}</p>
+            {outcome && outcome.kind !== 'none' && outcome.kind !== 'early' && (
+              <p className="review-note">
+                {outcome.kind === 'added' ? t.rvAdded
+                  : outcome.kind === 'reset' ? t.rvReset
+                  : outcome.kind === 'advanced' ? t.rvAdvanced(outcome.inDays)
+                  : t.rvGraduated}
+              </p>
+            )}
             {lang !== 'en' && q.explanation_i18n.en && (
               <button className="ghost small" onClick={() => setShowEnglish(!showEnglish)}>
                 {showEnglish ? t.nativeExplain : t.engExplain}
@@ -137,7 +152,7 @@ export default function Quiz() {
             <div className="right">
               {idx + 1 < questions.length
                 ? <button className="primary" onClick={next}>{t.nextQ}</button>
-                : <button className="primary" onClick={() => setChosen(null)}>{t.seeResults}</button>}
+                : <button className="primary" onClick={() => { setChosen(null); setOutcome(null) }}>{t.seeResults}</button>}
             </div>
           </div>
         )}

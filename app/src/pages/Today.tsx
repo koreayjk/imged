@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useAppState } from '../lib/useStore'
-import { store } from '../lib/store'
+import { store, reviewCounts } from '../lib/store'
 import { useRoadmap, blockTitle, needsQuiz, isEssayBlock } from '../lib/roadmap'
 import { useT, durationLabel, type Dict } from '../lib/i18n'
 import { computeStats } from '../lib/stats'
@@ -101,6 +101,7 @@ export default function Today() {
   const allDone = state.currentDayIndex >= roadmap.days.length
 
   const stats = computeStats(state, roadmap.days.length)
+  const review = reviewCounts(state.reviewQueue)
   const nextBlock = activeIndex >= 0 && !ds.finished ? day.blocks[activeIndex] : null
   const remaining = day.blocks.length - doneCount
 
@@ -164,6 +165,21 @@ export default function Today() {
             <div><b>{stats.videosDone}</b><span>{t.videosLabel}</span></div>
             <div><b>{stats.correctPct !== null ? `${stats.correctPct}%` : '—'}</b><span>{t.accuracyLabel}</span></div>
           </div>
+        </div>
+
+        <div className="card rail-card">
+          <h3 className="rail-h">{t.railReview}</h3>
+          {review.total === 0
+            ? <p className="muted small">{t.railReviewEmpty}</p>
+            : (
+              <>
+                <div className="rail-stats">
+                  <div><b>{review.due}</b><span>{t.railReviewDue}</span></div>
+                  <div><b>{review.total}</b><span>{t.railReviewTotal}</span></div>
+                </div>
+                <p className="muted small rail-review-note">{t.railReviewNote}</p>
+              </>
+            )}
         </div>
 
         <div className="card rail-card">

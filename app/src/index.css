@@ -143,6 +143,8 @@ input, select {
 .scr-links a { font-weight: 700; }
 .scr-links span { display: block; margin-top: 0.2rem; line-height: 1.6; }
 
+.review-note { margin: 0.5rem 0 0; font-size: 0.86rem; font-weight: 600; color: #9a6a12; }
+.rail-review-note { margin: 0.6rem 0 0; }
 .badge.review { background: #fff4e0; color: #9a6a12; font-weight: 700; }
 .scr-course { font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; color: #b57d16; }
 

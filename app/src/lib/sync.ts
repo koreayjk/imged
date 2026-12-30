@@ -95,13 +95,13 @@ async function pushNow() {
   if (!uid) return
   const s = store.get()
   if (!s.profile) return
-  const { videoProgress, dayStates, currentDayIndex, attempts, attendance } = s
+  const { videoProgress, dayStates, currentDayIndex, attempts, attendance, reviewQueue } = s
   try {
     await Promise.all([
       supabase!.from('student_state').upsert({
         user_id: uid,
         state: {
-          videoProgress, dayStates, currentDayIndex, attempts, attendance,
+          videoProgress, dayStates, currentDayIndex, attempts, attendance, reviewQueue,
           profileExtra: {
             nativeLang: s.profile.nativeLang, duration: s.profile.duration, style: s.profile.style,
             cefrBand: s.profile.cefrBand, cefrPct: s.profile.cefrPct,

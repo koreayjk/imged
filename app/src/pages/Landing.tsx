@@ -185,6 +185,12 @@ export default function Landing() {
               <li className="grad">{t.lpReviewGrad}</li>
             </ol>
             <p className="lp-note">{t.lpReviewNote}</p>
+            <h3 className="lp-day-h2">{t.lpSpacedTitle}</h3>
+            <ol className="lp-spaced">
+              {[1, 3, 7, 21].map((n) => <li key={n}>{t.lpSpacedDay(n)}</li>)}
+              <li className="grad">{t.lpSpacedGrad}</li>
+            </ol>
+            <p className="lp-note">{t.lpSpacedNote}</p>
           </div>
         </div>
       </section>

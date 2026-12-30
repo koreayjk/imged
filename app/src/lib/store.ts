@@ -5,6 +5,8 @@ import type {
   SyllabusTemplate, VideoProgress,
 } from './types'
 import { isFoundation } from './types'
+import { applyAnswer, dueIds, pickWarmup, questionId, type ReviewOutcome, type ReviewQueue, type WarmupPick } from './review'
+import { toISO } from './schedule'
 import sampleQuestions from '../data/sample_questions.json'
 import bankMath from '../data/question_bank_math.json'
 import bankRla from '../data/question_bank_rla.json'
@@ -22,11 +24,13 @@ export interface AppState {
   currentDayIndex: number
   attempts: AttemptRecord[]
   attendance: Record<string, boolean>   // 'YYYY-MM-DD' → 학습함
+  /** 틀린 문항의 간격 복습 큐 (문항 ID → 다음 복습 일정) */
+  reviewQueue: ReviewQueue
 }
 
 const empty: AppState = {
   profile: null, videoProgress: {}, dayStates: {}, currentDayIndex: 0,
-  attempts: [], attendance: {},
+  attempts: [], attendance: {}, reviewQueue: {},
 }
 
 function load(): AppState {
@@ -145,6 +149,13 @@ export const store = {
     state = { ...state, attempts: [...state.attempts, a] }
     save()
   },
+
+  /** 문항 풀이 결과를 간격 복습 큐에 반영하고, 학생에게 보여줄 결과를 돌려준다. */
+  reviewAnswer(questionKey: string, correct: boolean): ReviewOutcome {
+    const { queue, outcome } = applyAnswer(state.reviewQueue ?? {}, questionKey, correct, toISO(new Date()))
+    if (queue !== state.reviewQueue) { state = { ...state, reviewQueue: queue }; save() }
+    return outcome
+  },
 }
 
 // ───────────────────────── 실라버스 로딩 (12개 JSON, 코드 스플리팅)
@@ -193,4 +204,33 @@ export function scoreToLevel(pct: number): Level {
   if (pct >= 80) return 'adv'
   if (pct >= 50) return 'inter'
   return 'basic'
+}
+
+// ───────────────────────── 간격 복습 (워밍업)
+export type QuizItem = WarmupPick<Question>
+
+export function asQuizItems(qs: Question[]): QuizItem[] {
+  return qs.map((q) => ({ q, id: questionId(q), review: false }))
+}
+
+/**
+ * 워밍업 문항: 복습 날짜가 된 오답을 먼저 내고, 남는 자리는 영어·수학 새 문항을 섞어 채운다.
+ * 큐에는 이전 과정에서 틀린 문항도 남아 있으므로 과정이 바뀌어도 복습은 이어진다.
+ */
+export function warmupItems(n: number, stage?: Duration | null): QuizItem[] {
+  const byId = new Map(getQuestions().map((q) => [questionId(q), q]))
+  const math = practiceQuestions('math', n, stage)
+  const rla = practiceQuestions('rla', n, stage)
+  const filler: Question[] = []
+  for (let i = 0; i < n; i++) {
+    if (math[i]) filler.push(math[i])
+    if (rla[i]) filler.push(rla[i])
+  }
+  return pickWarmup(state.reviewQueue ?? {}, toISO(new Date()), n, byId, filler, questionId)
+}
+
+/** 복습 큐 현황 — 오늘 낼 문항 수와 전체 대기 수 */
+export function reviewCounts(queue: ReviewQueue | undefined): { due: number; total: number } {
+  const q = queue ?? {}
+  return { due: dueIds(q, toISO(new Date())).length, total: Object.keys(q).length }
 }
