@@ -32,8 +32,8 @@ export default function Landing() {
   ]
   const durLabel: Record<string, string> = {
     f1: t.df1, f2: t.df2, f3: t.df3,
-    '6m': lang === 'ko' ? '6개월' : '6 months',
-    '1y': lang === 'ko' ? '1년' : '1 year',
+    '6m': lang === 'ko' ? 'GED 6개월' : 'GED · 6 months',
+    '1y': lang === 'ko' ? 'GED 1년' : 'GED · 1 year',
   }
 
   return (
@@ -74,24 +74,24 @@ export default function Landing() {
           {/* 오늘의 계획표 전표 */}
           <div className="lp-slip lp-fade" style={{ animationDelay: '380ms' }}>
             <div className="lp-slip-head">
-              <span className="lp-slip-title">{t.lpSlipTitle}</span>
-              <span className="lp-slip-day">042<span>/260</span></span>
+              <span className="lp-slip-title">{t.lpSlipTitle} · {t.df1}</span>
+              <span className="lp-slip-day">042<span>/130</span></span>
             </div>
             <ol className="lp-slip-rows">
               <li className="done">
                 <span className="lp-slip-state">{t.lpSlipDone}</span>
                 <span className="lp-slip-name">{t.warmupTitle}</span>
-                <span className="lp-slip-min">5</span>
+                <span className="lp-slip-min">10</span>
               </li>
               <li className="now">
                 <span className="lp-slip-state">{t.lpSlipNow}</span>
-                <span className="lp-slip-name">{t.math}{t.studySuffix}</span>
-                <span className="lp-slip-min">35</span>
+                <span className="lp-slip-name">{t.english}{t.studySuffix}</span>
+                <span className="lp-slip-min">63</span>
               </li>
               <li>
                 <span className="lp-slip-state">{t.lpSlipLock}</span>
-                <span className="lp-slip-name">{t.english}{t.studySuffix}</span>
-                <span className="lp-slip-min">20</span>
+                <span className="lp-slip-name">{t.math}{t.studySuffix}</span>
+                <span className="lp-slip-min">42</span>
               </li>
               <li>
                 <span className="lp-slip-state">{t.lpSlipLock}</span>
@@ -100,17 +100,17 @@ export default function Landing() {
               </li>
             </ol>
             <div className="lp-slip-foot">
-              <span className="lp-slip-bar"><i style={{ width: '28%' }} /></span>
-              <span className="lp-slip-pct">28%</span>
+              <span className="lp-slip-bar"><i style={{ width: '32%' }} /></span>
+              <span className="lp-slip-pct">32%</span>
             </div>
           </div>
         </div>
 
         <dl className="lp-figures">
-          <div><dt>3,145</dt><dd>{t.lpStat1}</dd></div>
-          <div><dt>4</dt><dd>{t.lpStat2}</dd></div>
-          <div><dt>9</dt><dd>{t.lpStat3}</dd></div>
-          <div><dt>5</dt><dd>{t.lpStat4}</dd></div>
+          <div><dt>2,139</dt><dd>{t.lpStat1}</dd></div>
+          <div><dt>5</dt><dd>{t.lpStat2}</dd></div>
+          <div><dt>4</dt><dd>{t.lpStat3}</dd></div>
+          <div><dt>2–4</dt><dd>{t.lpStat4}</dd></div>
         </dl>
       </section>
 
@@ -166,9 +166,9 @@ export default function Landing() {
         </div>
         <div className="lp-day-grid">
           <ol className="lp-session">
-            <li><span className="lp-session-min">5</span>
+            <li><span className="lp-session-min">10</span>
               <span><b>{t.lpDayWarm}</b>{t.lpDayWarmD}</span></li>
-            <li className="main"><span className="lp-session-min">90</span>
+            <li className="main"><span className="lp-session-min">105</span>
               <span><b>{t.lpDayTrack}</b>{t.lpDayTrackD}</span></li>
             <li><span className="lp-session-min">5</span>
               <span><b>{t.lpDayCheck}</b>{t.lpDayCheckD}</span></li>
@@ -181,7 +181,7 @@ export default function Landing() {
             <p className="lp-note">{t.lpRatioNote}</p>
             <h3 className="lp-day-h2">{t.lpReviewTitle}</h3>
             <ol className="lp-spaced">
-              <li>1일</li><li>3일</li><li>7일</li><li>21일</li>
+              <li>{t.lpRhythmNew}</li><li>{t.lpRhythmReview}</li><li>{t.lpRhythmNew}</li><li>{t.lpRhythmReview}</li>
               <li className="grad">{t.lpReviewGrad}</li>
             </ol>
             <p className="lp-note">{t.lpReviewNote}</p>

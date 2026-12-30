@@ -55,7 +55,7 @@ function Shell({ children }: { children: React.ReactNode }) {
 function StudentGate({ children }: { children: React.ReactNode }) {
   const { profile } = useAppState()
   if (!profile) return <Navigate to="/login" replace />
-  // 영어 선별이 먼저다. 통과하지 못하면 과정에 들어올 수 없다.
+  // 영어 선별이 먼저다. 결과에 따라 기초 과정 또는 GED 과정이 정해진다.
   if (!profile.cefrBand) return <Navigate to="/screening" replace />
   if (!profile.duration) return <Navigate to="/setup" replace />
   if (!profile.levelMath || !profile.levelEnglish) return <Navigate to="/placement" replace />
