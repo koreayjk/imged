@@ -287,7 +287,7 @@ const dict = {
     tcErrTooMany: '한 번에 60명까지 만들 수 있습니다.',
     tcErrNoNames: '학생 이름을 한 줄에 한 명씩 넣어 주세요.',
     tcErrUserNotFound: '그 이메일로 가입한 계정이 없습니다. 먼저 앱에서 가입해야 합니다.',
-    tcErrIsAdmin: '관리자 계정은 바꿀 수 없습니다.',
+    tcErrIsAdmin: '관리자 계정은 바꿀 수 없습니다.', tcErrBadEmail: '이메일 주소를 다시 확인해 주세요.',
     tcErrClassNotFound: '반을 찾을 수 없습니다.',
     tcErrUnknown: '처리하지 못했습니다. 잠시 후 다시 시도해 주세요.',
     tcFlagNotStarted: '시작 전', tcFlagInactive: '3일째 안 함', tcFlagBehind: '진도 밀림',
@@ -354,7 +354,9 @@ const dict = {
 
     // 관리자: 선생님 지정
     adTeachers: '선생님',
-    adTeachersHint: '선생님이 먼저 앱에서 이메일로 가입한 뒤, 그 이메일을 여기에 넣으면 담임 권한이 생깁니다. 선생님은 자기 반 학생만 볼 수 있습니다.',
+    adTeachersHint: '선생님 이메일을 넣으세요. 이미 가입한 계정이면 바로 선생님이 되고, 아직 가입 전이면 그 이메일로 가입하는 순간 선생님이 됩니다 (영어 테스트 없이 바로 반 관리 화면). 선생님은 자기 반 학생만 볼 수 있습니다.',
+    adTeacherInvited: (e: string) => `${e} 을(를) 등록했습니다. 이 이메일로 가입하면 테스트 없이 바로 반 관리 화면으로 들어갑니다.`,
+    adTeacherPending: '가입 대기', adTeacherCancel: '등록 취소',
     adTeacherEmailPh: '선생님 이메일', adTeacherAdd: '선생님으로 지정',
     adTeacherAdded: (n: string) => `${n} 님을 선생님으로 지정했습니다. 그분이 앱을 새로고침하면 반 관리 화면이 열립니다.`,
     adTeacherClasses: '맡은 반', adTeacherRevoke: '권한 해제',
@@ -669,7 +671,7 @@ const dict = {
     tcErrTooMany: 'You can create up to 60 accounts at a time.',
     tcErrNoNames: 'Enter student names, one per line.',
     tcErrUserNotFound: 'No account uses that email. The teacher has to sign up in the app first.',
-    tcErrIsAdmin: 'Admin accounts cannot be changed here.',
+    tcErrIsAdmin: 'Admin accounts cannot be changed here.', tcErrBadEmail: 'Please check the email address.',
     tcErrClassNotFound: 'Class not found.',
     tcErrUnknown: "That didn't go through. Try again in a moment.",
     tcFlagNotStarted: 'Not started', tcFlagInactive: 'No study for 3 days', tcFlagBehind: 'Behind schedule',
@@ -736,7 +738,9 @@ const dict = {
 
     // Admin: teachers
     adTeachers: 'Teachers',
-    adTeachersHint: 'The teacher signs up in the app with an email first. Enter that email here to give them a teacher role. Teachers see only the students in their own classes.',
+    adTeachersHint: "Enter a teacher's email. If the account already exists it becomes a teacher right away. If not, it becomes a teacher the moment someone signs up with that email (no English test, straight to Classes). Teachers see only the students in their own classes.",
+    adTeacherInvited: (e: string) => `${e} is registered. Signing up with this email opens the Classes screen directly, without the test.`,
+    adTeacherPending: 'Not signed up yet', adTeacherCancel: 'Cancel',
     adTeacherEmailPh: "Teacher's email", adTeacherAdd: 'Make teacher',
     adTeacherAdded: (n: string) => `${n} is now a teacher. The Classes screen opens when they reload the app.`,
     adTeacherClasses: 'Classes', adTeacherRevoke: 'Remove role',

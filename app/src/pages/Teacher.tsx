@@ -17,7 +17,7 @@ export function apiMessage(t: Dict, code: ApiCode): string {
   const map: Partial<Record<ApiCode, string>> = {
     SETUP: t.tcSetupNeeded, NOT_ALLOWED: t.tcErrNotAllowed, CODE_TAKEN: t.tcErrCodeTaken, BAD_CODE: t.tcErrBadCode,
     BAD_NAME: t.tcErrBadName, TOO_MANY: t.tcErrTooMany, NO_NAMES: t.tcErrNoNames, USER_NOT_FOUND: t.tcErrUserNotFound,
-    IS_ADMIN: t.tcErrIsAdmin, CLASS_NOT_FOUND: t.tcErrClassNotFound,
+    IS_ADMIN: t.tcErrIsAdmin, CLASS_NOT_FOUND: t.tcErrClassNotFound, BAD_EMAIL: t.tcErrBadEmail,
   }
   return map[code] ?? t.tcErrUnknown
 }

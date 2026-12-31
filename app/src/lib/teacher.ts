@@ -56,7 +56,7 @@ export interface NewAccount { id: string; name: string; login_id: string; passwo
 export class SetupNeeded extends Error {}
 
 const KNOWN = ['NOT_ALLOWED', 'CODE_TAKEN', 'BAD_CODE', 'BAD_NAME', 'CLASS_NOT_FOUND', 'USER_NOT_FOUND',
-  'IS_ADMIN', 'TOO_MANY', 'NO_NAMES', 'NOT_FOUND', 'ALREADY_IN_CLASS', 'BAD_DATE'] as const
+  'IS_ADMIN', 'TOO_MANY', 'NO_NAMES', 'NOT_FOUND', 'ALREADY_IN_CLASS', 'BAD_DATE', 'BAD_EMAIL'] as const
 export type ApiCode = typeof KNOWN[number] | 'SETUP' | 'UNKNOWN'
 
 /** 서버 오류를 화면에 보여줄 코드로 바꾼다 */
@@ -221,10 +221,26 @@ export async function fetchTeachers(): Promise<TeacherRow[]> {
   }))
 }
 
-export async function addTeacherByEmail(email: string): Promise<string> {
+/**
+ * 이메일로 선생님을 지정한다. 이미 가입한 계정이면 바로 선생님이 되고(name),
+ * 아직 가입 전이면 등록만 해 둔다(pending) — 그 이메일로 가입하는 순간 선생님이 된다.
+ */
+export async function addTeacherByEmail(email: string): Promise<{ pending: boolean; name?: string; email: string }> {
   const { data, error } = await supabase!.rpc('set_teacher', { p_email: email, p_on: true })
   fail(error)
-  return (data as { name: string }).name
+  const d = (data ?? {}) as { pending?: boolean; name?: string; email?: string }
+  return { pending: !!d.pending, name: d.name, email: d.email ?? email }
+}
+
+/** 등록해 두고 아직 가입하지 않은 선생님 이메일. 0010 SQL 실행 전에는 빈 목록. */
+export async function fetchTeacherInvites(): Promise<string[]> {
+  const { data, error } = await supabase!.from('teacher_invites').select('email').order('created_at')
+  if (error) return []
+  return (data ?? []).map((r) => r.email as string)
+}
+
+export async function cancelTeacherInvite(email: string): Promise<void> {
+  fail((await supabase!.rpc('set_teacher', { p_email: email, p_on: false })).error)
 }
 
 export async function revokeTeacher(userId: string): Promise<void> {

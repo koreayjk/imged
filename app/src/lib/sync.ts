@@ -111,8 +111,11 @@ function onVisible() {
   if (Date.now() - lastDirectiveCheck < 60_000) return
   lastDirectiveCheck = Date.now()
   const uid = syncedUserId
-  supabase!.from('profiles').select('teacher_set').eq('id', uid).maybeSingle().then(({ data }) => {
-    if (syncedUserId === uid && data) store.applyDirectives(data.teacher_set as TeacherSet | null)
+  supabase!.from('profiles').select('teacher_set, role').eq('id', uid).maybeSingle().then(({ data }) => {
+    if (syncedUserId !== uid || !data) return
+    // 그사이 관리자가 선생님으로 지정했으면 다시 불러와 반 관리 화면으로 보낸다
+    if (data.role && data.role !== 'student') { window.location.reload(); return }
+    store.applyDirectives(data.teacher_set as TeacherSet | null)
   })
 }
 

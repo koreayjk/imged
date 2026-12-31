@@ -5,7 +5,7 @@ import { useT, durationLabel, levelLabel, type Dict } from '../lib/i18n'
 import { supabaseEnabled } from '../lib/supabase'
 import { fetchStudents, type StudentSummary } from '../lib/sync'
 import { toISO } from '../lib/schedule'
-import { addTeacherByEmail, apiCode, fetchTeachers, revokeTeacher, type TeacherRow } from '../lib/teacher'
+import { addTeacherByEmail, cancelTeacherInvite, fetchTeacherInvites, apiCode, fetchTeachers, revokeTeacher, type TeacherRow } from '../lib/teacher'
 import { apiMessage } from './Teacher'
 
 /** 선생님 지정 — 이메일로 가입한 계정에 담임 권한을 준다 */
@@ -14,17 +14,28 @@ function TeacherAdmin() {
   const [rows, setRows] = useState<TeacherRow[] | null>(null)
   const [email, setEmail] = useState('')
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null)
-  const load = () => fetchTeachers().then(setRows).catch((e) => setMsg({ ok: false, text: apiMessage(t, apiCode(e)) }))
+  const [invites, setInvites] = useState<string[]>([])
+  const load = () => {
+    fetchTeachers().then(setRows).catch((e) => setMsg({ ok: false, text: apiMessage(t, apiCode(e)) }))
+    fetchTeacherInvites().then(setInvites)
+  }
   useEffect(() => { load() }, [])   // eslint-disable-line react-hooks/exhaustive-deps
 
   async function add(e: React.FormEvent) {
     e.preventDefault()
-    try { const name = await addTeacherByEmail(email.trim()); setMsg({ ok: true, text: t.adTeacherAdded(name) }); setEmail(''); load() }
+    try {
+      const r = await addTeacherByEmail(email.trim())
+      setMsg({ ok: true, text: r.pending ? t.adTeacherInvited(r.email) : t.adTeacherAdded(r.name ?? r.email) })
+      setEmail(''); load()
+    }
     catch (x) { setMsg({ ok: false, text: apiMessage(t, apiCode(x)) }) }
   }
   async function revoke(r: TeacherRow) {
     if (!window.confirm(t.adTeacherRevokeConfirm(r.name))) return
     try { await revokeTeacher(r.id); setMsg(null); load() } catch (x) { setMsg({ ok: false, text: apiMessage(t, apiCode(x)) }) }
+  }
+  async function cancel(mail: string) {
+    try { await cancelTeacherInvite(mail); setMsg(null); load() } catch (x) { setMsg({ ok: false, text: apiMessage(t, apiCode(x)) }) }
   }
   return (
     <div className="card">
@@ -35,11 +46,18 @@ function TeacherAdmin() {
         <button type="submit" className="primary">{t.adTeacherAdd}</button>
       </form>
       {msg && <p className={msg.ok ? 'form-ok' : 'form-err'}>{msg.text}</p>}
-      {rows && rows.length > 0 && (
+      {((rows && rows.length > 0) || invites.length > 0) && (
         <table className="table">
           <thead><tr><th>{t.thName}</th><th>{t.adTeacherClasses}</th><th /></tr></thead>
           <tbody>
-            {rows.map((r) => (
+            {invites.map((mail) => (
+              <tr key={mail}>
+                <td>{mail}</td>
+                <td><span className="pill off">{t.adTeacherPending}</span></td>
+                <td className="right"><button className="ghost small" onClick={() => cancel(mail)}>{t.adTeacherCancel}</button></td>
+              </tr>
+            ))}
+            {(rows ?? []).map((r) => (
               <tr key={r.id}>
                 <td>{r.name}</td>
                 <td>{r.classes.length ? r.classes.join(', ') : <span className="muted">—</span>}</td>
